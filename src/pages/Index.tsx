@@ -3,7 +3,6 @@ import WhyChooseUs from "@/components/WhyChooseUs";
 import BenefitsSection from "@/components/BenefitsSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import CTASection from "@/components/CTASection";
-import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 
 const Index = () => {
