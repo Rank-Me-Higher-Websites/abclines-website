@@ -1,4 +1,3 @@
-import Navbar from "@/components/Navbar" // remove
 import HeroSection from "@/components/HeroSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import BenefitsSection from "@/components/BenefitsSection";
