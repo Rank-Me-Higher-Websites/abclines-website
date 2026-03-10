@@ -4,7 +4,7 @@ import heroTrucks from "@/assets/hero-trucks.jpg";
 
 const HeroSection = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-20">
+    <section className="relative min-h-screen flex items-center">
       {/* Background image */}
       <div className="absolute inset-0">
         <img src={heroTrucks} alt="ABC Lines fleet of semi trucks" className="w-full h-full object-cover" />
@@ -12,10 +12,16 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 container mx-auto px-4 py-16">
-        {/* Urgency badge */}
-        <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-8">
-          <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          Hiring Now – Only 5 Spots Left
+        {/* Logo + Urgency */}
+        <div className="flex flex-wrap items-center gap-4 mb-8">
+          <div className="border border-foreground/30 rounded-lg px-3 py-1.5">
+            <span className="text-foreground font-extrabold text-lg tracking-tight">ABC</span>
+            <span className="block text-foreground/60 text-[10px] font-semibold tracking-[0.25em] -mt-1">LINES</span>
+          </div>
+          <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            Hiring Now – Only 5 Spots Left
+          </div>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -90,11 +96,10 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Right side - floating stat cards over truck image */}
+          {/* Right side - floating stat cards */}
           <div className="hidden lg:block relative">
             <div className="relative rounded-2xl overflow-hidden">
               <img src={heroTrucks} alt="ABC Lines fleet" className="w-full h-80 object-cover rounded-2xl" />
-              {/* Floating stat cards */}
               <div className="absolute bottom-4 left-4 stat-card rounded-xl px-5 py-3 shadow-xl">
                 <p className="text-2xl font-black text-highlight">$1,800+</p>
                 <p className="text-xs font-medium text-muted-foreground">Weekly Earnings</p>
