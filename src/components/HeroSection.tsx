@@ -9,6 +9,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Button } from "@/components/ui/button";
 import heroTrucks from "@/assets/hero-trucks.jpg";
 import abcLogo from "@/assets/abc-logo.png";
+import { useEffect, useState } from "react";
 
 const heroSchema = z.object({
   fullName: z.string().trim().min(2, "Name is required").max(100),
@@ -88,6 +89,12 @@ const HeroForm = () => {
 };
 
 const HeroSection = () => {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setMounted(true), 100);
+    return () => clearTimeout(t);
+  }, []);
+
   return (
     <section className="relative flex items-start">
       <div className="absolute inset-0">
@@ -96,7 +103,11 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
-        <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-4 mb-4 sm:mb-8">
+        <div
+          className={`flex flex-row flex-wrap items-center gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
+            mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+          }`}
+        >
           <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
           <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider">
             <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
@@ -110,7 +121,11 @@ const HeroSection = () => {
 
         <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           {/* Left - Copy */}
-          <div className="order-1">
+          <div
+            className={`order-1 transition-all duration-700 delay-200 ${
+              mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
+          >
             <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] mb-3 sm:mb-6">
               Miles for Drivers.
               <br />
@@ -141,12 +156,20 @@ const HeroSection = () => {
           </div>
 
           {/* Right - Quick Contact Form */}
-          <div className="order-2">
+          <div
+            className={`order-2 transition-all duration-700 delay-300 ${
+              mounted ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
+            }`}
+          >
             <HeroForm />
           </div>
 
           {/* CTA buttons below form on mobile, below copy on desktop */}
-          <div className="order-3 lg:order-3 lg:col-span-2 lg:max-w-xl">
+          <div
+            className={`order-3 lg:order-3 lg:col-span-2 lg:max-w-xl transition-all duration-700 delay-500 ${
+              mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+            }`}
+          >
             <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
               <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
                 <a href="#driver-form">

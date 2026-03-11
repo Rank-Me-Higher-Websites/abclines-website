@@ -1,13 +1,26 @@
 import { ArrowRight, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
 
 const CTASection = () => {
+  const { ref, isVisible } = useScrollReveal();
+  const loads = useAnimatedCounter(10, isVisible, 1200);
+  const onTime = useAnimatedCounter(99.2, isVisible, 1500, 1);
+  const states = useAnimatedCounter(50, isVisible, 1000);
+
   return (
     <section id="apply" className="relative py-12 sm:py-24 overflow-hidden">
       <div className="absolute inset-0 section-darker" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] rounded-full bg-primary/5 blur-3xl" />
+      <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-primary/3 blur-3xl" />
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 text-center">
+      <div
+        ref={ref}
+        className={`relative z-10 container mx-auto px-4 sm:px-6 text-center transition-all duration-700 ${
+          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+        }`}
+      >
         <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-4 sm:mb-8">
           <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
           Limited Positions Available
@@ -46,17 +59,17 @@ const CTASection = () => {
 
         <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-4 sm:gap-8 text-center">
           <div>
-            <p className="text-xl sm:text-3xl font-black text-highlight">10K+</p>
+            <p className="text-xl sm:text-3xl font-black text-highlight">{Math.round(loads)}K+</p>
             <p className="text-muted-foreground text-[10px] sm:text-sm">Loads Delivered</p>
           </div>
           <div className="hidden sm:block w-px h-12 bg-border" />
           <div>
-            <p className="text-xl sm:text-3xl font-black text-foreground">99.2%</p>
+            <p className="text-xl sm:text-3xl font-black text-foreground">{onTime.toFixed(1)}%</p>
             <p className="text-muted-foreground text-[10px] sm:text-sm">On-Time Rate</p>
           </div>
           <div className="hidden sm:block w-px h-12 bg-border" />
           <div>
-            <p className="text-xl sm:text-3xl font-black text-foreground">50</p>
+            <p className="text-xl sm:text-3xl font-black text-foreground">{Math.round(states)}</p>
             <p className="text-muted-foreground text-[10px] sm:text-sm">States Covered</p>
           </div>
           <div className="hidden sm:block w-px h-12 bg-border" />

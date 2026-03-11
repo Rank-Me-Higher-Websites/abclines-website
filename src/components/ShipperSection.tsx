@@ -1,5 +1,6 @@
 import { Package, Headphones, MapPin, Shield } from "lucide-react";
 import ShipperForm from "./ShipperForm";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const services = [
   { icon: Package, name: "Dry Van Transportation", desc: "Full truckload dry freight, coast to coast" },
@@ -16,11 +17,23 @@ const painPoints = [
 ];
 
 const ShipperSection = () => {
+  const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
+  const { ref: cardsRef, isVisible: cardsVisible } = useScrollReveal();
+  const { ref: painRef, isVisible: painVisible } = useScrollReveal();
+
   return (
     <section id="shippers" className="relative py-12 sm:py-24 overflow-hidden">
-      <div className="absolute inset-0 section-darker" />
+      <div className="absolute inset-0 section-darker dot-pattern" />
+      {/* Decorative glow */}
+      <div className="absolute top-1/3 right-0 w-96 h-96 rounded-full bg-primary/4 blur-3xl" />
+
       <div className="relative z-10 container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-8 sm:mb-16">
+        <div
+          ref={headingRef}
+          className={`text-center mb-8 sm:mb-16 transition-all duration-700 ${
+            headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+          }`}
+        >
           <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
             <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">For Shippers & Brokers</span>
@@ -35,9 +48,15 @@ const ShipperSection = () => {
         </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4 mb-8 sm:mb-16">
+        <div ref={cardsRef} className="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4 mb-8 sm:mb-16">
           {services.map((s, i) => (
-            <div key={i} className="bg-card-gradient border border-border rounded-xl p-3 sm:p-5 text-center hover:border-primary/50 transition-colors">
+            <div
+              key={i}
+              className={`bg-card-gradient border border-border rounded-xl p-3 sm:p-5 text-center card-hover hover:border-primary/50 transition-all duration-500 ${
+                cardsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              }`}
+              style={{ transitionDelay: `${i * 100}ms` }}
+            >
               <s.icon className="w-5 sm:w-8 h-5 sm:h-8 text-highlight mx-auto mb-1.5 sm:mb-3" />
               <p className="font-bold text-foreground text-[11px] sm:text-sm mb-0.5 sm:mb-1">{s.name}</p>
               <p className="text-muted-foreground text-[9px] sm:text-xs">{s.desc}</p>
@@ -48,13 +67,19 @@ const ShipperSection = () => {
         {/* Pain Points + Form */}
         <div id="shipper-form" className="scroll-mt-16" />
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
-          <div>
+          <div ref={painRef}>
             <h3 className="text-lg sm:text-2xl font-bold text-foreground mb-3 sm:mb-6">
               Tired of Carriers That <span className="text-highlight">Drop the Ball?</span>
             </h3>
-            <div className="space-y-3 sm:space-y-6">
+            <div className="space-y-3 sm:space-y-6 accent-line-left">
               {painPoints.map((pp, i) => (
-                <div key={i} className="flex gap-2.5 sm:gap-4">
+                <div
+                  key={i}
+                  className={`flex gap-2.5 sm:gap-4 transition-all duration-500 ${
+                    painVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
+                  }`}
+                  style={{ transitionDelay: `${i * 100}ms` }}
+                >
                   <div className="w-6 sm:w-8 h-6 sm:h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-highlight font-bold text-[10px] sm:text-sm">{i + 1}</span>
                   </div>

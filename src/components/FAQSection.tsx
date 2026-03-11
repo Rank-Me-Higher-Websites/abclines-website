@@ -1,4 +1,5 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const driverFAQs = [
   { q: "What's the pay structure?", a: "80% of gross revenue. Expect 2,500–3,500 weekly miles with gross around $8K/week. Plus a $2,000 sign-up bonus, $2,500 unlimited referral bonus per driver, and clean inspection bonuses." },
@@ -16,10 +17,18 @@ const shipperFAQs = [
 ];
 
 const FAQSection = () => {
+  const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
+  const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
+
   return (
-    <section className="section-dark py-16 sm:py-24">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10 sm:mb-16">
+    <section className="section-dark py-16 sm:py-24 relative dot-pattern">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
+        <div
+          ref={headingRef}
+          className={`text-center mb-10 sm:mb-16 transition-all duration-700 ${
+            headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+          }`}
+        >
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="w-8 h-0.5 bg-primary" />
             <span className="text-highlight text-xs sm:text-sm font-bold uppercase tracking-wider">Frequently Asked Questions</span>
@@ -30,7 +39,12 @@ const FAQSection = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 sm:gap-12 max-w-5xl mx-auto">
+        <div
+          ref={contentRef}
+          className={`grid md:grid-cols-2 gap-8 sm:gap-12 max-w-5xl mx-auto transition-all duration-700 delay-200 ${
+            contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
           <div>
             <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-primary" />
