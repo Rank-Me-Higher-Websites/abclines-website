@@ -24,13 +24,16 @@ const OwnerOperatorForm = () => {
     defaultValues: { name: "", phone: "", mcNumber: "", yearsExperience: "" },
   });
 
-  const onSubmit = (data: OwnerOperatorFormData) => {
+  const onSubmit = async (data: OwnerOperatorFormData) => {
     void data;
+    await new Promise((r) => setTimeout(r, 800));
     toast.success("Application submitted! We'll contact you within 24 hours.", {
       description: "Check your phone for a call from our recruiting team.",
     });
     form.reset();
   };
+
+  const isSubmitting = form.formState.isSubmitting;
 
   return (
     <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
