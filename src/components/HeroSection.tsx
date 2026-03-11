@@ -1,6 +1,85 @@
-import { ArrowRight, Phone, TrendingUp, Truck, MapPin, Play } from "lucide-react";
+import { ArrowRight, Phone, TrendingUp, Truck, MapPin } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { z } from "zod";
+import { toast } from "sonner";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Button } from "@/components/ui/button";
 import heroTrucks from "@/assets/hero-trucks.jpg";
+
+const heroSchema = z.object({
+  fullName: z.string().trim().min(2, "Name is required").max(100),
+  phone: z.string().trim().min(10, "Valid phone required").max(20)
+    .regex(/^[\d\s\-\(\)\+]+$/, "Invalid phone format"),
+  email: z.string().trim().email("Valid email required").max(255),
+  message: z.string().trim().max(500).optional(),
+});
+
+type HeroFormData = z.infer<typeof heroSchema>;
+
+const HeroForm = () => {
+  const form = useForm<HeroFormData>({
+    resolver: zodResolver(heroSchema),
+    defaultValues: { fullName: "", phone: "", email: "", message: "" },
+  });
+
+  const onSubmit = (data: HeroFormData) => {
+    void data;
+    toast.success("We'll be in touch within 24 hours!", {
+      description: "Our team will reach out to discuss your needs.",
+    });
+    form.reset();
+  };
+
+  return (
+    <div className="bg-background/80 backdrop-blur-md border border-border rounded-2xl p-6">
+      <h3 className="text-lg font-bold text-foreground mb-1">Get Started Today</h3>
+      <p className="text-muted-foreground text-sm mb-5">Driver or shipper — we'll get back to you within 24 hours.</p>
+      <Form {...form}>
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-3">
+          <FormField control={form.control} name="fullName" render={({ field }) => (
+            <FormItem>
+              <FormLabel className="text-xs">Full Name *</FormLabel>
+              <FormControl><Input placeholder="John Smith" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+              <FormMessage />
+            </FormItem>
+          )} />
+          <div className="grid grid-cols-2 gap-3">
+            <FormField control={form.control} name="phone" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs">Phone *</FormLabel>
+                <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+            <FormField control={form.control} name="email" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs">Email *</FormLabel>
+                <FormControl><Input placeholder="john@email.com" type="email" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+          </div>
+          <FormField control={form.control} name="message" render={({ field }) => (
+            <FormItem>
+              <FormLabel className="text-xs">How can we help?</FormLabel>
+              <FormControl>
+                <Textarea placeholder="Looking for driving opportunities, need freight moved..." {...field} className="bg-secondary/60 border-border resize-none text-sm" rows={2} />
+              </FormControl>
+              <FormMessage />
+            </FormItem>
+          )} />
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 text-sm mt-1">
+            Contact Us
+            <ArrowRight className="w-4 h-4 ml-1" />
+          </Button>
+        </form>
+      </Form>
+    </div>
+  );
+};
 
 const HeroSection = () => {
   return (
@@ -86,18 +165,9 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Right - Video Placeholder */}
+          {/* Right - Quick Contact Form */}
           <div className="hidden lg:block">
-            <div className="aspect-video rounded-2xl border-2 border-border/50 bg-background/40 backdrop-blur-sm overflow-hidden flex items-center justify-center relative group cursor-pointer hover:border-primary/40 transition-colors">
-              {/* Replace the contents of this div with a video element or iframe */}
-              <div className="absolute inset-0 bg-card-gradient opacity-60" />
-              <div className="relative z-10 flex flex-col items-center gap-4">
-                <div className="w-16 h-16 rounded-full bg-primary/90 flex items-center justify-center glow-red group-hover:scale-110 transition-transform">
-                  <Play className="w-7 h-7 text-primary-foreground ml-1" />
-                </div>
-                <p className="text-foreground/70 text-sm font-semibold">Watch Our Story</p>
-              </div>
-            </div>
+            <HeroForm />
           </div>
         </div>
       </div>
