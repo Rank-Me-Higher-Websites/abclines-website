@@ -86,7 +86,7 @@ const OwnerOperatorSection = () => {
         <div id="driver-form" className="scroll-mt-16" />
         <div ref={rowRef} className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
-          <div>
+          <div ref={leftColRef}>
             <div
               ref={contentRef}
               className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 transition-all duration-700 ${
