@@ -106,7 +106,7 @@ const HeroSection = () => {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
         <div
-          className={`flex flex-row flex-wrap items-center gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
+          className={`flex flex-row flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
@@ -167,7 +167,7 @@ const HeroSection = () => {
             </div>
 
             {/* CTA buttons */}
-            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
+            <div className="flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-2.5 sm:gap-4 mb-4 sm:mb-6">
               <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base sm:flex-1 sm:max-w-[260px] justify-center w-full" asChild>
                 <a href="#driver-form">
                   I'm a Driver
