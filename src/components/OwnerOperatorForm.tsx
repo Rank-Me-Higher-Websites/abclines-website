@@ -90,9 +90,9 @@ const OwnerOperatorForm = () => {
             1099 position — business corporation required. $2,500 escrow applies.
           </p>
 
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
-            Get Started Today
-            <ArrowRight className="w-5 h-5 ml-1" />
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2" disabled={isSubmitting}>
+            {isSubmitting ? "Submitting..." : "Get Started Today"}
+            {!isSubmitting && <ArrowRight className="w-5 h-5 ml-1" />}
           </Button>
         </form>
       </Form>

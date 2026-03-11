@@ -26,13 +26,16 @@ const HeroForm = () => {
     defaultValues: { fullName: "", phone: "", email: "", message: "" },
   });
 
-  const onSubmit = (data: HeroFormData) => {
+  const onSubmit = async (data: HeroFormData) => {
     void data;
+    await new Promise((r) => setTimeout(r, 800));
     toast.success("We'll be in touch within 24 hours!", {
       description: "Our team will reach out to discuss your needs.",
     });
     form.reset();
   };
+
+  const isSubmitting = form.formState.isSubmitting;
 
   return (
     <div className="bg-background/80 backdrop-blur-md border border-border rounded-2xl p-5 sm:p-6">
@@ -72,9 +75,9 @@ const HeroForm = () => {
               <FormMessage />
             </FormItem>
           )} />
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 text-sm mt-1">
-            Contact Us
-            <ArrowRight className="w-4 h-4 ml-1" />
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 text-sm mt-1" disabled={isSubmitting}>
+            {isSubmitting ? "Submitting..." : "Contact Us"}
+            {!isSubmitting && <ArrowRight className="w-4 h-4 ml-1" />}
           </Button>
         </form>
       </Form>

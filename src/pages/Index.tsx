@@ -21,7 +21,12 @@ const Index = () => {
       <FloatingCTA />
       <div className="border-t border-border py-8 section-darker text-center">
         <img src={abcLogo} alt="ABC Lines logo" className="h-24 sm:h-32 w-auto mx-auto mb-3" />
-        <p className="text-muted-foreground text-xs">© {new Date().getFullYear()} ABC Lines. All rights reserved.</p>
+        <p className="text-muted-foreground text-xs mb-2">© {new Date().getFullYear()} ABC Lines. All rights reserved.</p>
+        <div className="flex items-center justify-center gap-4 text-xs text-muted-foreground">
+          <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
+          <span className="text-border">|</span>
+          <a href="#" className="hover:text-foreground transition-colors">Terms of Service</a>
+        </div>
       </div>
     </div>
   );

@@ -98,9 +98,9 @@ const ShipperForm = () => {
             </FormItem>
           )} />
 
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
-            Get a Free Quote
-            <ArrowRight className="w-5 h-5 ml-1" />
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2" disabled={isSubmitting}>
+            {isSubmitting ? "Submitting..." : "Get a Free Quote"}
+            {!isSubmitting && <ArrowRight className="w-5 h-5 ml-1" />}
           </Button>
         </form>
       </Form>

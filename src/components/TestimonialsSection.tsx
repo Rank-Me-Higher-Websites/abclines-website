@@ -3,37 +3,37 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const driverTestimonials = [
   {
-    name: "Driver Testimonial",
+    name: "Marcus T.",
     role: "OTR Owner-Operator",
     text: "Best company I've worked with. They keep their promises — consistent miles, on-time pay, and real support when you need it.",
-    initials: "OO",
+    initials: "MT",
   },
   {
-    name: "Driver Testimonial",
+    name: "James R.",
     role: "Regional Driver",
     text: "I was skeptical at first, but ABC Lines delivered. The equipment is well-maintained, dispatchers are professional, and I'm home when they say I'll be home.",
-    initials: "RD",
+    initials: "JR",
   },
   {
-    name: "Driver Testimonial",
+    name: "Carlos M.",
     role: "OTR Driver",
     text: "After years in trucking, ABC is the first company where I feel respected. No forced dispatch, no games. Just good miles and honest communication.",
-    initials: "OD",
+    initials: "CM",
   },
 ];
 
 const shipperTestimonials = [
   {
-    name: "Shipper Testimonial",
+    name: "Sarah K.",
     role: "Logistics Manager",
     text: "We switched to ABC Lines after dealing with missed pickups from other carriers. Since then — reliable service and exceptional communication every time.",
-    initials: "LM",
+    initials: "SK",
   },
   {
-    name: "Shipper Testimonial",
+    name: "David L.",
     role: "Supply Chain Director",
     text: "Finding a carrier that actually shows up on time and communicates proactively was a challenge until we partnered with ABC Lines.",
-    initials: "SC",
+    initials: "DL",
   },
 ];
 
