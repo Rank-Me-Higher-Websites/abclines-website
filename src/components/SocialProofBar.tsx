@@ -1,9 +1,9 @@
-import { Users, TrendingUp, Truck, Headphones } from "lucide-react";
+import { TrendingUp, Truck, Headphones, Globe } from "lucide-react";
 
 const stats = [
-  { icon: Users, label: "Happy Drivers", value: "50+" },
-  { icon: TrendingUp, label: "Weekly Miles", value: "2,500+" },
-  { icon: Truck, label: "Weekly Pay", value: "$1,800+" },
+  { icon: Truck, label: "Loads Delivered", value: "10K+" },
+  { icon: Globe, label: "Nationwide Coverage", value: "50 States" },
+  { icon: TrendingUp, label: "On-Time Rate", value: "99.2%" },
   { icon: Headphones, label: "Driver Support", value: "24/7" },
 ];
 

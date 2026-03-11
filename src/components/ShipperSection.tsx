@@ -1,21 +1,17 @@
-import { Package, Snowflake, Layers, Zap, Clock, Shield, Truck, Train } from "lucide-react";
+import { Package, Headphones, MapPin, Shield } from "lucide-react";
 import ShipperForm from "./ShipperForm";
 
 const services = [
-  { icon: Package, name: "Dry Van (FTL)", desc: "Full truckload dry freight, coast to coast" },
-  { icon: Snowflake, name: "Reefer", desc: "Temperature-controlled for perishables" },
-  { icon: Layers, name: "Flatbed", desc: "Oversized & heavy haul specialists" },
-  { icon: Truck, name: "LTL", desc: "Cost-effective partial load shipping" },
-  { icon: Zap, name: "Expedited", desc: "Time-critical, same-day & next-day" },
-  { icon: Clock, name: "Dedicated", desc: "Consistent capacity, dedicated drivers" },
-  { icon: Train, name: "Intermodal", desc: "Rail + truck for long-haul savings" },
-  { icon: Shield, name: "Insured & Bonded", desc: "Full cargo insurance on every load" },
+  { icon: Package, name: "Dry Van Transportation", desc: "Full truckload dry freight, coast to coast" },
+  { icon: MapPin, name: "Regional & OTR", desc: "Flexible coverage across all 50 states" },
+  { icon: Headphones, name: "24/7 Dispatch Support", desc: "Round-the-clock coordination & tracking" },
+  { icon: Shield, name: "Dedicated Lanes", desc: "Consistent capacity for your regular routes" },
 ];
 
 const painPoints = [
-  { problem: "Late pickups & missed appointments", solution: "98.5% on-time pickup rate with GPS-tracked fleet" },
+  { problem: "Late pickups & missed appointments", solution: "99.2% on-time pickup rate with GPS-tracked fleet" },
   { problem: "No visibility on your freight", solution: "Real-time tracking & proactive status updates" },
-  { problem: "Damage claims & freight loss", solution: "Full cargo insurance + professional load securement" },
+  { problem: "Damage claims & freight loss", solution: "Professional load securement on every haul" },
   { problem: "Unreturned calls & poor communication", solution: "Dedicated account manager with direct line" },
 ];
 
@@ -71,7 +67,7 @@ const ShipperSection = () => {
 
             {/* Trust Signals */}
             <div className="mt-8 flex flex-wrap gap-3">
-              {["MC# Licensed", "FMCSA Registered", "$1M Cargo Insurance", "CSA Compliant"].map((badge, i) => (
+              {["MC# Licensed", "FMCSA Registered", "5+ Years Experience", "Nationwide Coverage"].map((badge, i) => (
                 <span key={i} className="bg-secondary border border-border rounded-full px-4 py-1.5 text-xs font-semibold text-foreground">
                   {badge}
                 </span>

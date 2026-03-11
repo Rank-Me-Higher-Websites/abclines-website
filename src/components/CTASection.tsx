@@ -38,31 +38,31 @@ const CTASection = () => {
 
         <div className="flex items-center justify-center gap-3 mb-12">
           <Phone className="w-4 h-4 text-muted-foreground" />
-          <a href="tel:6302965235" className="text-foreground font-semibold hover:text-highlight transition-colors">
-            (630) 296-5235
+          <a href="tel:16302965235" className="text-foreground font-semibold hover:text-highlight transition-colors">
+            1-630-296-5235
           </a>
-          <span className="text-muted-foreground text-sm">— Call us anytime</span>
+          <span className="text-muted-foreground text-sm">· Mon-Fri 6AM-8PM MST</span>
         </div>
 
         <div className="flex flex-wrap justify-center gap-8 text-center">
           <div>
-            <p className="text-3xl font-black text-highlight">$1,800+</p>
-            <p className="text-muted-foreground text-sm">Weekly Avg Pay</p>
+            <p className="text-3xl font-black text-highlight">10K+</p>
+            <p className="text-muted-foreground text-sm">Loads Delivered</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">98.5%</p>
+            <p className="text-3xl font-black text-foreground">99.2%</p>
             <p className="text-muted-foreground text-sm">On-Time Rate</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">48</p>
+            <p className="text-3xl font-black text-foreground">50</p>
             <p className="text-muted-foreground text-sm">States Covered</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">50+</p>
-            <p className="text-muted-foreground text-sm">Happy Drivers</p>
+            <p className="text-3xl font-black text-foreground">Since 2020</p>
+            <p className="text-muted-foreground text-sm">Trusted Partner</p>
           </div>
         </div>
       </div>

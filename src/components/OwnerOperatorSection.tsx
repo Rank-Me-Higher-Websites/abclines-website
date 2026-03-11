@@ -4,11 +4,11 @@ import driverWalking from "@/assets/driver-walking.jpg";
 import truckCloseup from "@/assets/truck-closeup.jpg";
 
 const benefits = [
-  "2,500+ miles per week guaranteed",
+  "Consistent miles, every week",
   "No-touch dry van freight",
   "Home time that actually happens",
   "24/7 driver support (real humans)",
-  "2022+ late-model equipment",
+  "Modern, well-maintained equipment",
   "Direct deposit every Friday",
 ];
 
@@ -26,7 +26,7 @@ const OwnerOperatorSection = () => {
             No BS. Just Miles, Money, and <span className="text-highlight">Respect.</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto mt-4">
-            Stop chasing loads. Start running consistent miles with steady pay, modern equipment, and a team that treats you like a professional.
+            Stop chasing loads. Start running consistent miles with competitive pay, modern equipment, and a team that treats you like a professional.
           </p>
         </div>
 
@@ -43,18 +43,18 @@ const OwnerOperatorSection = () => {
               <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-2xl px-6 py-4 shadow-2xl flex gap-6">
                 <div className="text-center">
                   <DollarSign className="w-4 h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-lg font-black text-highlight">$1,800</p>
-                  <p className="text-[10px] text-muted-foreground">Weekly Avg</p>
+                  <p className="text-lg font-black text-highlight">Top Pay</p>
+                  <p className="text-[10px] text-muted-foreground">Competitive</p>
                 </div>
                 <div className="text-center">
                   <MapPin className="w-4 h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-lg font-black text-highlight">2,500+</p>
-                  <p className="text-[10px] text-muted-foreground">Miles/Week</p>
+                  <p className="text-lg font-black text-highlight">50</p>
+                  <p className="text-[10px] text-muted-foreground">States</p>
                 </div>
                 <div className="text-center">
                   <Truck className="w-4 h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-lg font-black text-highlight">2022+</p>
-                  <p className="text-[10px] text-muted-foreground">Model Trucks</p>
+                  <p className="text-lg font-black text-highlight">Modern</p>
+                  <p className="text-[10px] text-muted-foreground">Fleet</p>
                 </div>
               </div>
             </div>
