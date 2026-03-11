@@ -1,5 +1,7 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 
 const driverFAQs = [
   { q: "What's the pay structure?", a: "80% of gross revenue. Expect 2,500–3,500 weekly miles with gross around $8K/week. Plus a $2,000 sign-up bonus, $2,500 unlimited referral bonus per driver, and clean inspection bonuses." },
@@ -74,6 +76,22 @@ const FAQSection = () => {
               ))}
             </Accordion>
           </div>
+        </div>
+
+        {/* CTA below FAQs */}
+        <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 mt-8 sm:mt-14">
+          <Button variant="hero" size="lg" className="px-6 sm:px-10 py-4 sm:py-6 text-sm sm:text-base justify-center" asChild>
+            <a href="#driver-form">
+              Apply as Owner-Operator
+              <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+            </a>
+          </Button>
+          <Button variant="heroOutline" size="lg" className="px-6 sm:px-10 py-4 sm:py-6 text-sm sm:text-base justify-center" asChild>
+            <a href="#shipper-form">
+              Request a Shipping Quote
+              <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+            </a>
+          </Button>
         </div>
       </div>
     </section>
