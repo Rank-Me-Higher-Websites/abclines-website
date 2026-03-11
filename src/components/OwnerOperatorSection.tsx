@@ -90,19 +90,19 @@ const OwnerOperatorSection = () => {
           <div ref={leftColRef}>
             <div
               ref={contentRef}
-              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 transition-all duration-700 ${
+              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 pb-14 sm:pb-16 transition-all duration-700 ${
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
               <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative">
-                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-60 sm:h-72 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-110" />
+                <img src={truckCloseup} alt="ABC Lines truck" className="block w-full h-60 sm:h-72 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
               <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative">
-                <img src={driverWalking} alt="ABC Lines driver" className="w-full h-60 sm:h-72 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-110" />
+                <img src={driverWalking} alt="ABC Lines driver" className="block w-full h-60 sm:h-72 lg:h-80 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="absolute bottom-3 lg:-bottom-6 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-border/60 shadow-[0_4px_20px_-4px_hsl(0_72%_51%/0.2)] lg:shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
+              <div className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-border/60 shadow-[0_4px_20px_-4px_hsl(0_72%_51%/0.2)] lg:shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
                 <div className="text-center group cursor-default">
                   <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
                     <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
