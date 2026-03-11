@@ -34,15 +34,15 @@ const OwnerOperatorForm = () => {
   };
 
   return (
-    <div className="bg-card-gradient border border-border rounded-2xl p-8">
-      <h3 className="text-xl font-bold text-foreground mb-2">Start Driving With Us</h3>
-      <p className="text-muted-foreground text-sm mb-6">Fill out this quick form — we'll call you within 24 hours.</p>
+    <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
+      <h3 className="text-lg sm:text-xl font-bold text-foreground mb-2">Start Driving With Us</h3>
+      <p className="text-muted-foreground text-xs sm:text-sm mb-4 sm:mb-6">Fill out this quick form — we'll call you within 24 hours.</p>
 
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-3 sm:space-y-4">
           <FormField control={form.control} name="name" render={({ field }) => (
             <FormItem>
-              <FormLabel>Full Name *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Full Name *</FormLabel>
               <FormControl><Input placeholder="John Smith" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
@@ -50,7 +50,7 @@ const OwnerOperatorForm = () => {
 
           <FormField control={form.control} name="phone" render={({ field }) => (
             <FormItem>
-              <FormLabel>Phone Number *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Phone Number *</FormLabel>
               <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
@@ -58,7 +58,7 @@ const OwnerOperatorForm = () => {
 
           <FormField control={form.control} name="mcNumber" render={({ field }) => (
             <FormItem>
-              <FormLabel>MC# (if applicable)</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">MC# (if applicable)</FormLabel>
               <FormControl><Input placeholder="MC-123456" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
@@ -66,7 +66,7 @@ const OwnerOperatorForm = () => {
 
           <FormField control={form.control} name="equipmentType" render={({ field }) => (
             <FormItem>
-              <FormLabel>Equipment Type *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Equipment Type *</FormLabel>
               <Select onValueChange={field.onChange} value={field.value}>
                 <FormControl>
                   <SelectTrigger className="bg-secondary border-border">
@@ -86,7 +86,7 @@ const OwnerOperatorForm = () => {
 
           <FormField control={form.control} name="yearsExperience" render={({ field }) => (
             <FormItem>
-              <FormLabel>Years of Experience *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Years of Experience *</FormLabel>
               <Select onValueChange={field.onChange} value={field.value}>
                 <FormControl>
                   <SelectTrigger className="bg-secondary border-border">
@@ -104,7 +104,7 @@ const OwnerOperatorForm = () => {
             </FormItem>
           )} />
 
-          <Button type="submit" variant="hero" size="lg" className="w-full py-6 text-base mt-2">
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
             Get Started Today
             <ArrowRight className="w-5 h-5 ml-1" />
           </Button>
