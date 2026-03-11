@@ -1,4 +1,5 @@
 import { Check, DollarSign, MapPin, Truck } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import AnimatedLines from "./AnimatedLines";
 import OwnerOperatorForm from "./OwnerOperatorForm";
 import driverWalking from "@/assets/driver-walking.jpg";
@@ -21,6 +22,42 @@ const OwnerOperatorSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
   const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
   const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
+  const rowRef = useRef<HTMLDivElement>(null);
+  const formRef = useRef<HTMLDivElement>(null);
+  const [formOffset, setFormOffset] = useState(0);
+
+  useEffect(() => {
+    const updateFormPosition = () => {
+      if (window.innerWidth < 1024) {
+        setFormOffset(0);
+        return;
+      }
+
+      const row = rowRef.current;
+      const form = formRef.current;
+
+      if (!row || !form) return;
+
+      const rowTop = row.getBoundingClientRect().top + window.scrollY;
+      const rowHeight = row.offsetHeight;
+      const formHeight = form.offsetHeight;
+      const topOffset = 32;
+      const maxTravel = Math.max(rowHeight - formHeight, 0);
+      const scrollProgress = window.scrollY - rowTop + topOffset;
+      const nextOffset = Math.max(0, Math.min(scrollProgress, maxTravel));
+
+      setFormOffset(nextOffset);
+    };
+
+    updateFormPosition();
+    window.addEventListener("scroll", updateFormPosition, { passive: true });
+    window.addEventListener("resize", updateFormPosition);
+
+    return () => {
+      window.removeEventListener("scroll", updateFormPosition);
+      window.removeEventListener("resize", updateFormPosition);
+    };
+  }, []);
 
   return (
     <section id="drivers" className="section-dark py-10 sm:py-16 relative glow-accent dot-pattern">
@@ -46,7 +83,7 @@ const OwnerOperatorSection = () => {
         </div>
 
         <div id="driver-form" className="scroll-mt-16" />
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
+        <div ref={rowRef} className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
           <div>
             <div
@@ -63,10 +100,7 @@ const OwnerOperatorSection = () => {
                 <img src={driverWalking} alt="ABC Lines driver" className="w-full h-36 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8
-                bg-gradient-to-r from-background via-card to-background border border-border/60
-                shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm
-                hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
+              <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-border/60 shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
                 <div className="text-center group cursor-default">
                   <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
                     <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
@@ -106,8 +140,7 @@ const OwnerOperatorSection = () => {
                   }`}
                   style={{ transitionDelay: `${i * 80}ms` }}
                 >
-                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0
-                    group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
+                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
                     <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
                   </div>
                   <span className="text-foreground font-medium text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{benefit}</span>
@@ -118,7 +151,11 @@ const OwnerOperatorSection = () => {
 
           {/* Right - Form */}
           <div className="lg:self-start">
-            <div className="lg:sticky lg:top-8">
+            <div
+              ref={formRef}
+              className="will-change-transform"
+              style={{ transform: `translate3d(0, ${formOffset}px, 0)` }}
+            >
               <OwnerOperatorForm />
             </div>
           </div>
