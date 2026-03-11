@@ -112,13 +112,26 @@ const HeroSection = () => {
         >
           <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-4">
             <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
-            <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 sm:ml-0">
-              <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
+            {/* Mobile: inline with logo */}
+            <div className="inline-flex sm:hidden items-center gap-1.5 badge-urgency px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2">
+              <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
+            </div>
+            {/* Desktop: inline with logo */}
+            <div className="hidden lg:inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               Trusted Since 2020 · Woodridge, IL
             </div>
             <div className="hidden lg:inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite_0.5s]">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               Now Hiring Drivers & Accepting Freight
+            </div>
+          </div>
+          {/* Tablet: centered below logo */}
+          <div className="hidden sm:flex lg:hidden justify-center mt-3">
+            <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
             </div>
           </div>
         </div>
