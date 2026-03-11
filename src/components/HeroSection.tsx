@@ -161,14 +161,14 @@ const HeroSection = () => {
             </div>
 
             {/* CTA buttons */}
-            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
-              <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto sm:min-w-[220px] justify-center" asChild>
+            <div className="grid grid-cols-2 sm:flex sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
+              <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base sm:flex-1 sm:max-w-[260px] justify-center" asChild>
                 <a href="#driver-form">
                   I'm a Driver
                   <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>
               </Button>
-              <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto sm:min-w-[220px] justify-center" asChild>
+              <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base sm:flex-1 sm:max-w-[260px] justify-center" asChild>
                 <a href="#shipper-form">
                   I Need Freight Moved
                   <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
