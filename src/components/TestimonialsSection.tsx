@@ -1,3 +1,6 @@
+import { useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
 const driverTestimonials = [
   {
     name: "Driver Testimonial",
@@ -56,6 +59,56 @@ const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string;
   </div>
 );
 
+const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; label: string }) => {
+  const [current, setCurrent] = useState(0);
+
+  return (
+    <div>
+      <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
+        <span className="w-3 h-3 rounded-full bg-primary" /> {label}
+      </h3>
+
+      {/* Mobile carousel */}
+      <div className="md:hidden">
+        <div className="overflow-hidden">
+          <TestimonialCard t={items[current]} />
+        </div>
+        <div className="flex items-center justify-center gap-4 mt-4">
+          <button
+            onClick={() => setCurrent((p) => (p - 1 + items.length) % items.length)}
+            className="w-8 h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
+            aria-label="Previous"
+          >
+            <ChevronLeft className="w-4 h-4 text-foreground" />
+          </button>
+          <div className="flex gap-1.5">
+            {items.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => setCurrent(i)}
+                className={`w-2 h-2 rounded-full transition-colors ${i === current ? "bg-primary" : "bg-muted-foreground/30"}`}
+                aria-label={`Go to slide ${i + 1}`}
+              />
+            ))}
+          </div>
+          <button
+            onClick={() => setCurrent((p) => (p + 1) % items.length)}
+            className="w-8 h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
+            aria-label="Next"
+          >
+            <ChevronRight className="w-4 h-4 text-foreground" />
+          </button>
+        </div>
+      </div>
+
+      {/* Desktop grid */}
+      <div className={`hidden md:grid gap-6 ${items.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
+        {items.map((t, i) => <TestimonialCard key={i} t={t} />)}
+      </div>
+    </div>
+  );
+};
+
 const TestimonialsSection = () => {
   return (
     <section className="section-dark py-16 sm:py-24">
@@ -72,18 +125,9 @@ const TestimonialsSection = () => {
           <p className="text-muted-foreground text-xs sm:text-sm mt-3">* Representative testimonials based on driver and shipper feedback</p>
         </div>
 
-        <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
-          <span className="w-3 h-3 rounded-full bg-primary" /> What Our Drivers Say
-        </h3>
-        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-12">
-          {driverTestimonials.map((t, i) => <TestimonialCard key={i} t={t} />)}
-        </div>
-
-        <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
-          <span className="w-3 h-3 rounded-full bg-primary" /> What Our Shippers Say
-        </h3>
-        <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
-          {shipperTestimonials.map((t, i) => <TestimonialCard key={i} t={t} />)}
+        <div className="space-y-8 sm:space-y-12">
+          <MobileCarousel items={driverTestimonials} label="What Our Drivers Say" />
+          <MobileCarousel items={shipperTestimonials} label="What Our Shippers Say" />
         </div>
       </div>
     </section>
