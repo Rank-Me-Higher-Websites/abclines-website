@@ -93,18 +93,9 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Right - Video Placeholder */}
+          {/* Right - Quick Contact Form */}
           <div className="hidden lg:block">
-            <div className="aspect-video rounded-2xl border-2 border-border/50 bg-background/40 backdrop-blur-sm overflow-hidden flex items-center justify-center relative group cursor-pointer hover:border-primary/40 transition-colors">
-              {/* Replace the contents of this div with a video element or iframe */}
-              <div className="absolute inset-0 bg-card-gradient opacity-60" />
-              <div className="relative z-10 flex flex-col items-center gap-4">
-                <div className="w-16 h-16 rounded-full bg-primary/90 flex items-center justify-center glow-red group-hover:scale-110 transition-transform">
-                  <Play className="w-7 h-7 text-primary-foreground ml-1" />
-                </div>
-                <p className="text-foreground/70 text-sm font-semibold">Watch Our Story</p>
-              </div>
-            </div>
+            <HeroForm />
           </div>
         </div>
       </div>
