@@ -1,4 +1,5 @@
 import HeroSection from "@/components/HeroSection";
+import abcLogo from "@/assets/abc-logo.png";
 import SocialProofBar from "@/components/SocialProofBar";
 import OwnerOperatorSection from "@/components/OwnerOperatorSection";
 import ShipperSection from "@/components/ShipperSection";
