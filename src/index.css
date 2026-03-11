@@ -182,3 +182,41 @@
     padding-left: 1rem;
   }
 }
+
+/* Animated background keyframes */
+@keyframes float-dot {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.4; }
+  50% { transform: translateY(-20px) scale(1.3); opacity: 0.8; }
+}
+
+@keyframes slide-h {
+  0% { transform: translateX(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateX(300%); opacity: 0; }
+}
+
+@keyframes slide-v {
+  0% { transform: translateY(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(400%); opacity: 0; }
+}
+
+@keyframes sweep-line {
+  0% { transform: translateX(-30%) rotate(var(--tw-rotate, -15deg)); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(30%) rotate(var(--tw-rotate, -15deg)); opacity: 0; }
+}
+
+@keyframes float-shape {
+  0%, 100% { transform: rotate(var(--tw-rotate, 0deg)) translateY(0) scale(1); opacity: 0.3; }
+  50% { transform: rotate(var(--tw-rotate, 0deg)) translateY(-15px) scale(1.1); opacity: 0.6; }
+}
+
+.animate-float-dot { animation: float-dot var(--dur, 6s) ease-in-out infinite; }
+.animate-slide-h { animation: slide-h var(--dur, 8s) linear infinite; }
+.animate-slide-v { animation: slide-v var(--dur, 10s) linear infinite; }
+.animate-sweep-line { animation: sweep-line var(--dur, 7s) ease-in-out infinite; }
+.animate-float-shape { animation: float-shape var(--dur, 8s) ease-in-out infinite; }
