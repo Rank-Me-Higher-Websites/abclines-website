@@ -84,7 +84,6 @@ const OwnerOperatorSection = () => {
           </p>
         </div>
 
-        <div id="driver-form" className="scroll-mt-[160px] sm:scroll-mt-16" />
         <div ref={rowRef} className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
           <div ref={leftColRef}>
@@ -94,11 +93,11 @@ const OwnerOperatorSection = () => {
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative aspect-[3/4] sm:aspect-[3/4] lg:aspect-[3/4]">
+              <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative aspect-[3/4]">
                 <img src={truckCloseup} alt="ABC Lines truck" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative aspect-[3/4] sm:aspect-[3/4] lg:aspect-[3/4]">
+              <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative aspect-[3/4]">
                 <img src={driverWalking} alt="ABC Lines driver" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
@@ -152,7 +151,7 @@ const OwnerOperatorSection = () => {
           </div>
 
           {/* Right - Form */}
-          <div className="lg:self-start">
+          <div id="driver-form" className="scroll-mt-24 sm:scroll-mt-16 lg:self-start">
             <div
               ref={formRef}
               className="will-change-transform"
