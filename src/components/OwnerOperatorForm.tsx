@@ -13,7 +13,6 @@ const ownerOperatorSchema = z.object({
   phone: z.string().trim().min(10, "Valid phone number required").max(20)
     .regex(/^[\d\s\-\(\)\+]+$/, "Invalid phone format"),
   mcNumber: z.string().trim().max(20).optional(),
-  equipmentType: z.string().min(1, "Select equipment type"),
   yearsExperience: z.string().min(1, "Select experience level"),
 });
 
