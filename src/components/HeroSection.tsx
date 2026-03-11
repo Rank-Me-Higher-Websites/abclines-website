@@ -106,18 +106,20 @@ const HeroSection = () => {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
         <div
-          className={`flex flex-row flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
+          className={`mb-4 sm:mb-8 transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
-          <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 sm:ml-0">
-            <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
-            Trusted Since 2020 · Woodridge, IL
-          </div>
-          <div className="hidden lg:inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite_0.5s]">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Now Hiring Drivers & Accepting Freight
+          <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-4">
+            <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
+            <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 sm:ml-0 lg:ml-0">
+              <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
+            </div>
+            <div className="hidden lg:inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite_0.5s]">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Now Hiring Drivers & Accepting Freight
+            </div>
           </div>
         </div>
         <div className="flex justify-center lg:hidden mb-4">
