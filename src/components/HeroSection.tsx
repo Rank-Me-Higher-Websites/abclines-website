@@ -106,7 +106,7 @@ const HeroSection = () => {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
         <div
-          className={`flex flex-row flex-wrap items-center gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
+          className={`flex flex-row flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-4 mb-4 sm:mb-8 transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
