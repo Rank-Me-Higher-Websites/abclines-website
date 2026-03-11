@@ -1,4 +1,5 @@
 import { Check, DollarSign, MapPin, Truck } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import AnimatedLines from "./AnimatedLines";
 import OwnerOperatorForm from "./OwnerOperatorForm";
 import driverWalking from "@/assets/driver-walking.jpg";
