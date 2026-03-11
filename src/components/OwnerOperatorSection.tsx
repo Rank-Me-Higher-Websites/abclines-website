@@ -22,9 +22,44 @@ const OwnerOperatorSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
   const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
   const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
+  const sectionRef = useRef<HTMLElement>(null);
+  const formWrapRef = useRef<HTMLDivElement>(null);
+  const [formOffset, setFormOffset] = useState(0);
+
+  useEffect(() => {
+    const updateFormPosition = () => {
+      if (window.innerWidth < 1024) {
+        setFormOffset(0);
+        return;
+      }
+
+      const section = sectionRef.current;
+      const formWrap = formWrapRef.current;
+
+      if (!section || !formWrap) return;
+
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
+      const formHeight = formWrap.offsetHeight;
+      const topOffset = 32;
+      const maxOffset = Math.max(sectionHeight - formHeight - topOffset, 0);
+      const nextOffset = Math.min(Math.max(window.scrollY - sectionTop + topOffset, 0), maxOffset);
+
+      setFormOffset(nextOffset);
+    };
+
+    updateFormPosition();
+    window.addEventListener("scroll", updateFormPosition, { passive: true });
+    window.addEventListener("resize", updateFormPosition);
+
+    return () => {
+      window.removeEventListener("scroll", updateFormPosition);
+      window.removeEventListener("resize", updateFormPosition);
+    };
+  }, []);
 
   return (
-    <section id="drivers" className="section-dark py-10 sm:py-16 relative glow-accent dot-pattern">
+    <section ref={sectionRef} id="drivers" className="section-dark py-10 sm:py-16 relative glow-accent dot-pattern">
       <AnimatedLines variant="grid" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
