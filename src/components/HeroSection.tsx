@@ -1,4 +1,5 @@
 import { ArrowRight, Phone, TrendingUp, DollarSign, MapPin } from "lucide-react";
+import AnimatedLines from "./AnimatedLines";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useForm } from "react-hook-form";
