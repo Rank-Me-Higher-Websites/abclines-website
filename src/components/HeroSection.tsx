@@ -38,44 +38,46 @@ const HeroForm = () => {
   const isSubmitting = form.formState.isSubmitting;
 
   return (
-    <div className="bg-background/80 backdrop-blur-md border border-border rounded-2xl p-5 sm:p-6">
-      <h3 className="text-lg font-bold text-foreground mb-1">Get Started Today</h3>
-      <p className="text-muted-foreground text-sm mb-4 sm:mb-5">Driver or shipper — we'll get back to you within 24 hours.</p>
+    <div className="bg-background/80 backdrop-blur-md border border-border rounded-xl sm:rounded-2xl p-4 sm:p-6">
+      <h3 className="text-base sm:text-lg font-bold text-foreground mb-1">Get Started Today</h3>
+      <p className="text-muted-foreground text-xs mb-3 sm:mb-5">Driver or shipper — we'll get back to you within 24 hours.</p>
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-3">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-2.5 sm:space-y-3">
           <FormField control={form.control} name="fullName" render={({ field }) => (
             <FormItem>
               <FormLabel className="text-xs">Full Name *</FormLabel>
-              <FormControl><Input placeholder="John Smith" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+              <FormControl><Input placeholder="John Smith" {...field} className="bg-secondary/60 border-border h-8 sm:h-9 text-sm" /></FormControl>
               <FormMessage />
             </FormItem>
           )} />
-          <div className="grid sm:grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
             <FormField control={form.control} name="phone" render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-xs">Phone *</FormLabel>
-                <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+                <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary/60 border-border h-8 sm:h-9 text-sm" /></FormControl>
                 <FormMessage />
               </FormItem>
             )} />
             <FormField control={form.control} name="email" render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-xs">Email *</FormLabel>
-                <FormControl><Input placeholder="john@email.com" type="email" {...field} className="bg-secondary/60 border-border h-9 text-sm" /></FormControl>
+                <FormControl><Input placeholder="john@email.com" type="email" {...field} className="bg-secondary/60 border-border h-8 sm:h-9 text-sm" /></FormControl>
                 <FormMessage />
               </FormItem>
             )} />
           </div>
-          <FormField control={form.control} name="message" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs">How can we help?</FormLabel>
-              <FormControl>
-                <Textarea placeholder="Looking for driving opportunities, need freight moved..." {...field} className="bg-secondary/60 border-border resize-none text-sm" rows={2} />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )} />
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 text-sm mt-1" disabled={isSubmitting}>
+          <div className="hidden sm:block">
+            <FormField control={form.control} name="message" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs">How can we help?</FormLabel>
+                <FormControl>
+                  <Textarea placeholder="Looking for driving opportunities, need freight moved..." {...field} className="bg-secondary/60 border-border resize-none text-sm" rows={2} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+          </div>
+          <Button type="submit" variant="hero" size="lg" className="w-full py-4 sm:py-5 text-sm mt-1" disabled={isSubmitting}>
             {isSubmitting ? "Submitting..." : "Contact Us"}
             {!isSubmitting && <ArrowRight className="w-4 h-4 ml-1" />}
           </Button>
@@ -93,86 +95,88 @@ const HeroSection = () => {
         <div className="hero-overlay absolute inset-0" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-14">
-        <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
+        <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 sm:gap-4 mb-4 sm:mb-8">
           <div className="self-start">
-            <img src={abcLogo} alt="ABC Lines logo" className="h-24 sm:h-32 w-auto" />
+            <img src={abcLogo} alt="ABC Lines logo" className="h-14 sm:h-20 lg:h-24 w-auto" />
           </div>
-          <div className="flex flex-col sm:flex-row gap-2">
-            <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+          <div className="flex flex-wrap gap-1.5 sm:gap-2">
+            <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider">
+              <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
               Trusted Since 2020 · Woodridge, IL
             </div>
-            <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider">
+              <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
               Now Hiring Drivers & Accepting Freight
             </div>
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           {/* Left - Copy */}
-          <div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] mb-4 sm:mb-6">
+          <div className="order-1">
+            <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] mb-3 sm:mb-6">
               Miles for Drivers.
               <br />
               <span className="text-highlight">Reliability for Shippers.</span>
             </h1>
 
-            <p className="text-base sm:text-lg text-muted-foreground max-w-xl mb-6 sm:mb-8 leading-relaxed">
+            <p className="text-sm sm:text-lg text-muted-foreground max-w-xl mb-4 sm:mb-8 leading-relaxed">
               ABC Lines delivers consistent freight capacity for shippers and top-paying lanes for CDL-A drivers. 
               <span className="text-highlight font-semibold"> Modern equipment</span>, 
               <span className="text-foreground font-semibold"> 99.2% on-time rate</span>, and a team that picks up the phone.
             </p>
 
             {/* Stat badges */}
-            <div className="flex flex-wrap gap-2 sm:gap-3 mb-6 sm:mb-8">
-              <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
-                <TrendingUp className="w-4 h-4 text-highlight" />
+            <div className="flex flex-wrap gap-1.5 sm:gap-3 mb-4 sm:mb-8">
+              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
+                <TrendingUp className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
                 $8K+/Week Gross
               </div>
-              <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
-                <DollarSign className="w-4 h-4 text-highlight" />
+              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
+                <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
                 80% Gross Revenue
               </div>
-              <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
-                <MapPin className="w-4 h-4 text-highlight" />
+              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
+                <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
                 All 50 States
               </div>
             </div>
+          </div>
 
-            {/* Dual CTAs */}
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-8 sm:mb-10">
-              <Button variant="hero" size="lg" className="px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
+          {/* Right - Quick Contact Form */}
+          <div className="order-2">
+            <HeroForm />
+          </div>
+
+          {/* CTA buttons below form on mobile, below copy on desktop */}
+          <div className="order-3 lg:order-3 lg:col-span-2 lg:max-w-xl">
+            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
+              <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
                 <a href="#drivers">
                   I'm a Driver
-                  <ArrowRight className="w-5 h-5 ml-1" />
+                  <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>
               </Button>
-              <Button variant="heroOutline" size="lg" className="px-6 sm:px-8 py-5 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
+              <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
                 <a href="#shippers">
                   I Need Freight Moved
-                  <ArrowRight className="w-5 h-5 ml-1" />
+                  <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>
               </Button>
             </div>
 
             {/* Trust */}
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs sm:text-sm">
-              <a href="tel:16302965235" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
-                <Phone className="w-4 h-4" />
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 text-xs sm:text-sm">
+              <a href="tel:16302965235" className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground hover:text-foreground transition-colors">
+                <Phone className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
                 <span className="font-semibold">1-630-296-5235</span>
               </a>
               <span className="text-border hidden sm:inline">|</span>
-              <span className="text-muted-foreground">Mon-Fri 6AM-8PM MST</span>
+              <span className="text-muted-foreground text-[11px] sm:text-sm">Mon-Fri 6AM-8PM MST</span>
               <span className="text-border hidden sm:inline">|</span>
-              <span className="text-muted-foreground">10K+ Loads Delivered</span>
+              <span className="text-muted-foreground text-[11px] sm:text-sm hidden sm:inline">10K+ Loads Delivered</span>
             </div>
-          </div>
-
-          {/* Right - Quick Contact Form */}
-          <div className="mt-4 lg:mt-0">
-            <HeroForm />
           </div>
         </div>
       </div>

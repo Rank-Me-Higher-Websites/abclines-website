@@ -38,22 +38,22 @@ const shipperTestimonials = [
 ];
 
 const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string; initials: string } }) => (
-  <div className="bg-card-gradient border border-border rounded-2xl p-6 sm:p-8">
-    <div className="flex gap-1 mb-3 sm:mb-4">
+  <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
+    <div className="flex gap-1 mb-2 sm:mb-4">
       {[...Array(5)].map((_, j) => (
-        <svg key={j} className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
+        <svg key={j} className="w-3 sm:w-4 h-3 sm:h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
           <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
         </svg>
       ))}
     </div>
-    <p className="text-foreground/90 leading-relaxed mb-4 sm:mb-6 text-sm sm:text-base">"{t.text}"</p>
-    <div className="flex items-center gap-3">
-      <div className="w-9 sm:w-10 h-9 sm:h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground text-xs sm:text-sm font-bold">
+    <p className="text-foreground/90 leading-relaxed mb-3 sm:mb-6 text-xs sm:text-base">"{t.text}"</p>
+    <div className="flex items-center gap-2.5 sm:gap-3">
+      <div className="w-8 sm:w-10 h-8 sm:h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground text-[10px] sm:text-sm font-bold">
         {t.initials}
       </div>
       <div>
         <p className="text-foreground font-semibold text-xs sm:text-sm">{t.name}</p>
-        <p className="text-muted-foreground text-[10px] sm:text-xs">{t.role}</p>
+        <p className="text-muted-foreground text-[9px] sm:text-xs">{t.role}</p>
       </div>
     </div>
   </div>
@@ -64,8 +64,8 @@ const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; la
 
   return (
     <div>
-      <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
-        <span className="w-3 h-3 rounded-full bg-primary" /> {label}
+      <h3 className="text-sm sm:text-lg font-bold text-foreground mb-2.5 sm:mb-4 flex items-center gap-2">
+        <span className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-primary" /> {label}
       </h3>
 
       {/* Mobile carousel */}
@@ -73,30 +73,30 @@ const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; la
         <div className="overflow-hidden">
           <TestimonialCard t={items[current]} />
         </div>
-        <div className="flex items-center justify-center gap-4 mt-4">
+        <div className="flex items-center justify-center gap-3 sm:gap-4 mt-3 sm:mt-4">
           <button
             onClick={() => setCurrent((p) => (p - 1 + items.length) % items.length)}
-            className="w-8 h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
+            className="w-7 sm:w-8 h-7 sm:h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
             aria-label="Previous"
           >
-            <ChevronLeft className="w-4 h-4 text-foreground" />
+            <ChevronLeft className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-foreground" />
           </button>
           <div className="flex gap-1.5">
             {items.map((_, i) => (
               <button
                 key={i}
                 onClick={() => setCurrent(i)}
-                className={`w-2 h-2 rounded-full transition-colors ${i === current ? "bg-primary" : "bg-muted-foreground/30"}`}
+                className={`w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full transition-colors ${i === current ? "bg-primary" : "bg-muted-foreground/30"}`}
                 aria-label={`Go to slide ${i + 1}`}
               />
             ))}
           </div>
           <button
             onClick={() => setCurrent((p) => (p + 1) % items.length)}
-            className="w-8 h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
+            className="w-7 sm:w-8 h-7 sm:h-8 rounded-full bg-secondary border border-border flex items-center justify-center hover:bg-accent transition-colors"
             aria-label="Next"
           >
-            <ChevronRight className="w-4 h-4 text-foreground" />
+            <ChevronRight className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-foreground" />
           </button>
         </div>
       </div>
@@ -111,21 +111,21 @@ const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; la
 
 const TestimonialsSection = () => {
   return (
-    <section className="section-dark py-16 sm:py-24">
+    <section className="section-dark py-12 sm:py-24">
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10 sm:mb-16">
-          <div className="flex items-center justify-center gap-3 mb-4">
-            <div className="w-8 h-0.5 bg-primary" />
-            <span className="text-highlight text-xs sm:text-sm font-bold uppercase tracking-wider">What People Say</span>
-            <div className="w-8 h-0.5 bg-primary" />
+        <div className="text-center mb-8 sm:mb-16">
+          <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+            <div className="w-6 sm:w-8 h-0.5 bg-primary" />
+            <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">What People Say</span>
+            <div className="w-6 sm:w-8 h-0.5 bg-primary" />
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black">
+          <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black">
             Trusted by Drivers <span className="text-highlight">& Shippers</span>
           </h2>
-          <p className="text-muted-foreground text-xs sm:text-sm mt-3">* Representative testimonials based on driver and shipper feedback</p>
+          <p className="text-muted-foreground text-[10px] sm:text-sm mt-2 sm:mt-3">* Representative testimonials based on driver and shipper feedback</p>
         </div>
 
-        <div className="space-y-8 sm:space-y-12">
+        <div className="space-y-6 sm:space-y-12">
           <MobileCarousel items={driverTestimonials} label="What Our Drivers Say" />
           <MobileCarousel items={shipperTestimonials} label="What Our Shippers Say" />
         </div>
