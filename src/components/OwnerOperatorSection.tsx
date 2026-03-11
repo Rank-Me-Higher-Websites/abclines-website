@@ -53,11 +53,13 @@ const OwnerOperatorSection = () => {
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="flex-1 rounded-xl sm:rounded-2xl overflow-hidden">
-                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-36 sm:h-64 object-cover" />
+              <div className="group flex-1 rounded-xl sm:rounded-2xl overflow-hidden cursor-pointer relative">
+                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-36 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="flex-1 rounded-xl sm:rounded-2xl overflow-hidden mt-4 sm:mt-8">
-                <img src={driverWalking} alt="ABC Lines driver" className="w-full h-36 sm:h-64 object-cover" />
+              <div className="group flex-1 rounded-xl sm:rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative">
+                <img src={driverWalking} alt="ABC Lines driver" className="w-full h-36 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
               <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-xl sm:rounded-2xl px-3 sm:px-6 py-2.5 sm:py-4 shadow-2xl flex gap-3 sm:gap-6">
                 <div className="text-center">
