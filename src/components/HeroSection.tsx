@@ -118,12 +118,14 @@ const HeroSection = () => {
               Trusted Since 2020 · Woodridge, IL
             </div>
           </div>
-          {/* Tablet: logo + badge centered on same line */}
-          <div className="hidden sm:flex lg:hidden justify-center items-center gap-4">
+          {/* Tablet: logo left, badge centered below */}
+          <div className="hidden sm:block lg:hidden">
             <img src={abcLogo} alt="ABC Lines logo" className="h-20 w-auto" />
-            <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              Trusted Since 2020 · Woodridge, IL
+            <div className="flex justify-center mt-3">
+              <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+                <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                Trusted Since 2020 · Woodridge, IL
+              </div>
             </div>
           </div>
           {/* Desktop: logo + both badges inline left */}
