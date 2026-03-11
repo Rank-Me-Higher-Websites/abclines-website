@@ -111,7 +111,7 @@ const HeroSection = () => {
           }`}
         >
           <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
-          <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+          <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 sm:ml-0">
             <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
             Trusted Since 2020 · Woodridge, IL
           </div>
