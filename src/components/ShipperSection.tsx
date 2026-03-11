@@ -92,7 +92,7 @@ const ShipperSection = () => {
             </div>
 
             {/* Trust Signals */}
-            <div className="mt-4 sm:mt-8 flex flex-wrap gap-1.5 sm:gap-3">
+            <div className="mt-4 sm:mt-8 flex flex-nowrap gap-1.5 sm:gap-3 overflow-x-auto">
               {[
                 { label: "MC# Licensed", icon: "📋" },
                 { label: "FMCSA Registered", icon: "✅" },
