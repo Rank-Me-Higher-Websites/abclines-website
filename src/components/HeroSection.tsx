@@ -124,11 +124,11 @@ const HeroSection = () => {
             <div className="flex flex-wrap gap-2 sm:gap-3 mb-6 sm:mb-8">
               <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
                 <TrendingUp className="w-4 h-4 text-highlight" />
-                Competitive Weekly Pay
+                $8K+/Week Gross
               </div>
               <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
-                <Truck className="w-4 h-4 text-highlight" />
-                Modern Fleet
+                <DollarSign className="w-4 h-4 text-highlight" />
+                80% Gross Revenue
               </div>
               <div className="flex items-center gap-2 bg-secondary rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
                 <MapPin className="w-4 h-4 text-highlight" />
