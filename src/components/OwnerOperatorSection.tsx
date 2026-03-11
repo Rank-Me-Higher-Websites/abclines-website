@@ -17,7 +17,8 @@ const benefits = [
 
 const OwnerOperatorSection = () => {
   return (
-    <section id="drivers" className="section-dark py-12 sm:py-24">
+    <section id="drivers" className="section-dark py-12 sm:py-24 scroll-mt-4">
+      <div id="driver-form" className="scroll-mt-4" />
       <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-16">
           <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
