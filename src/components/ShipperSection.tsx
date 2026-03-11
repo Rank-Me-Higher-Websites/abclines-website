@@ -1,4 +1,5 @@
 import { Package, Headphones, MapPin, Shield } from "lucide-react";
+import AnimatedLines from "./AnimatedLines";
 import ShipperForm from "./ShipperForm";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
