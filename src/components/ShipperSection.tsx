@@ -17,7 +17,8 @@ const painPoints = [
 
 const ShipperSection = () => {
   return (
-    <section id="shippers" className="relative py-12 sm:py-24 overflow-hidden">
+    <section id="shippers" className="relative py-12 sm:py-24 overflow-hidden scroll-mt-4">
+      <div id="shipper-form" className="scroll-mt-4" />
       <div className="absolute inset-0 section-darker" />
       <div className="relative z-10 container mx-auto px-4 sm:px-6">
         <div className="text-center mb-8 sm:mb-16">
