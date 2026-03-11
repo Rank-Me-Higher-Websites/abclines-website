@@ -124,7 +124,7 @@ const HeroSection = () => {
         <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           {/* Left - Copy */}
           <div
-            className={`order-1 transition-all duration-700 delay-200 ${
+            className={`order-1 text-center lg:text-left transition-all duration-700 delay-200 ${
               mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
             }`}
           >
@@ -134,27 +134,27 @@ const HeroSection = () => {
               <span className="text-highlight">Reliability for Shippers.</span>
             </h1>
 
-            <p className="text-sm sm:text-lg text-muted-foreground max-w-xl mb-4 sm:mb-8 leading-relaxed">
+            <p className="text-sm sm:text-lg text-muted-foreground max-w-xl mb-4 sm:mb-8 leading-relaxed mx-auto lg:mx-0">
               ABC Lines delivers consistent freight capacity for shippers and top-paying lanes for CDL-A drivers. 
               <span className="text-highlight font-semibold"> Modern equipment</span>, 
               <span className="text-foreground font-semibold"> 99.2% on-time rate</span>, and a team that picks up the phone.
             </p>
 
             {/* Stat badges */}
-            <div className="flex flex-wrap gap-1.5 sm:gap-3 mb-4 sm:mb-8">
+            <div className="flex flex-nowrap justify-center lg:justify-start gap-1.5 sm:gap-3 mb-4 sm:mb-8 overflow-x-auto scrollbar-hide">
               {[
-                { icon: TrendingUp, text: "$8K+/Week Gross", href: "#driver-form" },
-                { icon: DollarSign, text: "80% Gross Revenue", href: "#driver-form" },
-                { icon: MapPin, text: "All 50 States", href: "#shippers" },
+                { icon: TrendingUp, text: "$8K+/Week", href: "#driver-form" },
+                { icon: DollarSign, text: "80% Gross", href: "#driver-form" },
+                { icon: MapPin, text: "50 States", href: "#shippers" },
               ].map((badge, i) => (
                 <a
                   key={i}
                   href={badge.href}
-                  className="group flex items-center gap-1.5 sm:gap-2 bg-secondary/80 backdrop-blur-sm rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium
-                    border border-border hover:border-primary/50 transition-all duration-300
+                  className="group flex items-center gap-1 sm:gap-2 bg-secondary/80 backdrop-blur-sm rounded-full px-2 sm:px-4 py-1 sm:py-2 text-[10px] sm:text-sm font-medium
+                    border border-border hover:border-primary/50 transition-all duration-300 whitespace-nowrap flex-shrink-0
                     hover:bg-secondary hover:scale-105 hover:shadow-[0_0_20px_hsl(0_72%_51%/0.2)] cursor-pointer"
                 >
-                  <badge.icon className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight transition-transform duration-300 group-hover:scale-125" />
+                  <badge.icon className="w-3 sm:w-4 h-3 sm:h-4 text-highlight transition-transform duration-300 group-hover:scale-125" />
                   <span className="transition-colors duration-300 group-hover:text-foreground">{badge.text}</span>
                 </a>
               ))}
@@ -177,7 +177,7 @@ const HeroSection = () => {
             </div>
 
             {/* Trust */}
-            <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 text-xs sm:text-sm">
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-4 text-xs sm:text-sm">
               <a href="tel:16302965235" className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground hover:text-foreground transition-colors">
                 <Phone className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
                 <span className="font-semibold">1-630-296-5235</span>
