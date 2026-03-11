@@ -19,7 +19,7 @@ const benefits = [
 const OwnerOperatorSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
   const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
-  const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal();
+  const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
 
   return (
     <section id="drivers" className="section-dark py-12 sm:py-24 relative glow-accent dot-pattern">
