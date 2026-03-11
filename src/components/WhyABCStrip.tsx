@@ -29,15 +29,16 @@ const WhyABCStrip = () => {
           {items.map((item, i) => (
             <div
               key={i}
-              className={`text-center transition-all duration-700 ${
+              className={`group text-center cursor-default rounded-xl py-3 sm:py-4 px-2 transition-all duration-700
+                hover:bg-primary/5 hover:scale-105 hover:shadow-[0_0_25px_hsl(0_72%_51%/0.1)] ${
                 isVisible
                   ? "opacity-100 translate-y-0"
                   : "opacity-0 translate-y-6"
               }`}
               style={{ transitionDelay: `${i * 120}ms` }}
             >
-              <item.icon className="w-5 sm:w-7 h-5 sm:h-7 text-primary mx-auto mb-2 sm:mb-3" />
-              <p className="text-lg sm:text-2xl font-black text-foreground">{item.value}</p>
+              <item.icon className="w-5 sm:w-7 h-5 sm:h-7 text-primary mx-auto mb-2 sm:mb-3 group-hover:scale-125 transition-transform duration-300" />
+              <p className="text-lg sm:text-2xl font-black text-foreground group-hover:text-highlight transition-colors duration-300">{item.value}</p>
               <p className="text-[9px] sm:text-xs text-muted-foreground mt-0.5">{item.label}</p>
             </div>
           ))}
