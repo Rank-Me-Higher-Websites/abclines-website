@@ -78,16 +78,18 @@ const ShipperSection = () => {
               {painPoints.map((pp, i) => (
                 <div
                   key={i}
-                  className={`flex gap-2.5 sm:gap-4 transition-all duration-500 ${
+                  className={`group flex gap-2.5 sm:gap-4 cursor-default rounded-lg py-2 sm:py-3 px-2 sm:px-3 -ml-2 sm:-ml-3
+                    transition-all duration-500 hover:translate-x-2 hover:bg-primary/5 ${
                     painVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
                   }`}
                   style={{ transitionDelay: `${i * 100}ms` }}
                 >
-                  <div className="w-6 sm:w-8 h-6 sm:h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-6 sm:w-8 h-6 sm:h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 mt-0.5
+                    group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
                     <span className="text-highlight font-bold text-[10px] sm:text-sm">{i + 1}</span>
                   </div>
                   <div>
-                    <p className="text-foreground font-semibold mb-0.5 sm:mb-1 text-xs sm:text-base">{pp.problem}</p>
+                    <p className="text-foreground font-semibold mb-0.5 sm:mb-1 text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{pp.problem}</p>
                     <p className="text-muted-foreground text-[11px] sm:text-sm">→ {pp.solution}</p>
                   </div>
                 </div>
