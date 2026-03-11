@@ -94,7 +94,7 @@ const OwnerOperatorSection = () => {
               }`}
             >
               <div className="group flex-1 rounded-xl sm:rounded-2xl overflow-hidden cursor-pointer relative">
-                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-36 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
+                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-52 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
               <div className="group flex-1 rounded-xl sm:rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative">
