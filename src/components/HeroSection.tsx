@@ -101,6 +101,7 @@ const HeroSection = () => {
       <div className="absolute inset-0">
         <img src={heroTrucks} alt="ABC Lines fleet of semi trucks" className="w-full h-full object-cover" />
         <div className="hero-overlay absolute inset-0" />
+        <AnimatedLines variant="lines" className="z-[1]" />
       </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
