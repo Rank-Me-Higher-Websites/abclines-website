@@ -38,31 +38,31 @@ const ShipperForm = () => {
   };
 
   return (
-    <div className="bg-card-gradient border border-border rounded-2xl p-8">
-      <h3 className="text-xl font-bold text-foreground mb-2">Get a Free Shipping Quote</h3>
-      <p className="text-muted-foreground text-sm mb-6">Tell us about your freight — we'll send a custom rate within 24 hours.</p>
+    <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
+      <h3 className="text-lg sm:text-xl font-bold text-foreground mb-2">Get a Free Shipping Quote</h3>
+      <p className="text-muted-foreground text-xs sm:text-sm mb-4 sm:mb-6">Tell us about your freight — we'll send a custom rate within 24 hours.</p>
 
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-3 sm:space-y-4">
           <FormField control={form.control} name="fullName" render={({ field }) => (
             <FormItem>
-              <FormLabel>Full Name *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Full Name *</FormLabel>
               <FormControl><Input placeholder="Jane Doe" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
           )} />
 
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
             <FormField control={form.control} name="phone" render={({ field }) => (
               <FormItem>
-                <FormLabel>Phone *</FormLabel>
+                <FormLabel className="text-xs sm:text-sm">Phone *</FormLabel>
                 <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary border-border" /></FormControl>
                 <FormMessage />
               </FormItem>
             )} />
             <FormField control={form.control} name="email" render={({ field }) => (
               <FormItem>
-                <FormLabel>Email *</FormLabel>
+                <FormLabel className="text-xs sm:text-sm">Email *</FormLabel>
                 <FormControl><Input placeholder="jane@company.com" type="email" {...field} className="bg-secondary border-border" /></FormControl>
                 <FormMessage />
               </FormItem>
@@ -71,7 +71,7 @@ const ShipperForm = () => {
 
           <FormField control={form.control} name="pickupLocation" render={({ field }) => (
             <FormItem>
-              <FormLabel>Pickup Location *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Pickup Location *</FormLabel>
               <FormControl><Input placeholder="e.g., Chicago, IL" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
@@ -79,7 +79,7 @@ const ShipperForm = () => {
 
           <FormField control={form.control} name="deliveryLocation" render={({ field }) => (
             <FormItem>
-              <FormLabel>Delivery Location *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Delivery Location *</FormLabel>
               <FormControl><Input placeholder="e.g., Dallas, TX" {...field} className="bg-secondary border-border" /></FormControl>
               <FormMessage />
             </FormItem>
@@ -87,7 +87,7 @@ const ShipperForm = () => {
 
           <FormField control={form.control} name="additionalInfo" render={({ field }) => (
             <FormItem>
-              <FormLabel>Additional Info</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">Additional Info</FormLabel>
               <FormControl>
                 <Textarea placeholder="Any special requirements, freight details, or questions..." {...field} className="bg-secondary border-border resize-none" rows={3} />
               </FormControl>
@@ -95,7 +95,7 @@ const ShipperForm = () => {
             </FormItem>
           )} />
 
-          <Button type="submit" variant="hero" size="lg" className="w-full py-6 text-base mt-2">
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
             Get a Free Quote
             <ArrowRight className="w-5 h-5 ml-1" />
           </Button>

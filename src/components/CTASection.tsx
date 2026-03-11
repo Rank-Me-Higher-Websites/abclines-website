@@ -3,32 +3,32 @@ import { Button } from "@/components/ui/button";
 
 const CTASection = () => {
   return (
-    <section id="apply" className="relative py-24 overflow-hidden">
+    <section id="apply" className="relative py-16 sm:py-24 overflow-hidden">
       <div className="absolute inset-0 section-darker" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-primary/5 blur-3xl" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] sm:w-[600px] h-[400px] sm:h-[600px] rounded-full bg-primary/5 blur-3xl" />
 
-      <div className="relative z-10 container mx-auto px-4 text-center">
-        <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-8">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 text-center">
+        <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 sm:mb-8">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
           Limited Positions Available
         </div>
 
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-6 max-w-3xl mx-auto leading-tight">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black mb-4 sm:mb-6 max-w-3xl mx-auto leading-tight">
           Ready to <span className="text-highlight">Get Started?</span>
         </h2>
 
-        <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-10">
+        <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto mb-8 sm:mb-10">
           Whether you're a driver looking for better miles or a shipper needing reliable capacity — we're ready to talk. Apply or request a quote in under 2 minutes.
         </p>
 
-        <div className="flex flex-wrap justify-center gap-4 mb-8">
-          <Button variant="hero" size="lg" className="px-10 py-7 text-lg" asChild>
+        <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 mb-6 sm:mb-8">
+          <Button variant="hero" size="lg" className="px-8 sm:px-10 py-5 sm:py-7 text-base sm:text-lg w-full sm:w-auto" asChild>
             <a href="#drivers">
               Apply as Owner-Operator
               <ArrowRight className="w-5 h-5 ml-1" />
             </a>
           </Button>
-          <Button variant="heroOutline" size="lg" className="px-10 py-7 text-lg" asChild>
+          <Button variant="heroOutline" size="lg" className="px-8 sm:px-10 py-5 sm:py-7 text-base sm:text-lg w-full sm:w-auto" asChild>
             <a href="#shippers">
               Request a Shipping Quote
               <ArrowRight className="w-5 h-5 ml-1" />
@@ -36,33 +36,33 @@ const CTASection = () => {
           </Button>
         </div>
 
-        <div className="flex items-center justify-center gap-3 mb-12">
+        <div className="flex items-center justify-center gap-3 mb-8 sm:mb-12 text-sm">
           <Phone className="w-4 h-4 text-muted-foreground" />
           <a href="tel:16302965235" className="text-foreground font-semibold hover:text-highlight transition-colors">
             1-630-296-5235
           </a>
-          <span className="text-muted-foreground text-sm">· Mon-Fri 6AM-8PM MST</span>
+          <span className="text-muted-foreground text-xs sm:text-sm">· Mon-Fri 6AM-8PM MST</span>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-8 text-center">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-6 sm:gap-8 text-center">
           <div>
-            <p className="text-3xl font-black text-highlight">10K+</p>
-            <p className="text-muted-foreground text-sm">Loads Delivered</p>
+            <p className="text-2xl sm:text-3xl font-black text-highlight">10K+</p>
+            <p className="text-muted-foreground text-xs sm:text-sm">Loads Delivered</p>
           </div>
-          <div className="w-px h-12 bg-border" />
+          <div className="hidden sm:block w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">99.2%</p>
-            <p className="text-muted-foreground text-sm">On-Time Rate</p>
+            <p className="text-2xl sm:text-3xl font-black text-foreground">99.2%</p>
+            <p className="text-muted-foreground text-xs sm:text-sm">On-Time Rate</p>
           </div>
-          <div className="w-px h-12 bg-border" />
+          <div className="hidden sm:block w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">50</p>
-            <p className="text-muted-foreground text-sm">States Covered</p>
+            <p className="text-2xl sm:text-3xl font-black text-foreground">50</p>
+            <p className="text-muted-foreground text-xs sm:text-sm">States Covered</p>
           </div>
-          <div className="w-px h-12 bg-border" />
+          <div className="hidden sm:block w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">Since 2020</p>
-            <p className="text-muted-foreground text-sm">Trusted Partner</p>
+            <p className="text-2xl sm:text-3xl font-black text-foreground">Since 2020</p>
+            <p className="text-muted-foreground text-xs sm:text-sm">Trusted Partner</p>
           </div>
         </div>
       </div>

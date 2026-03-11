@@ -17,45 +17,45 @@ const shipperFAQs = [
 
 const FAQSection = () => {
   return (
-    <section className="section-dark py-24">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
+    <section className="section-dark py-16 sm:py-24">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="w-8 h-0.5 bg-primary" />
-            <span className="text-highlight text-sm font-bold uppercase tracking-wider">Frequently Asked Questions</span>
+            <span className="text-highlight text-xs sm:text-sm font-bold uppercase tracking-wider">Frequently Asked Questions</span>
             <div className="w-8 h-0.5 bg-primary" />
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black">
             Got Questions? <span className="text-highlight">We've Got Answers.</span>
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-8 sm:gap-12 max-w-5xl mx-auto">
           <div>
-            <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
+            <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-primary" />
               For Drivers
             </h3>
             <Accordion type="single" collapsible className="space-y-2">
               {driverFAQs.map((faq, i) => (
-                <AccordionItem key={i} value={`driver-${i}`} className="bg-card-gradient border border-border rounded-xl px-5">
-                  <AccordionTrigger className="text-left text-sm font-semibold hover:no-underline">{faq.q}</AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground text-sm leading-relaxed">{faq.a}</AccordionContent>
+                <AccordionItem key={i} value={`driver-${i}`} className="bg-card-gradient border border-border rounded-xl px-4 sm:px-5">
+                  <AccordionTrigger className="text-left text-xs sm:text-sm font-semibold hover:no-underline">{faq.q}</AccordionTrigger>
+                  <AccordionContent className="text-muted-foreground text-xs sm:text-sm leading-relaxed">{faq.a}</AccordionContent>
                 </AccordionItem>
               ))}
             </Accordion>
           </div>
 
           <div>
-            <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
+            <h3 className="text-base sm:text-lg font-bold text-foreground mb-3 sm:mb-4 flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-primary" />
               For Shippers
             </h3>
             <Accordion type="single" collapsible className="space-y-2">
               {shipperFAQs.map((faq, i) => (
-                <AccordionItem key={i} value={`shipper-${i}`} className="bg-card-gradient border border-border rounded-xl px-5">
-                  <AccordionTrigger className="text-left text-sm font-semibold hover:no-underline">{faq.q}</AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground text-sm leading-relaxed">{faq.a}</AccordionContent>
+                <AccordionItem key={i} value={`shipper-${i}`} className="bg-card-gradient border border-border rounded-xl px-4 sm:px-5">
+                  <AccordionTrigger className="text-left text-xs sm:text-sm font-semibold hover:no-underline">{faq.q}</AccordionTrigger>
+                  <AccordionContent className="text-muted-foreground text-xs sm:text-sm leading-relaxed">{faq.a}</AccordionContent>
                 </AccordionItem>
               ))}
             </Accordion>
