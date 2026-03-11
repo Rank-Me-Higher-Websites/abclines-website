@@ -185,6 +185,7 @@ const HeroSection = () => {
               <span className="text-border hidden sm:inline">|</span>
               <span className="text-muted-foreground text-[11px] sm:text-sm hidden sm:inline">10K+ Loads Delivered</span>
             </div>
+          </div>
 
           {/* Right - Quick Contact Form */}
           <div
