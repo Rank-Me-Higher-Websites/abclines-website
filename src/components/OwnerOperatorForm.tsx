@@ -36,7 +36,7 @@ const OwnerOperatorForm = () => {
   const isSubmitting = form.formState.isSubmitting;
 
   return (
-    <div id="driver-form" className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
+    <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
       <h3 className="text-base sm:text-xl font-bold text-foreground mb-1 sm:mb-2">Start Driving With Us</h3>
       <p className="text-muted-foreground text-xs sm:text-sm mb-3 sm:mb-6">Fill out this quick form — we'll call you within 24 hours.</p>
 
