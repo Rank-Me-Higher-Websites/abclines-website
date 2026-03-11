@@ -1,4 +1,11 @@
-import { ArrowRight, Phone, TrendingUp, Truck, MapPin, Play } from "lucide-react";
+import { ArrowRight, Phone, TrendingUp, Truck, MapPin } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { z } from "zod";
+import { toast } from "sonner";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Button } from "@/components/ui/button";
 import heroTrucks from "@/assets/hero-trucks.jpg";
 
