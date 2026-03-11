@@ -93,16 +93,63 @@ const OwnerOperatorSection = () => {
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative aspect-[3/4] sm:aspect-[3/4] lg:aspect-[3/4]">
+              <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative aspect-[3/4]">
                 <img src={truckCloseup} alt="ABC Lines truck" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative aspect-[3/4] sm:aspect-[3/4] lg:aspect-[3/4]">
+              <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative aspect-[3/4]">
                 <img src={driverWalking} alt="ABC Lines driver" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
               <div className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-border/60 shadow-[0_4px_20px_-4px_hsl(0_72%_51%/0.2)] lg:shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
-...
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">80%</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Gross Revenue</p>
+                </div>
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">50</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">States</p>
+                </div>
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <Truck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">$8K+</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Weekly Gross</p>
+                </div>
+              </div>
+            </div>
+
+            <ul
+              ref={benefitsRef}
+              className="space-y-2 sm:space-y-3 mt-10 sm:mt-12 accent-line-left"
+            >
+              {benefits.map((benefit, i) => (
+                <li
+                  key={i}
+                  className={`group flex items-center gap-2.5 sm:gap-3 transition-all duration-500 cursor-default
+                    hover:translate-x-2 hover:bg-primary/5 rounded-lg py-1.5 sm:py-2 px-2 sm:px-3 -ml-2 sm:-ml-3 ${
+                    benefitsVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
+                  }`}
+                  style={{ transitionDelay: `${i * 80}ms` }}
+                >
+                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
+                    <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
+                  </div>
+                  <span className="text-foreground font-medium text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{benefit}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           {/* Right - Form */}
           <div id="driver-form" className="scroll-mt-24 sm:scroll-mt-16 lg:self-start">
             <div
