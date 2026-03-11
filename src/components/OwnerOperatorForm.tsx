@@ -21,7 +21,7 @@ type OwnerOperatorFormData = z.infer<typeof ownerOperatorSchema>;
 const OwnerOperatorForm = () => {
   const form = useForm<OwnerOperatorFormData>({
     resolver: zodResolver(ownerOperatorSchema),
-    defaultValues: { name: "", phone: "", mcNumber: "", equipmentType: "", yearsExperience: "" },
+    defaultValues: { name: "", phone: "", mcNumber: "", yearsExperience: "" },
   });
 
   const onSubmit = (data: OwnerOperatorFormData) => {

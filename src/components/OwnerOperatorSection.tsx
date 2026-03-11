@@ -46,8 +46,8 @@ const OwnerOperatorSection = () => {
               <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-xl sm:rounded-2xl px-4 sm:px-6 py-3 sm:py-4 shadow-2xl flex gap-4 sm:gap-6">
                 <div className="text-center">
                   <DollarSign className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-base sm:text-lg font-black text-highlight">Top Pay</p>
-                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Competitive</p>
+                  <p className="text-base sm:text-lg font-black text-highlight">80%</p>
+                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Gross Revenue</p>
                 </div>
                 <div className="text-center">
                   <MapPin className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
@@ -56,8 +56,8 @@ const OwnerOperatorSection = () => {
                 </div>
                 <div className="text-center">
                   <Truck className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-base sm:text-lg font-black text-highlight">Modern</p>
-                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Fleet</p>
+                  <p className="text-base sm:text-lg font-black text-highlight">$8K+</p>
+                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Weekly Gross</p>
                 </div>
               </div>
             </div>

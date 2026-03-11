@@ -1,11 +1,11 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const driverFAQs = [
-  { q: "What's the pay structure?", a: "We offer competitive per-mile pay based on experience, with consistent weekly earnings. Direct deposit hits every Friday. No hold-backs, no surprises." },
-  { q: "What kind of equipment do you run?", a: "We maintain a modern fleet that's regularly serviced and updated. All trucks come equipped with the essentials drivers need for comfort on the road." },
-  { q: "How often do I get home?", a: "OTR drivers get regular home time. Regional drivers are home every weekend. We plan routes around your schedule." },
-  { q: "Do I need my own authority?", a: "No. You can drive under our authority. Owner-operators with their own MC# are also welcome — we offer competitive lease-on packages." },
-  { q: "What's the onboarding process?", a: "Apply → Phone screen (same day) → Background check & MVR → Orientation (paid) → On the road. Most drivers are rolling within days." },
+  { q: "What's the pay structure?", a: "80% of gross revenue. Expect 2,500–3,500 weekly miles with gross around $8K/week. Plus a $2,000 sign-up bonus, $2,500 unlimited referral bonus per driver, and clean inspection bonuses." },
+  { q: "What kind of freight and equipment?", a: "Dry van freight only — no-touch. We provide ELD, PrePass, and fuel cards. Cargo and liability insurance are included." },
+  { q: "What are the requirements?", a: "Minimum 2 years CDL-A experience required. This is a 1099 position — you'll need a business corporation. There's a $2,500 escrow." },
+  { q: "What services does ABC Lines provide?", a: "24/7 dispatch with top dispatchers, safety service, cargo insurance, liability insurance, ELD, PrePass, and fuel cards — all included." },
+  { q: "What's the onboarding process?", a: "Apply → Phone screen (same day) → Background check & MVR → Orientation → On the road. Most drivers are rolling within days." },
 ];
 
 const shipperFAQs = [

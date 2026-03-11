@@ -1,4 +1,4 @@
-import { ArrowRight, Phone, TrendingUp, Truck, MapPin } from "lucide-react";
+import { ArrowRight, Phone, TrendingUp, DollarSign, MapPin } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useForm } from "react-hook-form";
