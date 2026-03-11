@@ -1,4 +1,5 @@
 import { ArrowRight, Phone } from "lucide-react";
+import AnimatedLines from "./AnimatedLines";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
