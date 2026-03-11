@@ -140,18 +140,22 @@ const HeroSection = () => {
 
             {/* Stat badges */}
             <div className="flex flex-wrap gap-1.5 sm:gap-3 mb-4 sm:mb-8">
-              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
-                <TrendingUp className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
-                $8K+/Week Gross
-              </div>
-              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
-                <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
-                80% Gross Revenue
-              </div>
-              <div className="flex items-center gap-1.5 sm:gap-2 bg-secondary rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium">
-                <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight" />
-                All 50 States
-              </div>
+              {[
+                { icon: TrendingUp, text: "$8K+/Week Gross", href: "#driver-form" },
+                { icon: DollarSign, text: "80% Gross Revenue", href: "#driver-form" },
+                { icon: MapPin, text: "All 50 States", href: "#shippers" },
+              ].map((badge, i) => (
+                <a
+                  key={i}
+                  href={badge.href}
+                  className="group flex items-center gap-1.5 sm:gap-2 bg-secondary/80 backdrop-blur-sm rounded-full px-2.5 sm:px-4 py-1 sm:py-2 text-[11px] sm:text-sm font-medium
+                    border border-border hover:border-primary/50 transition-all duration-300
+                    hover:bg-secondary hover:scale-105 hover:shadow-[0_0_20px_hsl(0_72%_51%/0.2)] cursor-pointer"
+                >
+                  <badge.icon className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight transition-transform duration-300 group-hover:scale-125" />
+                  <span className="transition-colors duration-300 group-hover:text-foreground">{badge.text}</span>
+                </a>
+              ))}
             </div>
           </div>
 
