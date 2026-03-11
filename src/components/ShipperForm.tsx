@@ -29,13 +29,16 @@ const ShipperForm = () => {
     },
   });
 
-  const onSubmit = (data: ShipperFormData) => {
+  const onSubmit = async (data: ShipperFormData) => {
     void data;
+    await new Promise((r) => setTimeout(r, 800));
     toast.success("Quote request submitted! Our team will reach out within 24 hours.", {
       description: "We'll prepare a custom rate based on your shipment details.",
     });
     form.reset();
   };
+
+  const isSubmitting = form.formState.isSubmitting;
 
   return (
     <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
@@ -95,9 +98,9 @@ const ShipperForm = () => {
             </FormItem>
           )} />
 
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
-            Get a Free Quote
-            <ArrowRight className="w-5 h-5 ml-1" />
+          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2" disabled={isSubmitting}>
+            {isSubmitting ? "Submitting..." : "Get a Free Quote"}
+            {!isSubmitting && <ArrowRight className="w-5 h-5 ml-1" />}
           </Button>
         </form>
       </Form>
