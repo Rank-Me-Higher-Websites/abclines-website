@@ -83,7 +83,7 @@ const HeroForm = () => {
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-start">
+    <section className="relative flex items-start">
       <div className="absolute inset-0">
         <img src={heroTrucks} alt="ABC Lines fleet of semi trucks" className="w-full h-full object-cover" />
         <div className="hero-overlay absolute inset-0" />
