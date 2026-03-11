@@ -112,13 +112,21 @@ const HeroSection = () => {
         >
           <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-4">
             <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-20 lg:h-24 w-auto" />
-            <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 sm:ml-0 lg:ml-0">
+            {/* Mobile: inline with logo; Tablet: hidden (shown centered below); Desktop: inline */}
+            <div className="inline-flex sm:hidden lg:inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2 lg:ml-0">
               <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
               Trusted Since 2020 · Woodridge, IL
             </div>
             <div className="hidden lg:inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite_0.5s]">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               Now Hiring Drivers & Accepting Freight
+            </div>
+          </div>
+          {/* Tablet only: centered Trusted badge */}
+          <div className="hidden sm:flex lg:hidden justify-center mt-4">
+            <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
             </div>
           </div>
         </div>
