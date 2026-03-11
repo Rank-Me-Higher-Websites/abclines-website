@@ -17,58 +17,58 @@ const benefits = [
 
 const OwnerOperatorSection = () => {
   return (
-    <section id="drivers" className="section-dark py-16 sm:py-24">
+    <section id="drivers" className="section-dark py-12 sm:py-24">
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10 sm:mb-16">
-          <div className="flex items-center justify-center gap-3 mb-4">
-            <div className="w-8 h-0.5 bg-primary" />
-            <span className="text-highlight text-xs sm:text-sm font-bold uppercase tracking-wider">For Owner-Operators & CDL-A Drivers</span>
-            <div className="w-8 h-0.5 bg-primary" />
+        <div className="text-center mb-8 sm:mb-16">
+          <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+            <div className="w-6 sm:w-8 h-0.5 bg-primary" />
+            <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">For Owner-Operators & CDL-A Drivers</span>
+            <div className="w-6 sm:w-8 h-0.5 bg-primary" />
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black leading-tight">
+          <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black leading-tight">
             No BS. Just Miles, Money, and <span className="text-highlight">Respect.</span>
           </h2>
-          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto mt-3 sm:mt-4">
+          <p className="text-muted-foreground text-sm sm:text-lg max-w-2xl mx-auto mt-2 sm:mt-4">
             Stop chasing loads. Start running consistent miles with competitive pay, modern equipment, and a team that treats you like a professional.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
           <div>
-            <div className="relative flex gap-3 sm:gap-4 mb-10">
-              <div className="flex-1 rounded-2xl overflow-hidden">
-                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-48 sm:h-64 object-cover" />
+            <div className="relative flex gap-2.5 sm:gap-4 mb-8 sm:mb-10">
+              <div className="flex-1 rounded-xl sm:rounded-2xl overflow-hidden">
+                <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-36 sm:h-64 object-cover" />
               </div>
-              <div className="flex-1 rounded-2xl overflow-hidden mt-6 sm:mt-8">
-                <img src={driverWalking} alt="ABC Lines driver" className="w-full h-48 sm:h-64 object-cover" />
+              <div className="flex-1 rounded-xl sm:rounded-2xl overflow-hidden mt-4 sm:mt-8">
+                <img src={driverWalking} alt="ABC Lines driver" className="w-full h-36 sm:h-64 object-cover" />
               </div>
-              <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-xl sm:rounded-2xl px-4 sm:px-6 py-3 sm:py-4 shadow-2xl flex gap-4 sm:gap-6">
+              <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-xl sm:rounded-2xl px-3 sm:px-6 py-2.5 sm:py-4 shadow-2xl flex gap-3 sm:gap-6">
                 <div className="text-center">
-                  <DollarSign className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-base sm:text-lg font-black text-highlight">80%</p>
-                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Gross Revenue</p>
+                  <DollarSign className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
+                  <p className="text-sm sm:text-lg font-black text-highlight">80%</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">Gross Revenue</p>
                 </div>
                 <div className="text-center">
-                  <MapPin className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-base sm:text-lg font-black text-highlight">50</p>
-                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">States</p>
+                  <MapPin className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
+                  <p className="text-sm sm:text-lg font-black text-highlight">50</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">States</p>
                 </div>
                 <div className="text-center">
-                  <Truck className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-1" />
-                  <p className="text-base sm:text-lg font-black text-highlight">$8K+</p>
-                  <p className="text-[9px] sm:text-[10px] text-muted-foreground">Weekly Gross</p>
+                  <Truck className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
+                  <p className="text-sm sm:text-lg font-black text-highlight">$8K+</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">Weekly Gross</p>
                 </div>
               </div>
             </div>
 
-            <ul className="space-y-2.5 sm:space-y-3 mt-12">
+            <ul className="space-y-2 sm:space-y-3 mt-10 sm:mt-12">
               {benefits.map((benefit, i) => (
-                <li key={i} className="flex items-center gap-3">
-                  <div className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
-                    <Check className="w-3 h-3 text-highlight" />
+                <li key={i} className="flex items-center gap-2.5 sm:gap-3">
+                  <div className="w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
                   </div>
-                  <span className="text-foreground font-medium text-sm sm:text-base">{benefit}</span>
+                  <span className="text-foreground font-medium text-xs sm:text-base">{benefit}</span>
                 </li>
               ))}
             </ul>

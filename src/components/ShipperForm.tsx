@@ -41,66 +41,69 @@ const ShipperForm = () => {
   const isSubmitting = form.formState.isSubmitting;
 
   return (
-    <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
-      <h3 className="text-lg sm:text-xl font-bold text-foreground mb-2">Get a Free Shipping Quote</h3>
-      <p className="text-muted-foreground text-xs sm:text-sm mb-4 sm:mb-6">Tell us about your freight — we'll send a custom rate within 24 hours.</p>
+    <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
+      <h3 className="text-base sm:text-xl font-bold text-foreground mb-1 sm:mb-2">Get a Free Shipping Quote</h3>
+      <p className="text-muted-foreground text-xs sm:text-sm mb-3 sm:mb-6">Tell us about your freight — we'll send a custom rate within 24 hours.</p>
 
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-3 sm:space-y-4">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-2.5 sm:space-y-4">
           <FormField control={form.control} name="fullName" render={({ field }) => (
             <FormItem>
               <FormLabel className="text-xs sm:text-sm">Full Name *</FormLabel>
-              <FormControl><Input placeholder="Jane Doe" {...field} className="bg-secondary border-border" /></FormControl>
+              <FormControl><Input placeholder="Jane Doe" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
               <FormMessage />
             </FormItem>
           )} />
 
-          <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-2 sm:gap-4">
             <FormField control={form.control} name="phone" render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-xs sm:text-sm">Phone *</FormLabel>
-                <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary border-border" /></FormControl>
+                <FormControl><Input placeholder="(555) 123-4567" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
                 <FormMessage />
               </FormItem>
             )} />
             <FormField control={form.control} name="email" render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-xs sm:text-sm">Email *</FormLabel>
-                <FormControl><Input placeholder="jane@company.com" type="email" {...field} className="bg-secondary border-border" /></FormControl>
+                <FormControl><Input placeholder="jane@company.com" type="email" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
                 <FormMessage />
               </FormItem>
             )} />
           </div>
 
-          <FormField control={form.control} name="pickupLocation" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs sm:text-sm">Pickup Location *</FormLabel>
-              <FormControl><Input placeholder="e.g., Chicago, IL" {...field} className="bg-secondary border-border" /></FormControl>
-              <FormMessage />
-            </FormItem>
-          )} />
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-2 sm:gap-4">
+            <FormField control={form.control} name="pickupLocation" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs sm:text-sm">Pickup *</FormLabel>
+                <FormControl><Input placeholder="Chicago, IL" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+            <FormField control={form.control} name="deliveryLocation" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs sm:text-sm">Delivery *</FormLabel>
+                <FormControl><Input placeholder="Dallas, TX" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+          </div>
 
-          <FormField control={form.control} name="deliveryLocation" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs sm:text-sm">Delivery Location *</FormLabel>
-              <FormControl><Input placeholder="e.g., Dallas, TX" {...field} className="bg-secondary border-border" /></FormControl>
-              <FormMessage />
-            </FormItem>
-          )} />
+          <div className="hidden sm:block">
+            <FormField control={form.control} name="additionalInfo" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs sm:text-sm">Additional Info</FormLabel>
+                <FormControl>
+                  <Textarea placeholder="Any special requirements, freight details..." {...field} className="bg-secondary border-border resize-none" rows={2} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+          </div>
 
-          <FormField control={form.control} name="additionalInfo" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs sm:text-sm">Additional Info</FormLabel>
-              <FormControl>
-                <Textarea placeholder="Any special requirements, freight details, or questions..." {...field} className="bg-secondary border-border resize-none" rows={3} />
-              </FormControl>
-              <FormMessage />
-            </FormItem>
-          )} />
-
-          <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2" disabled={isSubmitting}>
+          <Button type="submit" variant="hero" size="lg" className="w-full py-4 sm:py-6 text-sm sm:text-base mt-2" disabled={isSubmitting}>
             {isSubmitting ? "Submitting..." : "Get a Free Quote"}
-            {!isSubmitting && <ArrowRight className="w-5 h-5 ml-1" />}
+            {!isSubmitting && <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />}
           </Button>
         </form>
       </Form>
