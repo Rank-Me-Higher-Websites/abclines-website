@@ -23,9 +23,9 @@ const OwnerOperatorSection = () => {
   const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
   const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
   const sectionRef = useRef<HTMLElement>(null);
+  const leftColRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLDivElement>(null);
-  const [formOffset, setFormOffset] = useState(0);
 
   useEffect(() => {
     const updateFormPosition = () => {
