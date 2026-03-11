@@ -17,7 +17,7 @@ const SectionDivider = ({
 
   if (variant === "slant") {
     return (
-      <div className={`relative h-12 sm:h-20 -my-px overflow-hidden ${className}`} style={{ background: toColor }}>
+      <div className={`relative h-6 sm:h-10 -my-px overflow-hidden ${className}`} style={{ background: toColor }}>
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="absolute inset-0 w-full h-full" style={{ transform }}>
           <polygon fill={fromColor} points="0,0 1440,0 1440,40 0,80" />
         </svg>
