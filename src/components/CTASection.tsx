@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 const CTASection = () => {
   return (
     <section id="apply" className="relative py-24 overflow-hidden">
-      {/* Background glow */}
       <div className="absolute inset-0 section-darker" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-primary/5 blur-3xl" />
 
@@ -15,29 +14,36 @@ const CTASection = () => {
         </div>
 
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-6 max-w-3xl mx-auto leading-tight">
-          Ready to Drive for a Company That <span className="text-highlight">Actually Cares?</span>
+          Ready to <span className="text-highlight">Get Started?</span>
         </h2>
 
         <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-10">
-          Join 50+ drivers who made the switch to ABC Lines. Apply in under 2 minutes or call us directly. We'll get back to you within 24 hours.
+          Whether you're a driver looking for better miles or a shipper needing reliable capacity — we're ready to talk. Apply or request a quote in under 2 minutes.
         </p>
 
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
+        <div className="flex flex-wrap justify-center gap-4 mb-8">
           <Button variant="hero" size="lg" className="px-10 py-7 text-lg" asChild>
-            <a href="#contact">
-              Apply Now
+            <a href="#drivers">
+              Apply as Owner-Operator
               <ArrowRight className="w-5 h-5 ml-1" />
             </a>
           </Button>
           <Button variant="heroOutline" size="lg" className="px-10 py-7 text-lg" asChild>
-            <a href="tel:6302965235">
-              <Phone className="w-5 h-5 mr-1" />
-              Call (630) 296-5235
+            <a href="#shippers">
+              Request a Shipping Quote
+              <ArrowRight className="w-5 h-5 ml-1" />
             </a>
           </Button>
         </div>
 
-        {/* Quick stats */}
+        <div className="flex items-center justify-center gap-3 mb-12">
+          <Phone className="w-4 h-4 text-muted-foreground" />
+          <a href="tel:6302965235" className="text-foreground font-semibold hover:text-highlight transition-colors">
+            (630) 296-5235
+          </a>
+          <span className="text-muted-foreground text-sm">— Call us anytime</span>
+        </div>
+
         <div className="flex flex-wrap justify-center gap-8 text-center">
           <div>
             <p className="text-3xl font-black text-highlight">$1,800+</p>
@@ -45,8 +51,13 @@ const CTASection = () => {
           </div>
           <div className="w-px h-12 bg-border" />
           <div>
-            <p className="text-3xl font-black text-foreground">2,500+</p>
-            <p className="text-muted-foreground text-sm">Miles Per Week</p>
+            <p className="text-3xl font-black text-foreground">98.5%</p>
+            <p className="text-muted-foreground text-sm">On-Time Rate</p>
+          </div>
+          <div className="w-px h-12 bg-border" />
+          <div>
+            <p className="text-3xl font-black text-foreground">48</p>
+            <p className="text-muted-foreground text-sm">States Covered</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div>
