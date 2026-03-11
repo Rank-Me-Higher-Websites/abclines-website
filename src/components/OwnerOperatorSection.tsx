@@ -100,15 +100,17 @@ const OwnerOperatorSection = () => {
               {benefits.map((benefit, i) => (
                 <li
                   key={i}
-                  className={`flex items-center gap-2.5 sm:gap-3 transition-all duration-500 ${
+                  className={`group flex items-center gap-2.5 sm:gap-3 transition-all duration-500 cursor-default
+                    hover:translate-x-2 hover:bg-primary/5 rounded-lg py-1.5 sm:py-2 px-2 sm:px-3 -ml-2 sm:-ml-3 ${
                     benefitsVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
                   }`}
                   style={{ transitionDelay: `${i * 80}ms` }}
                 >
-                  <div className="w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0
+                    group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
                     <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
                   </div>
-                  <span className="text-foreground font-medium text-xs sm:text-base">{benefit}</span>
+                  <span className="text-foreground font-medium text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{benefit}</span>
                 </li>
               ))}
             </ul>
