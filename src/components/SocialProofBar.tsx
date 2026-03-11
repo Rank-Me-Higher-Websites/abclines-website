@@ -1,26 +1,57 @@
 import { TrendingUp, Truck, Headphones, Globe } from "lucide-react";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
 
-const stats = [
-  { icon: Truck, label: "Loads Delivered", value: "10K+" },
-  { icon: Globe, label: "Nationwide Coverage", value: "50 States" },
-  { icon: TrendingUp, label: "On-Time Rate", value: "99.2%" },
-  { icon: Headphones, label: "Driver Support", value: "24/7" },
-];
+const AnimatedStat = ({
+  icon: Icon,
+  label,
+  end,
+  suffix,
+  prefix = "",
+  decimals = 0,
+  isVisible,
+  delay,
+}: {
+  icon: React.ElementType;
+  label: string;
+  end: number;
+  suffix: string;
+  prefix?: string;
+  decimals?: number;
+  isVisible: boolean;
+  delay: number;
+}) => {
+  const count = useAnimatedCounter(end, isVisible, 1500, decimals);
+
+  return (
+    <div
+      className={`flex items-center justify-center gap-2 sm:gap-3 transition-all duration-600 ${
+        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+      }`}
+      style={{ transitionDelay: `${delay}ms` }}
+    >
+      <Icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight flex-shrink-0" />
+      <div>
+        <p className="text-base sm:text-lg font-black text-foreground">
+          {prefix}{decimals > 0 ? count.toFixed(decimals) : Math.round(count)}{suffix}
+        </p>
+        <p className="text-[10px] sm:text-xs text-muted-foreground">{label}</p>
+      </div>
+    </div>
+  );
+};
 
 const SocialProofBar = () => {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <section className="border-y border-border bg-card-gradient py-4 sm:py-6">
+    <section ref={ref} className="border-y border-border bg-card-gradient py-4 sm:py-6">
       <div className="container mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:justify-center sm:gap-8 lg:gap-16">
-          {stats.map((stat, i) => (
-            <div key={i} className="flex items-center justify-center gap-2 sm:gap-3">
-              <stat.icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight flex-shrink-0" />
-              <div>
-                <p className="text-base sm:text-lg font-black text-foreground">{stat.value}</p>
-                <p className="text-[10px] sm:text-xs text-muted-foreground">{stat.label}</p>
-              </div>
-            </div>
-          ))}
+          <AnimatedStat icon={Truck} label="Loads Delivered" end={10} suffix="K+" isVisible={isVisible} delay={0} />
+          <AnimatedStat icon={Globe} label="Nationwide Coverage" end={50} suffix=" States" isVisible={isVisible} delay={100} />
+          <AnimatedStat icon={TrendingUp} label="On-Time Rate" end={99.2} suffix="%" decimals={1} isVisible={isVisible} delay={200} />
+          <AnimatedStat icon={Headphones} label="Driver Support" end={24} suffix="/7" isVisible={isVisible} delay={300} />
         </div>
       </div>
     </section>

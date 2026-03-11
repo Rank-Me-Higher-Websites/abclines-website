@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const driverTestimonials = [
   {
@@ -38,7 +39,7 @@ const shipperTestimonials = [
 ];
 
 const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string; initials: string } }) => (
-  <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
+  <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8 card-hover">
     <div className="flex gap-1 mb-2 sm:mb-4">
       {[...Array(5)].map((_, j) => (
         <svg key={j} className="w-3 sm:w-4 h-3 sm:h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
@@ -110,10 +111,18 @@ const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; la
 };
 
 const TestimonialsSection = () => {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <section className="section-dark py-12 sm:py-24">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-8 sm:mb-16">
+    <section className="section-dark py-12 sm:py-24 relative">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] rounded-full bg-primary/3 blur-3xl" />
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
+        <div
+          ref={ref}
+          className={`text-center mb-8 sm:mb-16 transition-all duration-700 ${
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+          }`}
+        >
           <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
             <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">What People Say</span>

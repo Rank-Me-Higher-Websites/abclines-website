@@ -2,6 +2,7 @@ import { Check, DollarSign, MapPin, Truck } from "lucide-react";
 import OwnerOperatorForm from "./OwnerOperatorForm";
 import driverWalking from "@/assets/driver-walking.jpg";
 import truckCloseup from "@/assets/truck-closeup.jpg";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const benefits = [
   "80% of gross revenue",
@@ -16,10 +17,19 @@ const benefits = [
 ];
 
 const OwnerOperatorSection = () => {
+  const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
+  const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
+  const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
+
   return (
-    <section id="drivers" className="section-dark py-12 sm:py-24">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="text-center mb-8 sm:mb-16">
+    <section id="drivers" className="section-dark py-12 sm:py-24 relative glow-accent dot-pattern">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
+        <div
+          ref={headingRef}
+          className={`text-center mb-8 sm:mb-16 transition-all duration-700 ${
+            headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+          }`}
+        >
           <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
             <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">For Owner-Operators & CDL-A Drivers</span>
@@ -37,7 +47,12 @@ const OwnerOperatorSection = () => {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
           <div>
-            <div className="relative flex gap-2.5 sm:gap-4 mb-8 sm:mb-10">
+            <div
+              ref={contentRef}
+              className={`relative flex gap-2.5 sm:gap-4 mb-8 sm:mb-10 transition-all duration-700 ${
+                contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+              }`}
+            >
               <div className="flex-1 rounded-xl sm:rounded-2xl overflow-hidden">
                 <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-36 sm:h-64 object-cover" />
               </div>
@@ -63,9 +78,18 @@ const OwnerOperatorSection = () => {
               </div>
             </div>
 
-            <ul className="space-y-2 sm:space-y-3 mt-10 sm:mt-12">
+            <ul
+              ref={benefitsRef}
+              className="space-y-2 sm:space-y-3 mt-10 sm:mt-12 accent-line-left"
+            >
               {benefits.map((benefit, i) => (
-                <li key={i} className="flex items-center gap-2.5 sm:gap-3">
+                <li
+                  key={i}
+                  className={`flex items-center gap-2.5 sm:gap-3 transition-all duration-500 ${
+                    benefitsVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
+                  }`}
+                  style={{ transitionDelay: `${i * 80}ms` }}
+                >
                   <div className="w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
                     <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
                   </div>
