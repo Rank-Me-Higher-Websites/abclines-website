@@ -29,13 +29,16 @@ const ShipperForm = () => {
     },
   });
 
-  const onSubmit = (data: ShipperFormData) => {
+  const onSubmit = async (data: ShipperFormData) => {
     void data;
+    await new Promise((r) => setTimeout(r, 800));
     toast.success("Quote request submitted! Our team will reach out within 24 hours.", {
       description: "We'll prepare a custom rate based on your shipment details.",
     });
     form.reset();
   };
+
+  const isSubmitting = form.formState.isSubmitting;
 
   return (
     <div className="bg-card-gradient border border-border rounded-2xl p-5 sm:p-8">
