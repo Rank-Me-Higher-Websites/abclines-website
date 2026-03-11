@@ -25,14 +25,16 @@ const AnimatedStat = ({
 
   return (
     <div
-      className={`flex items-center justify-center gap-2 sm:gap-3 transition-all duration-600 ${
+      className={`group flex items-center justify-center gap-2 sm:gap-3 cursor-default
+        rounded-lg py-1.5 px-3 transition-all duration-300
+        hover:bg-primary/5 hover:scale-105 ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
       }`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      <Icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight flex-shrink-0" />
+      <Icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight flex-shrink-0 group-hover:scale-125 transition-transform duration-300" />
       <div>
-        <p className="text-base sm:text-lg font-black text-foreground">
+        <p className="text-base sm:text-lg font-black text-foreground group-hover:text-highlight transition-colors duration-300">
           {prefix}{decimals > 0 ? count.toFixed(decimals) : Math.round(count)}{suffix}
         </p>
         <p className="text-[10px] sm:text-xs text-muted-foreground">{label}</p>
