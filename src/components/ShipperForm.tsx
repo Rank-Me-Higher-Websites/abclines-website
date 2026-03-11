@@ -41,7 +41,7 @@ const ShipperForm = () => {
   const isSubmitting = form.formState.isSubmitting;
 
   return (
-    <div id="shipper-form" className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
+    <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8">
       <h3 className="text-base sm:text-xl font-bold text-foreground mb-1 sm:mb-2">Get a Free Shipping Quote</h3>
       <p className="text-muted-foreground text-xs sm:text-sm mb-3 sm:mb-6">Tell us about your freight — we'll send a custom rate within 24 hours.</p>
 
