@@ -26,6 +26,7 @@ const OwnerOperatorSection = () => {
   const leftColRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLDivElement>(null);
+  const [formOffset, setFormOffset] = useState(0);
 
   useEffect(() => {
     const updateFormPosition = () => {
