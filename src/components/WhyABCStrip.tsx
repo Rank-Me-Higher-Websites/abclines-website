@@ -22,9 +22,9 @@ const WhyABCStrip = () => {
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-primary/3 blur-3xl" />
 
       <div className="container mx-auto px-4 sm:px-6">
-        <p className="text-center text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] text-primary mb-6 sm:mb-8">
+        <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-highlight mb-6 sm:mb-8">
           Why Choose ABC Lines
-        </p>
+        </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
           {items.map((item, i) => (
             <div
