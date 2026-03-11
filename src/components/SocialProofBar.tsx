@@ -11,7 +11,7 @@ const SocialProofBar = () => {
   return (
     <section className="border-y border-border bg-card-gradient py-4 sm:py-6">
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-4 sm:gap-8 lg:gap-16">
+        <div className="grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:justify-center sm:gap-8 lg:gap-16">
           {stats.map((stat, i) => (
             <div key={i} className="flex items-center gap-2 sm:gap-3">
               <stat.icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight flex-shrink-0" />
