@@ -117,7 +117,9 @@ const OwnerOperatorSection = () => {
           </div>
 
           {/* Right - Form */}
-          <OwnerOperatorForm />
+          <div className="lg:sticky lg:top-8">
+            <OwnerOperatorForm />
+          </div>
         </div>
       </div>
     </section>
