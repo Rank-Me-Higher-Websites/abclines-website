@@ -154,11 +154,14 @@ const OwnerOperatorSection = () => {
 
           {/* Right - Form */}
           <div className="lg:self-start">
-            <div className="lg:sticky lg:top-8">
+            <div
+              ref={formWrapRef}
+              className="transition-transform duration-200 ease-out will-change-transform"
+              style={{ transform: formOffset > 0 ? `translateY(${formOffset}px)` : undefined }}
+            >
               <OwnerOperatorForm />
             </div>
           </div>
-        </div>
       </div>
     </section>
   );
