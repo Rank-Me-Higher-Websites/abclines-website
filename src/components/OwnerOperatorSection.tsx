@@ -23,6 +23,7 @@ const OwnerOperatorSection = () => {
   const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
   const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
   const sectionRef = useRef<HTMLElement>(null);
+  const leftColRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLDivElement>(null);
   const [formOffset, setFormOffset] = useState(0);
@@ -35,16 +36,16 @@ const OwnerOperatorSection = () => {
       }
 
       const section = sectionRef.current;
+      const leftCol = leftColRef.current;
       const form = formRef.current;
 
-      if (!section || !form) return;
+      if (!section || !leftCol || !form) return;
 
       const sectionTop = section.offsetTop;
-      const sectionHeight = section.offsetHeight;
+      const leftColHeight = leftCol.offsetHeight;
       const formHeight = form.offsetHeight;
-      const topOffset = 32;
-      const maxTravel = Math.max(sectionHeight - formHeight - 120, 0);
-      const scrollProgress = (window.scrollY - sectionTop + 140) * 0.45;
+      const maxTravel = Math.max(leftColHeight - formHeight - 24, 0);
+      const scrollProgress = window.scrollY - sectionTop + 80;
       const nextOffset = Math.max(0, Math.min(scrollProgress, maxTravel));
 
       setFormOffset(nextOffset);
@@ -86,7 +87,7 @@ const OwnerOperatorSection = () => {
         <div id="driver-form" className="scroll-mt-16" />
         <div ref={rowRef} className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Value Props */}
-          <div>
+          <div ref={leftColRef}>
             <div
               ref={contentRef}
               className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 transition-all duration-700 ${
