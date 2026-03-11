@@ -16,6 +16,7 @@ const shipperFAQs = [
   { q: "How fast can you give me a rate?", a: "We provide quotes within 24 hours after reviewing your shipment details and requirements." },
   { q: "What's your on-time delivery rate?", a: "99.2% on-time across all service types. We GPS-track every load and proactively communicate any updates." },
   { q: "How does onboarding work?", a: "Send us your requirements → We return completed docs promptly → Get set up in your system → First load within the week." },
+  { q: "What type of freight do you haul?", a: "We specialize in dry van full truckload (FTL) freight — no-touch, no hazmat. Our professional drivers ensure proper load securement on every haul with a dedicated account manager for direct communication." },
 ];
 
 const FAQSection = () => {
