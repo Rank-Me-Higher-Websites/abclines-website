@@ -90,10 +90,14 @@ const OwnerOperatorSection = () => {
           <div ref={leftColRef}>
             <div
               ref={contentRef}
-              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 transition-all duration-700 ${
+              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 overflow-hidden rounded-xl sm:rounded-2xl transition-all duration-700 ${
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
+              {/* Scoped glow effect clipped to the image block */}
+              <div className="absolute inset-0 pointer-events-none z-0">
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 rounded-full bg-[radial-gradient(ellipse,hsl(var(--glow-red)/0.12)_0%,transparent_70%)]" />
+              </div>
               <div className="group flex-1 rounded-xl sm:rounded-2xl overflow-hidden cursor-pointer relative">
                 <img src={truckCloseup} alt="ABC Lines truck" className="w-full h-52 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
