@@ -23,7 +23,7 @@ const CTASection = () => {
 
         <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-2.5 sm:gap-4 mb-4 sm:mb-8">
           <Button variant="hero" size="lg" className="px-6 sm:px-10 py-4 sm:py-7 text-sm sm:text-lg w-full sm:w-auto" asChild>
-            <a href="#drivers">
+            <a href="#driver-form">
               Apply as Owner-Operator
               <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
             </a>
