@@ -1,19 +1,18 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const driverFAQs = [
-  { q: "What's the pay structure?", a: "Drivers earn $0.55–$0.65 CPM based on experience, with weekly averages of $1,400–$1,800. Direct deposit hits every Friday. No hold-backs, no surprises." },
-  { q: "What kind of equipment do you run?", a: "All 2022+ model trucks — Freightliner Cascadias and Kenworth T680s. APUs, inverters, refrigerators standard in every unit." },
-  { q: "How often do I get home?", a: "OTR drivers get weekly home time. Regional drivers are home every weekend. We plan routes around your schedule." },
+  { q: "What's the pay structure?", a: "We offer competitive per-mile pay based on experience, with consistent weekly earnings. Direct deposit hits every Friday. No hold-backs, no surprises." },
+  { q: "What kind of equipment do you run?", a: "We maintain a modern fleet that's regularly serviced and updated. All trucks come equipped with the essentials drivers need for comfort on the road." },
+  { q: "How often do I get home?", a: "OTR drivers get regular home time. Regional drivers are home every weekend. We plan routes around your schedule." },
   { q: "Do I need my own authority?", a: "No. You can drive under our authority. Owner-operators with their own MC# are also welcome — we offer competitive lease-on packages." },
-  { q: "What's the onboarding process?", a: "Apply → Phone screen (same day) → Background check & MVR → Orientation (2 days, paid) → On the road. Most drivers are rolling within 5-7 days." },
+  { q: "What's the onboarding process?", a: "Apply → Phone screen (same day) → Background check & MVR → Orientation (paid) → On the road. Most drivers are rolling within days." },
 ];
 
 const shipperFAQs = [
-  { q: "What areas do you service?", a: "We run 48 states with strong lane density in the Midwest, Southeast, and Texas corridors. Cross-border Canada available on select lanes." },
-  { q: "How fast can you give me a rate?", a: "Spot quotes within 2 hours. Contract rates within 24 hours after reviewing your lane data and volume." },
-  { q: "What's your on-time delivery rate?", a: "98.5% on-time across all service types. We GPS-track every load and proactively communicate delays before they become problems." },
-  { q: "Do you carry cargo insurance?", a: "Yes — $1M cargo insurance on every load, plus additional coverage available for high-value freight. Full certificate provided before pickup." },
-  { q: "How does onboarding work?", a: "Send us your carrier packet requirements → We return completed docs within 24 hours → Set up in your TMS → First load within the week." },
+  { q: "What areas do you service?", a: "We cover all 50 states with strong lane density nationwide. Based out of Woodridge, IL with over 5 years of experience." },
+  { q: "How fast can you give me a rate?", a: "We provide quotes within 24 hours after reviewing your shipment details and requirements." },
+  { q: "What's your on-time delivery rate?", a: "99.2% on-time across all service types. We GPS-track every load and proactively communicate any updates." },
+  { q: "How does onboarding work?", a: "Send us your requirements → We return completed docs promptly → Get set up in your system → First load within the week." },
 ];
 
 const FAQSection = () => {
@@ -32,7 +31,6 @@ const FAQSection = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
-          {/* Driver FAQs */}
           <div>
             <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-primary" />
@@ -48,7 +46,6 @@ const FAQSection = () => {
             </Accordion>
           </div>
 
-          {/* Shipper FAQs */}
           <div>
             <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-primary" />

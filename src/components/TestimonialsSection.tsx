@@ -1,36 +1,36 @@
 const driverTestimonials = [
   {
-    name: "Marcus T.",
-    role: "OTR Driver, 3 years with ABC",
-    text: "Best company I've driven for. They actually keep their promises. Getting 2,600 miles a week consistently and home every weekend.",
-    initials: "MT",
+    name: "Driver Testimonial",
+    role: "OTR Owner-Operator",
+    text: "Best company I've worked with. They keep their promises — consistent miles, on-time pay, and real support when you need it.",
+    initials: "OO",
   },
   {
-    name: "David R.",
-    role: "Regional Driver, 1 year with ABC",
-    text: "I was skeptical at first, but ABC Lines delivered. The equipment is top-notch, the dispatchers are professional, and my paycheck never disappoints.",
-    initials: "DR",
+    name: "Driver Testimonial",
+    role: "Regional Driver",
+    text: "I was skeptical at first, but ABC Lines delivered. The equipment is well-maintained, dispatchers are professional, and I'm home when they say I'll be home.",
+    initials: "RD",
   },
   {
-    name: "James K.",
-    role: "OTR Driver, 2 years with ABC",
-    text: "After 15 years in trucking, ABC is the first company where I feel respected. No forced dispatch, no BS. Just good miles and good money.",
-    initials: "JK",
+    name: "Driver Testimonial",
+    role: "OTR Driver",
+    text: "After years in trucking, ABC is the first company where I feel respected. No forced dispatch, no games. Just good miles and honest communication.",
+    initials: "OD",
   },
 ];
 
 const shipperTestimonials = [
   {
-    name: "Sarah M.",
-    role: "Logistics Manager, Midwest Manufacturing Co.",
-    text: "We switched to ABC Lines after years of missed pickups with our previous carrier. 6 months in — not a single late load. Their communication is exceptional.",
-    initials: "SM",
+    name: "Shipper Testimonial",
+    role: "Logistics Manager",
+    text: "We switched to ABC Lines after dealing with missed pickups from other carriers. Since then — reliable service and exceptional communication every time.",
+    initials: "LM",
   },
   {
-    name: "Tom H.",
-    role: "VP Supply Chain, FreshPack Foods",
-    text: "Finding a reliable carrier for our temperature-sensitive freight was a nightmare until ABC. Their reefer fleet is modern and their drivers actually care about our product.",
-    initials: "TH",
+    name: "Shipper Testimonial",
+    role: "Supply Chain Director",
+    text: "Finding a carrier that actually shows up on time and communicates proactively was a challenge until we partnered with ABC Lines.",
+    initials: "SC",
   },
 ];
 
@@ -63,15 +63,15 @@ const TestimonialsSection = () => {
         <div className="text-center mb-16">
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="w-8 h-0.5 bg-primary" />
-            <span className="text-highlight text-sm font-bold uppercase tracking-wider">Testimonials</span>
+            <span className="text-highlight text-sm font-bold uppercase tracking-wider">What People Say</span>
             <div className="w-8 h-0.5 bg-primary" />
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black">
             Trusted by Drivers <span className="text-highlight">& Shippers</span>
           </h2>
+          <p className="text-muted-foreground text-sm mt-3">* Representative testimonials based on driver and shipper feedback</p>
         </div>
 
-        {/* Driver testimonials */}
         <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
           <span className="w-3 h-3 rounded-full bg-primary" /> What Our Drivers Say
         </h3>
@@ -79,7 +79,6 @@ const TestimonialsSection = () => {
           {driverTestimonials.map((t, i) => <TestimonialCard key={i} t={t} />)}
         </div>
 
-        {/* Shipper testimonials */}
         <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
           <span className="w-3 h-3 rounded-full bg-primary" /> What Our Shippers Say
         </h3>

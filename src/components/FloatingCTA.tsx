@@ -11,7 +11,7 @@ const FloatingCTA = () => {
         <ArrowRight className="w-6 h-6 text-primary-foreground" />
       </a>
       <a
-        href="tel:6302965235"
+        href="tel:16302965235"
         className="w-14 h-14 rounded-full bg-secondary border border-border flex items-center justify-center hover:scale-110 transition-transform shadow-xl"
         aria-label="Call us"
       >

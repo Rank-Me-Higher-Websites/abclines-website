@@ -18,6 +18,10 @@ const HeroSection = () => {
           </div>
           <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            Trusted Since 2020 · Woodridge, IL
+          </div>
+          <div className="inline-flex items-center gap-2 badge-urgency px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             Now Hiring Drivers & Accepting Freight
           </div>
         </div>
@@ -31,23 +35,23 @@ const HeroSection = () => {
 
           <p className="text-lg text-muted-foreground max-w-xl mb-8 leading-relaxed">
             ABC Lines delivers consistent freight capacity for shippers and top-paying lanes for CDL-A drivers. 
-            <span className="text-highlight font-semibold"> Late-model equipment</span>, 
-            <span className="text-foreground font-semibold"> 98.5% on-time rate</span>, and a team that picks up the phone.
+            <span className="text-highlight font-semibold"> Modern equipment</span>, 
+            <span className="text-foreground font-semibold"> 99.2% on-time rate</span>, and a team that picks up the phone.
           </p>
 
           {/* Stat badges */}
           <div className="flex flex-wrap gap-3 mb-8">
             <div className="flex items-center gap-2 bg-secondary rounded-full px-4 py-2 text-sm font-medium">
               <TrendingUp className="w-4 h-4 text-highlight" />
-              $1,400–$1,800/Week
+              Competitive Weekly Pay
             </div>
             <div className="flex items-center gap-2 bg-secondary rounded-full px-4 py-2 text-sm font-medium">
               <Truck className="w-4 h-4 text-highlight" />
-              2022+ Equipment
+              Modern Fleet
             </div>
             <div className="flex items-center gap-2 bg-secondary rounded-full px-4 py-2 text-sm font-medium">
               <MapPin className="w-4 h-4 text-highlight" />
-              48-State Coverage
+              All 50 States
             </div>
           </div>
 
@@ -69,20 +73,14 @@ const HeroSection = () => {
 
           {/* Trust */}
           <div className="flex flex-wrap items-center gap-4">
-            <a href="tel:6302965235" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
+            <a href="tel:16302965235" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
               <Phone className="w-4 h-4" />
-              <span className="text-sm font-semibold">(630) 296-5235</span>
+              <span className="text-sm font-semibold">1-630-296-5235</span>
             </a>
             <span className="text-border">|</span>
-            <div className="flex items-center gap-1">
-              {[...Array(5)].map((_, i) => (
-                <svg key={i} className="w-4 h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                </svg>
-              ))}
-              <span className="text-sm font-bold ml-1">5.0</span>
-            </div>
-            <span className="text-muted-foreground text-sm">Trusted by 50+ drivers</span>
+            <span className="text-muted-foreground text-sm">Mon-Fri 6AM-8PM MST</span>
+            <span className="text-border">|</span>
+            <span className="text-muted-foreground text-sm">10K+ Loads Delivered</span>
           </div>
         </div>
       </div>
