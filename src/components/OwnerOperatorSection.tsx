@@ -63,21 +63,32 @@ const OwnerOperatorSection = () => {
                 <img src={driverWalking} alt="ABC Lines driver" className="w-full h-36 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
-              <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 stat-card rounded-xl sm:rounded-2xl px-3 sm:px-6 py-2.5 sm:py-4 shadow-2xl flex gap-3 sm:gap-6">
-                <div className="text-center">
-                  <DollarSign className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
-                  <p className="text-sm sm:text-lg font-black text-highlight">80%</p>
-                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">Gross Revenue</p>
+              <div className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8
+                bg-gradient-to-r from-background via-card to-background border border-border/60
+                shadow-[0_8px_40px_-8px_hsl(0_72%_51%/0.25)] backdrop-blur-sm
+                hover:shadow-[0_12px_50px_-8px_hsl(0_72%_51%/0.35)] transition-shadow duration-300">
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">80%</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Gross Revenue</p>
                 </div>
-                <div className="text-center">
-                  <MapPin className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
-                  <p className="text-sm sm:text-lg font-black text-highlight">50</p>
-                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">States</p>
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">50</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">States</p>
                 </div>
-                <div className="text-center">
-                  <Truck className="w-3 sm:w-4 h-3 sm:h-4 text-highlight mx-auto mb-0.5 sm:mb-1" />
-                  <p className="text-sm sm:text-lg font-black text-highlight">$8K+</p>
-                  <p className="text-[8px] sm:text-[10px] text-muted-foreground">Weekly Gross</p>
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center group cursor-default">
+                  <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-primary/20 transition-colors duration-300">
+                    <Truck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-highlight group-hover:scale-110 transition-transform duration-300" />
+                  </div>
+                  <p className="text-sm sm:text-xl font-black text-highlight">$8K+</p>
+                  <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Weekly Gross</p>
                 </div>
               </div>
             </div>
