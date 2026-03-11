@@ -93,7 +93,6 @@ const FAQSection = () => {
             </a>
           </Button>
         </div>
-        </div>
       </div>
     </section>
   );
