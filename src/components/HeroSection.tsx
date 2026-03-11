@@ -157,23 +157,8 @@ const HeroSection = () => {
                 </a>
               ))}
             </div>
-          </div>
 
-          {/* Right - Quick Contact Form */}
-          <div
-            className={`order-2 transition-all duration-700 delay-300 ${
-              mounted ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
-            }`}
-          >
-            <HeroForm />
-          </div>
-
-          {/* CTA buttons below form on mobile, below copy on desktop */}
-          <div
-            className={`order-3 lg:order-3 lg:col-span-2 lg:max-w-xl transition-all duration-700 delay-500 ${
-              mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-            }`}
-          >
+            {/* CTA buttons */}
             <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
               <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
                 <a href="#driver-form">
@@ -200,6 +185,15 @@ const HeroSection = () => {
               <span className="text-border hidden sm:inline">|</span>
               <span className="text-muted-foreground text-[11px] sm:text-sm hidden sm:inline">10K+ Loads Delivered</span>
             </div>
+          </div>
+
+          {/* Right - Quick Contact Form */}
+          <div
+            className={`order-2 transition-all duration-700 delay-300 ${
+              mounted ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
+            }`}
+          >
+            <HeroForm />
           </div>
         </div>
       </div>
