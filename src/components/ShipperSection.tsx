@@ -93,9 +93,20 @@ const ShipperSection = () => {
 
             {/* Trust Signals */}
             <div className="mt-4 sm:mt-8 flex flex-wrap gap-1.5 sm:gap-3">
-              {["MC# Licensed", "FMCSA Registered", "5+ Years Experience", "Nationwide Coverage"].map((badge, i) => (
-                <span key={i} className="bg-secondary border border-border rounded-full px-2.5 sm:px-4 py-0.5 sm:py-1.5 text-[9px] sm:text-xs font-semibold text-foreground">
-                  {badge}
+              {[
+                { label: "MC# Licensed", icon: "📋" },
+                { label: "FMCSA Registered", icon: "✅" },
+                { label: "5+ Years Experience", icon: "🏆" },
+                { label: "Nationwide Coverage", icon: "🌎" },
+              ].map((badge, i) => (
+                <span
+                  key={i}
+                  className="group relative badge-urgency rounded-full px-3 sm:px-5 py-1 sm:py-2 text-[9px] sm:text-xs font-bold cursor-default
+                    transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_hsl(30_80%_50%/0.3)]
+                    border border-orange-400/30 hover:border-orange-400/60"
+                >
+                  <span className="mr-1 sm:mr-1.5 inline-block transition-transform duration-300 group-hover:scale-125">{badge.icon}</span>
+                  {badge.label}
                 </span>
               ))}
             </div>
