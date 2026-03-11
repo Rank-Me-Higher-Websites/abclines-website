@@ -157,7 +157,34 @@ const HeroSection = () => {
                 </a>
               ))}
             </div>
-          </div>
+
+            {/* CTA buttons */}
+            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
+              <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
+                <a href="#driver-form">
+                  I'm a Driver
+                  <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+                </a>
+              </Button>
+              <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
+                <a href="#shipper-form">
+                  I Need Freight Moved
+                  <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+                </a>
+              </Button>
+            </div>
+
+            {/* Trust */}
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 text-xs sm:text-sm">
+              <a href="tel:16302965235" className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground hover:text-foreground transition-colors">
+                <Phone className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
+                <span className="font-semibold">1-630-296-5235</span>
+              </a>
+              <span className="text-border hidden sm:inline">|</span>
+              <span className="text-muted-foreground text-[11px] sm:text-sm">Mon-Fri 6AM-8PM MST</span>
+              <span className="text-border hidden sm:inline">|</span>
+              <span className="text-muted-foreground text-[11px] sm:text-sm hidden sm:inline">10K+ Loads Delivered</span>
+            </div>
 
           {/* Right - Quick Contact Form */}
           <div
