@@ -64,29 +64,9 @@ const OwnerOperatorForm = () => {
             </FormItem>
           )} />
 
-          <FormField control={form.control} name="equipmentType" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs sm:text-sm">Equipment Type *</FormLabel>
-              <Select onValueChange={field.onChange} value={field.value}>
-                <FormControl>
-                  <SelectTrigger className="bg-secondary border-border">
-                    <SelectValue placeholder="Select equipment" />
-                  </SelectTrigger>
-                </FormControl>
-                <SelectContent>
-                  <SelectItem value="dry-van">Dry Van</SelectItem>
-                  <SelectItem value="reefer">Reefer</SelectItem>
-                  <SelectItem value="flatbed">Flatbed</SelectItem>
-                  <SelectItem value="step-deck">Step Deck</SelectItem>
-                </SelectContent>
-              </Select>
-              <FormMessage />
-            </FormItem>
-          )} />
-
           <FormField control={form.control} name="yearsExperience" render={({ field }) => (
             <FormItem>
-              <FormLabel className="text-xs sm:text-sm">Years of Experience *</FormLabel>
+              <FormLabel className="text-xs sm:text-sm">CDL-A Experience (min 2 years) *</FormLabel>
               <Select onValueChange={field.onChange} value={field.value}>
                 <FormControl>
                   <SelectTrigger className="bg-secondary border-border">
@@ -94,7 +74,7 @@ const OwnerOperatorForm = () => {
                   </SelectTrigger>
                 </FormControl>
                 <SelectContent>
-                  <SelectItem value="1-2">1–2 years</SelectItem>
+                  <SelectItem value="2-3">2–3 years</SelectItem>
                   <SelectItem value="3-5">3–5 years</SelectItem>
                   <SelectItem value="5-10">5–10 years</SelectItem>
                   <SelectItem value="10+">10+ years</SelectItem>
@@ -103,6 +83,10 @@ const OwnerOperatorForm = () => {
               <FormMessage />
             </FormItem>
           )} />
+
+          <p className="text-[10px] sm:text-xs text-muted-foreground">
+            1099 position — business corporation required. $2,500 escrow applies.
+          </p>
 
           <Button type="submit" variant="hero" size="lg" className="w-full py-5 sm:py-6 text-sm sm:text-base mt-2">
             Get Started Today
