@@ -97,22 +97,29 @@ const ShipperSection = () => {
             </div>
 
             {/* Trust Signals */}
-            <div className="mt-4 sm:mt-8 flex flex-nowrap gap-1.5 sm:gap-3 overflow-x-auto scrollbar-hide">
+            <div className="mt-4 sm:mt-8 grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
               {[
-                { label: "MC# Licensed", icon: "📋" },
-                { label: "FMCSA Registered", icon: "✅" },
-                { label: "5+ Years Experience", icon: "🏆" },
-                { label: "Nationwide Coverage", icon: "🌎" },
+                { label: "MC# Licensed", Icon: FileCheck },
+                { label: "FMCSA Registered", Icon: CheckCircle },
+                { label: "5+ Years", Icon: Award },
+                { label: "50 States", Icon: Globe },
               ].map((badge, i) => (
-                <span
+                <div
                   key={i}
-                  className="group relative badge-urgency rounded-full px-3 sm:px-5 py-1 sm:py-2 text-[9px] sm:text-xs font-bold cursor-default
-                    transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_hsl(30_80%_50%/0.3)]
-                    border border-orange-400/30 hover:border-orange-400/60"
+                  className="group flex flex-col items-center gap-1.5 sm:gap-2 py-2.5 sm:py-4 px-2 sm:px-3
+                    bg-gradient-to-b from-primary/10 to-primary/5 border border-primary/20
+                    rounded-xl cursor-default transition-all duration-300
+                    hover:border-primary/40 hover:from-primary/15 hover:to-primary/10
+                    hover:shadow-[0_0_25px_hsl(0_72%_51%/0.15)] hover:scale-[1.03]"
                 >
-                  <span className="mr-1 sm:mr-1.5 inline-block transition-transform duration-300 group-hover:scale-125">{badge.icon}</span>
-                  {badge.label}
-                </span>
+                  <div className="w-8 sm:w-10 h-8 sm:h-10 rounded-full bg-primary/15 flex items-center justify-center
+                    group-hover:bg-primary/25 group-hover:scale-110 transition-all duration-300">
+                    <badge.Icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight" />
+                  </div>
+                  <span className="text-[10px] sm:text-xs font-bold text-foreground text-center group-hover:text-highlight transition-colors duration-300">
+                    {badge.label}
+                  </span>
+                </div>
               ))}
             </div>
           </div>
