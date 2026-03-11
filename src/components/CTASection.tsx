@@ -23,7 +23,7 @@ const CTASection = () => {
           isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
         }`}
       >
-        <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-4 sm:mb-8">
+        <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-4 sm:mb-8 animate-[badge-pulse_3s_ease-in-out_infinite]">
           <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
           Limited Positions Available
         </div>
