@@ -88,7 +88,7 @@ const OwnerOperatorSection = () => {
           <div>
             <div
               ref={contentRef}
-              className={`relative flex gap-2.5 sm:gap-4 mb-8 sm:mb-10 transition-all duration-700 ${
+              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 transition-all duration-700 ${
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
