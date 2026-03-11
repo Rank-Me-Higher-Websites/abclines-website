@@ -153,7 +153,7 @@ const HeroSection = () => {
           <div className="order-3 lg:order-3 lg:col-span-2 lg:max-w-xl">
             <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-4 mb-4 sm:mb-6">
               <Button variant="hero" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base w-full sm:w-auto" asChild>
-                <a href="#drivers">
+                <a href="#driver-form">
                   I'm a Driver
                   <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>
