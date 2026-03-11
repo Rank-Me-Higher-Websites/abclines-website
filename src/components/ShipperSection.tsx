@@ -23,7 +23,7 @@ const ShipperSection = () => {
   const { ref: painRef, isVisible: painVisible } = useScrollReveal();
 
   return (
-    <section id="shippers" className="relative py-12 sm:py-24 overflow-hidden">
+    <section id="shippers" className="relative py-10 sm:py-16 overflow-hidden">
       <div className="absolute inset-0 section-darker dot-pattern overflow-hidden">
         <AnimatedLines variant="dots" />
       </div>

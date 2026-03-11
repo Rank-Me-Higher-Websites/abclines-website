@@ -11,7 +11,7 @@ const CTASection = () => {
   const states = useAnimatedCounter(50, isVisible, 1000);
 
   return (
-    <section id="apply" className="relative py-12 sm:py-24 overflow-hidden">
+    <section id="apply" className="relative py-10 sm:py-16 overflow-hidden">
       <AnimatedLines variant="lines" />
       <div className="absolute inset-0 section-darker" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] rounded-full bg-primary/5 blur-3xl" />

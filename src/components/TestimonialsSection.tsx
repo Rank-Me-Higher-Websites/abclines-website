@@ -114,7 +114,7 @@ const TestimonialsSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section className="section-dark py-12 sm:py-24 relative">
+    <section className="section-dark py-10 sm:py-16 relative">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] rounded-full bg-primary/3 blur-3xl" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div

@@ -23,7 +23,7 @@ const OwnerOperatorSection = () => {
   const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
 
   return (
-    <section id="drivers" className="section-dark py-12 sm:py-24 relative glow-accent dot-pattern overflow-hidden">
+    <section id="drivers" className="section-dark py-10 sm:py-16 relative glow-accent dot-pattern overflow-hidden">
       <AnimatedLines variant="grid" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
