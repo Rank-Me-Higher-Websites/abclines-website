@@ -4,12 +4,15 @@ import driverWalking from "@/assets/driver-walking.jpg";
 import truckCloseup from "@/assets/truck-closeup.jpg";
 
 const benefits = [
-  "Consistent miles, every week",
-  "No-touch dry van freight",
-  "Home time that actually happens",
-  "24/7 driver support (real humans)",
-  "Modern, well-maintained equipment",
-  "Direct deposit every Friday",
+  "80% of gross revenue",
+  "2,500–3,500 weekly miles ($8K+ gross/week)",
+  "Dry van freight only — no-touch",
+  "$2,000 sign-up bonus",
+  "$2,500/driver unlimited referral bonus",
+  "Fuel cards, ELD & PrePass provided",
+  "Cargo & liability insurance included",
+  "24/7 dispatch with top dispatchers",
+  "Clean inspection bonus",
 ];
 
 const OwnerOperatorSection = () => {
