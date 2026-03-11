@@ -90,18 +90,20 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-14">
-        <div className="flex flex-wrap items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
-          <div className="border border-foreground/30 rounded-lg px-3 py-1.5">
+        <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
+          <div className="border border-foreground/30 rounded-lg px-3 py-1.5 self-start">
             <span className="text-foreground font-extrabold text-lg tracking-tight">ABC</span>
             <span className="block text-foreground/60 text-[10px] font-semibold tracking-[0.25em] -mt-1">LINES</span>
           </div>
-          <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Trusted Since 2020 · Woodridge, IL
-          </div>
-          <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Now Hiring Drivers & Accepting Freight
+          <div className="flex flex-col sm:flex-row gap-2">
+            <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
+            </div>
+            <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Now Hiring Drivers & Accepting Freight
+            </div>
           </div>
         </div>
 
