@@ -8,6 +8,7 @@ import { toast } from "sonner";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Button } from "@/components/ui/button";
 import heroTrucks from "@/assets/hero-trucks.jpg";
+import abcLogo from "@/assets/abc-logo.png";
 
 const heroSchema = z.object({
   fullName: z.string().trim().min(2, "Name is required").max(100),
