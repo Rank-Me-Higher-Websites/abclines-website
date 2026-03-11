@@ -68,7 +68,6 @@ const ShipperSection = () => {
         </div>
 
         {/* Pain Points + Form */}
-        <div id="shipper-form" className="scroll-mt-16" />
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           <div ref={painRef}>
             <h3 className="text-lg sm:text-2xl font-bold text-foreground mb-3 sm:mb-6">
@@ -124,7 +123,9 @@ const ShipperSection = () => {
             </div>
           </div>
 
-          <ShipperForm />
+          <div id="shipper-form" className="scroll-mt-8 sm:scroll-mt-16">
+            <ShipperForm />
+          </div>
         </div>
       </div>
     </section>
