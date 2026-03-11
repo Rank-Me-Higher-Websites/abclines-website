@@ -1,4 +1,5 @@
 import { Package, Headphones, MapPin, Shield } from "lucide-react";
+import AnimatedLines from "./AnimatedLines";
 import ShipperForm from "./ShipperForm";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
@@ -23,7 +24,9 @@ const ShipperSection = () => {
 
   return (
     <section id="shippers" className="relative py-12 sm:py-24 overflow-hidden">
-      <div className="absolute inset-0 section-darker dot-pattern" />
+      <div className="absolute inset-0 section-darker dot-pattern overflow-hidden">
+        <AnimatedLines variant="dots" />
+      </div>
       {/* Decorative glow */}
       <div className="absolute top-1/3 right-0 w-96 h-96 rounded-full bg-primary/4 blur-3xl" />
 

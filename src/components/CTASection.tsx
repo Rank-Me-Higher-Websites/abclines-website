@@ -1,4 +1,5 @@
 import { ArrowRight, Phone } from "lucide-react";
+import AnimatedLines from "./AnimatedLines";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { useAnimatedCounter } from "@/hooks/useAnimatedCounter";
@@ -11,6 +12,7 @@ const CTASection = () => {
 
   return (
     <section id="apply" className="relative py-12 sm:py-24 overflow-hidden">
+      <AnimatedLines variant="lines" />
       <div className="absolute inset-0 section-darker" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] rounded-full bg-primary/5 blur-3xl" />
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-primary/3 blur-3xl" />
