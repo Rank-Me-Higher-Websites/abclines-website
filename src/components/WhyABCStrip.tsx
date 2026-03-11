@@ -1,0 +1,50 @@
+import { Shield, Clock, Users, Award } from "lucide-react";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
+
+const items = [
+  { icon: Shield, label: "FMCSA Registered & Fully Insured", value: "Licensed" },
+  { icon: Clock, label: "Average Response Time", value: "< 2 hrs" },
+  { icon: Users, label: "Active Owner-Operators", value: "200+" },
+  { icon: Award, label: "Years in Business", value: "5+" },
+];
+
+const WhyABCStrip = () => {
+  const { ref, isVisible } = useScrollReveal();
+
+  return (
+    <section
+      ref={ref}
+      className="relative border-y border-primary/20 py-8 sm:py-12 overflow-hidden"
+      style={{ background: "hsl(0 0% 7%)" }}
+    >
+      {/* Decorative glow */}
+      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-64 h-64 rounded-full bg-primary/5 blur-3xl" />
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-primary/3 blur-3xl" />
+
+      <div className="container mx-auto px-4 sm:px-6">
+        <p className="text-center text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] text-primary mb-6 sm:mb-8">
+          Why Choose ABC Lines
+        </p>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
+          {items.map((item, i) => (
+            <div
+              key={i}
+              className={`text-center transition-all duration-700 ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-6"
+              }`}
+              style={{ transitionDelay: `${i * 120}ms` }}
+            >
+              <item.icon className="w-5 sm:w-7 h-5 sm:h-7 text-primary mx-auto mb-2 sm:mb-3" />
+              <p className="text-lg sm:text-2xl font-black text-foreground">{item.value}</p>
+              <p className="text-[9px] sm:text-xs text-muted-foreground mt-0.5">{item.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default WhyABCStrip;
