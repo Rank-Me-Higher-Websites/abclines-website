@@ -35,16 +35,16 @@ const OwnerOperatorSection = () => {
       }
 
       const section = sectionRef.current;
+      const leftCol = leftColRef.current;
       const form = formRef.current;
 
-      if (!section || !form) return;
+      if (!section || !leftCol || !form) return;
 
       const sectionTop = section.offsetTop;
-      const sectionHeight = section.offsetHeight;
+      const leftColHeight = leftCol.offsetHeight;
       const formHeight = form.offsetHeight;
-      const topOffset = 32;
-      const maxTravel = Math.max(sectionHeight - formHeight - 120, 0);
-      const scrollProgress = (window.scrollY - sectionTop + 140) * 0.45;
+      const maxTravel = Math.max(leftColHeight - formHeight - 24, 0);
+      const scrollProgress = window.scrollY - sectionTop + 80;
       const nextOffset = Math.max(0, Math.min(scrollProgress, maxTravel));
 
       setFormOffset(nextOffset);
