@@ -93,7 +93,7 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-14">
         <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
           <div className="self-start">
-            <img src={abcLogo} alt="ABC Lines logo" className="h-20 sm:h-28 w-auto" />
+            <img src={abcLogo} alt="ABC Lines logo" className="h-24 sm:h-32 w-auto" />
           </div>
           <div className="flex flex-col sm:flex-row gap-2">
             <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
