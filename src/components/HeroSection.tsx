@@ -8,6 +8,7 @@ import { toast } from "sonner";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Button } from "@/components/ui/button";
 import heroTrucks from "@/assets/hero-trucks.jpg";
+import abcLogo from "@/assets/abc-logo.png";
 
 const heroSchema = z.object({
   fullName: z.string().trim().min(2, "Name is required").max(100),
@@ -91,9 +92,8 @@ const HeroSection = () => {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12 sm:pb-14">
         <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
-          <div className="border border-foreground/30 rounded-lg px-3 py-1.5 self-start">
-            <span className="text-foreground font-extrabold text-lg tracking-tight">ABC</span>
-            <span className="block text-foreground/60 text-[10px] font-semibold tracking-[0.25em] -mt-1">LINES</span>
+          <div className="self-start">
+            <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-12 w-auto" />
           </div>
           <div className="flex flex-col sm:flex-row gap-2">
             <div className="inline-flex items-center gap-2 badge-urgency px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider">
