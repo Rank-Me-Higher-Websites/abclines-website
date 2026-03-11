@@ -4,7 +4,7 @@ const FloatingCTA = () => {
   return (
     <div className="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-50 flex flex-col gap-2 sm:gap-3">
       <a
-        href="#drivers"
+        href="#driver-form"
         className="w-12 sm:w-14 h-12 sm:h-14 rounded-full bg-primary flex items-center justify-center glow-red hover:scale-110 transition-transform shadow-xl"
         aria-label="Apply now"
       >
