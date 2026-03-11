@@ -34,17 +34,17 @@ const OwnerOperatorSection = () => {
         return;
       }
 
-      const row = rowRef.current;
+      const section = sectionRef.current;
       const form = formRef.current;
 
-      if (!row || !form) return;
+      if (!section || !form) return;
 
-      const rowTop = row.getBoundingClientRect().top + window.scrollY;
-      const rowHeight = row.offsetHeight;
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
       const formHeight = form.offsetHeight;
       const topOffset = 32;
-      const maxTravel = Math.max(rowHeight - formHeight, 0);
-      const scrollProgress = window.scrollY - rowTop + topOffset;
+      const maxTravel = Math.max(sectionHeight - formHeight - 120, 0);
+      const scrollProgress = (window.scrollY - sectionTop + 140) * 0.45;
       const nextOffset = Math.max(0, Math.min(scrollProgress, maxTravel));
 
       setFormOffset(nextOffset);
