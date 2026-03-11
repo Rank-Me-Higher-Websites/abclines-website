@@ -151,7 +151,7 @@ const OwnerOperatorSection = () => {
           </div>
 
           {/* Right - Form */}
-          <div id="driver-form" className="scroll-mt-24 sm:scroll-mt-16 lg:self-start">
+          <div id="driver-form" className="scroll-mt-8 sm:scroll-mt-16 lg:self-start">
             <div
               ref={formRef}
               className="will-change-transform"

@@ -123,7 +123,9 @@ const ShipperSection = () => {
             </div>
           </div>
 
-          <ShipperForm />
+          <div id="shipper-form" className="scroll-mt-8 sm:scroll-mt-16">
+            <ShipperForm />
+          </div>
         </div>
       </div>
     </section>
