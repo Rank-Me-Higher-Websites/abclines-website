@@ -56,7 +56,7 @@ const HeroForm = () => {
   return (
     <div className="bg-background/80 backdrop-blur-md border border-border rounded-xl sm:rounded-2xl p-4 sm:p-6">
       <h3 className="text-base sm:text-lg font-bold text-foreground mb-1">Get Started Today</h3>
-      <p className="text-muted-foreground text-xs mb-3 sm:mb-5">Driver or shipper — we'll get back to you within 24 hours.</p>
+      <p className="text-muted-foreground text-xs mb-3 sm:mb-5">We'll get back to you within 24 hours.</p>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-2.5 sm:space-y-3">
           <FormField control={form.control} name="fullName" render={({ field }) => (
@@ -175,11 +175,11 @@ const HeroSection = () => {
             <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] mb-3 sm:mb-6">
               Miles for Drivers.
               <br />
-              <span className="text-highlight">Reliability for Shippers.</span>
+              <span className="text-highlight">Results You Can Count On.</span>
             </h1>
 
             <p className="text-sm sm:text-lg text-muted-foreground max-w-xl mb-4 sm:mb-8 leading-relaxed mx-auto lg:mx-0">
-              ABC Lines delivers consistent freight capacity for shippers and top-paying lanes for CDL-A drivers. 
+              ABC Lines delivers top-paying lanes for CDL-A drivers. 
               <span className="text-highlight font-semibold"> Modern equipment</span>, 
               <span className="text-foreground font-semibold"> 99.2% on-time rate</span>, and a team that picks up the phone.
             </p>
@@ -213,9 +213,9 @@ const HeroSection = () => {
                 </a>
               </Button>
               <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base sm:flex-1 sm:max-w-[260px] justify-center w-full" asChild>
-                <a href="#apply">
-                  I Need Freight Moved
-                  <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+                <a href="tel:16302965235">
+                  Call Us Now
+                  <Phone className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>
               </Button>
             </div>

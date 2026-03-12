@@ -33,7 +33,7 @@ const CTASection = () => {
         </h2>
 
         <p className="text-muted-foreground text-sm sm:text-lg max-w-2xl mx-auto mb-6 sm:mb-10">
-          Whether you're a driver looking for better miles or a shipper needing reliable capacity — we're ready to talk.
+          Whether you're looking for better miles or reliable capacity — we're ready to talk.
         </p>
 
         <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-2.5 sm:gap-4 mb-4 sm:mb-8">
@@ -45,8 +45,8 @@ const CTASection = () => {
           </Button>
           <Button variant="heroOutline" size="lg" className="px-6 sm:px-10 py-4 sm:py-7 text-sm sm:text-lg w-full sm:w-auto" asChild>
             <a href="tel:16302965235">
-              Request a Shipping Quote
-              <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
+              Call Us Now
+              <Phone className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
             </a>
           </Button>
         </div>
