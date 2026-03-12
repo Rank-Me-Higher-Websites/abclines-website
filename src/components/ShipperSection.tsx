@@ -60,7 +60,7 @@ const ShipperSection = () => {
               }`}
               style={{ transitionDelay: `${i * 100}ms` }}
             >
-              <s.icon className="w-5 sm:w-8 h-5 sm:h-8 text-highlight mx-auto mb-1.5 sm:mb-3" />
+              <s.icon className="w-5 sm:w-8 h-5 sm:h-8 text-green mx-auto mb-1.5 sm:mb-3" />
               <p className="font-bold text-foreground text-[11px] sm:text-sm mb-0.5 sm:mb-1">{s.name}</p>
               <p className="text-muted-foreground text-[9px] sm:text-xs">{s.desc}</p>
             </div>
