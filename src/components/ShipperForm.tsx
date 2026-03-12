@@ -30,12 +30,28 @@ const ShipperForm = () => {
   });
 
   const onSubmit = async (data: ShipperFormData) => {
-    void data;
-    await new Promise((r) => setTimeout(r, 800));
-    toast.success("Quote request submitted! Our team will reach out within 24 hours.", {
-      description: "We'll prepare a custom rate based on your shipment details.",
-    });
-    form.reset();
+    try {
+      const response = await fetch("https://cdlagency.app.n8n.cloud/webhook/c1bf1bc7-a5d7-48e6-9c1d-3dc4d6abdee9", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "Shipper - Free Shipping Quote",
+          fullName: data.fullName,
+          phone: data.phone,
+          email: data.email,
+          pickupLocation: data.pickupLocation,
+          deliveryLocation: data.deliveryLocation,
+          additionalInfo: data.additionalInfo || "",
+        }),
+      });
+      if (!response.ok) throw new Error("Failed to submit");
+      toast.success("Quote request submitted! Our team will reach out within 24 hours.", {
+        description: "We'll prepare a custom rate based on your shipment details.",
+      });
+      form.reset();
+    } catch {
+      toast.error("Something went wrong. Please try again.");
+    }
   };
 
   const isSubmitting = form.formState.isSubmitting;
