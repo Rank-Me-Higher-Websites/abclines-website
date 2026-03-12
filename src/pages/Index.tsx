@@ -29,10 +29,10 @@ const Index = () => {
       <SectionDivider variant="curve" fromColor="hsl(0 0% 10%)" toColor="hsl(0 0% 8%)" />
       <CTASection />
       <FloatingCTA />
-      <div className="border-t border-border py-8 section-darker text-center">
-        <img src={abcLogo} alt="ABC Lines logo" className="h-14 sm:h-20 lg:h-24 w-auto mx-auto mb-3" />
-        <p className="text-muted-foreground text-xs mb-2">© {new Date().getFullYear()} ABC Lines. All rights reserved.</p>
-        <div className="flex items-center justify-center gap-4 text-xs text-muted-foreground">
+      <div className="border-t border-border py-5 section-darker text-center">
+        <img src={abcLogo} alt="ABC Lines logo" className="h-10 sm:h-14 w-auto mx-auto mb-2" />
+        <p className="text-muted-foreground text-[10px] sm:text-xs mb-1.5">© {new Date().getFullYear()} ABC Lines. All rights reserved.</p>
+        <div className="flex items-center justify-center gap-3 text-[10px] sm:text-xs text-muted-foreground">
           <Link to="/privacy-policy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
           <span className="text-border">|</span>
           <Link to="/terms-of-service" className="hover:text-foreground transition-colors">Terms of Service</Link>
