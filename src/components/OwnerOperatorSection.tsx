@@ -141,8 +141,8 @@ const OwnerOperatorSection = () => {
                   }`}
                   style={{ transitionDelay: `${i * 80}ms` }}
                 >
-                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/30 group-hover:scale-110 transition-all duration-300">
-                    <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-highlight" />
+                  <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-green/20 flex items-center justify-center flex-shrink-0 group-hover:bg-green/30 group-hover:scale-110 transition-all duration-300">
+                    <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-green" />
                   </div>
                   <span className="text-foreground font-medium text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{benefit}</span>
                 </li>
