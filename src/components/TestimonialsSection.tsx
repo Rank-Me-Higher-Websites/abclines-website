@@ -66,7 +66,7 @@ const MobileCarousel = ({ items, label }: { items: typeof driverTestimonials; la
   return (
     <div>
       <h3 className="text-sm sm:text-lg font-bold text-foreground mb-2.5 sm:mb-4 flex items-center gap-2">
-        <span className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-primary" /> {label}
+        <span className="w-2.5 sm:w-3 h-2.5 sm:h-3 rounded-full bg-green" /> {label}
       </h3>
 
       {/* Mobile carousel */}
