@@ -23,20 +23,6 @@ const driverTestimonials = [
   },
 ];
 
-const shipperTestimonials = [
-  {
-    name: "Sarah K.",
-    role: "Logistics Manager",
-    text: "We switched to ABC Lines after dealing with missed pickups from other carriers. Since then — reliable service and exceptional communication every time.",
-    initials: "SK",
-  },
-  {
-    name: "David L.",
-    role: "Supply Chain Director",
-    text: "Finding a carrier that actually shows up on time and communicates proactively was a challenge until we partnered with ABC Lines.",
-    initials: "DL",
-  },
-];
 
 const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string; initials: string } }) => (
   <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8 card-hover flex flex-col h-full">
@@ -129,14 +115,13 @@ const TestimonialsSection = () => {
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
           </div>
           <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black">
-            Trusted by Drivers <span className="text-highlight">& Shippers</span>
+            Trusted by <span className="text-highlight">Drivers</span>
           </h2>
-          <p className="text-muted-foreground text-[10px] sm:text-sm mt-2 sm:mt-3">* Representative testimonials based on driver and shipper feedback</p>
+          <p className="text-muted-foreground text-[10px] sm:text-sm mt-2 sm:mt-3">* Representative testimonials based on driver feedback</p>
         </div>
 
         <div className="space-y-6 sm:space-y-12">
           <MobileCarousel items={driverTestimonials} label="What Our Drivers Say" />
-          <MobileCarousel items={shipperTestimonials} label="What Our Shippers Say" />
         </div>
       </div>
     </section>
