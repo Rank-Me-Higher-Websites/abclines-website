@@ -215,7 +215,7 @@ const HeroSection = () => {
               <span className="text-border hidden sm:inline">|</span>
               <span className="text-muted-foreground text-[11px] sm:text-sm">Mon-Fri 6AM-8PM MST</span>
               <span className="text-border hidden sm:inline">|</span>
-              <span className="text-muted-foreground text-[11px] sm:text-sm hidden sm:inline">10K+ Loads Delivered</span>
+              <span className="text-green text-[11px] sm:text-sm hidden sm:inline animate-pulse" style={{ textShadow: '0 0 10px hsl(142 60% 45% / 0.5), 0 0 20px hsl(142 60% 45% / 0.2)' }}>10K+ Loads Delivered</span>
             </div>
           </div>
 
