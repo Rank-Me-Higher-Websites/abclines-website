@@ -110,12 +110,14 @@ const HeroSection = () => {
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          {/* Mobile: logo + badge inline left */}
-          <div className="flex sm:hidden flex-row items-center gap-2">
+          {/* Mobile: logo on top, badge centered below */}
+          <div className="flex sm:hidden flex-col items-start gap-2">
             <img src={abcLogo} alt="ABC Lines logo" className="h-10 w-auto" />
-            <div className="inline-flex items-center gap-1.5 badge-urgency px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite] ml-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-              Trusted Since 2020 · Woodridge, IL
+            <div className="w-full flex justify-center">
+              <div className="inline-flex items-center gap-1.5 badge-urgency px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+                Trusted Since 2020 · Woodridge, IL
+              </div>
             </div>
           </div>
           {/* Tablet: logo left, badge centered across full width */}
