@@ -16,7 +16,8 @@ const FloatingCTA = () => {
       </button>
       <a
         href="tel:16302965235"
-        className="w-12 sm:w-14 h-12 sm:h-14 rounded-full bg-secondary border border-border flex items-center justify-center hover:scale-110 transition-transform shadow-xl"
+        className="w-12 sm:w-14 h-12 sm:h-14 rounded-full bg-green flex items-center justify-center hover:scale-110 transition-transform shadow-xl"
+        style={{ boxShadow: '0 0 15px hsl(142 60% 45% / 0.3)' }}
         aria-label="Call us"
       >
         <Phone className="w-4 sm:w-5 h-4 sm:h-5 text-foreground" />
