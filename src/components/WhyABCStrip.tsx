@@ -22,7 +22,7 @@ const WhyABCStrip = () => {
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-green/3 blur-3xl" />
 
       <div className="container mx-auto px-4 sm:px-6">
-        <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-green mb-6 sm:mb-8" style={{ textShadow: '0 0 20px hsl(142 60% 45% / 0.5), 0 0 40px hsl(142 60% 45% / 0.2)' }}>
+        <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-highlight mb-6 sm:mb-8 animate-[heading-glow_3s_ease-in-out_infinite]">
           Why Choose ABC Lines
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
