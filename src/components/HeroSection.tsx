@@ -104,7 +104,7 @@ const HeroSection = () => {
         <AnimatedLines variant="lines" className="z-[1]" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-14 pb-8 sm:pb-14">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-6 sm:pt-6 pb-8 sm:pb-14"> pb-8 sm:pb-14">
         <div
           className={`mb-4 sm:mb-8 transition-all duration-700 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
