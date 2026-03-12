@@ -29,12 +29,25 @@ const HeroForm = () => {
   });
 
   const onSubmit = async (data: HeroFormData) => {
-    void data;
-    await new Promise((r) => setTimeout(r, 800));
-    toast.success("We'll be in touch within 24 hours!", {
-      description: "Our team will reach out to discuss your needs.",
-    });
-    form.reset();
+    try {
+      const response = await fetch("https://cdlagency.app.n8n.cloud/webhook/ddb45851-7e14-4f78-86dc-1d6f6a56bc40", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fullName: data.fullName,
+          phone: data.phone,
+          email: data.email,
+          message: data.message || "",
+        }),
+      });
+      if (!response.ok) throw new Error("Failed to submit");
+      toast.success("We'll be in touch within 24 hours!", {
+        description: "Our team will reach out to discuss your needs.",
+      });
+      form.reset();
+    } catch (error) {
+      toast.error("Something went wrong. Please try again or call us directly.");
+    }
   };
 
   const isSubmitting = form.formState.isSubmitting;
