@@ -34,7 +34,7 @@ const AnimatedStat = ({
     >
       <Icon className="w-4 sm:w-5 h-4 sm:h-5 text-green flex-shrink-0 group-hover:scale-125 transition-transform duration-300" />
       <div>
-        <p className="text-base sm:text-lg font-black text-green group-hover:text-green transition-colors duration-300" style={{ textShadow: '0 0 12px hsl(142 60% 45% / 0.5)' }}>
+        <p className="text-base sm:text-lg font-black text-green group-hover:text-green transition-colors duration-300" style={{ textShadow: '0 0 6px hsl(142 60% 45% / 0.25)' }}>
           {prefix}{decimals > 0 ? count.toFixed(decimals) : Math.round(count)}{suffix}
         </p>
         <p className="text-[10px] sm:text-xs text-muted-foreground">{label}</p>
