@@ -33,9 +33,9 @@ const Index = () => {
         <img src={abcLogo} alt="ABC Lines logo" className="h-14 sm:h-20 lg:h-24 w-auto mx-auto mb-3" />
         <p className="text-muted-foreground text-xs mb-2">© {new Date().getFullYear()} ABC Lines. All rights reserved.</p>
         <div className="flex items-center justify-center gap-4 text-xs text-muted-foreground">
-          <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
+          <Link to="/privacy-policy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
           <span className="text-border">|</span>
-          <a href="#" className="hover:text-foreground transition-colors">Terms of Service</a>
+          <Link to="/terms-of-service" className="hover:text-foreground transition-colors">Terms of Service</Link>
         </div>
       </div>
     </div>
