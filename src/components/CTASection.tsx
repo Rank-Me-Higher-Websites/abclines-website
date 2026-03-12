@@ -61,7 +61,7 @@ const CTASection = () => {
 
         <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-4 sm:gap-8 text-center">
           <div>
-            <p className="text-xl sm:text-3xl font-black text-highlight">{Math.round(loads)}K+</p>
+            <p className="text-xl sm:text-3xl font-black text-green" style={{ textShadow: '0 0 8px hsl(142 60% 45% / 0.3)' }}>{Math.round(loads)}K+</p>
             <p className="text-muted-foreground text-[10px] sm:text-sm">Loads Delivered</p>
           </div>
           <div className="hidden sm:block w-px h-12 bg-border" />
