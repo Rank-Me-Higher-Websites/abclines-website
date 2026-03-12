@@ -103,22 +103,22 @@ const ShipperSection = () => {
                 { label: "5+ Years", Icon: Award },
                 { label: "50 States", Icon: Globe },
               ].map((badge, i) => (
-                <div
-                  key={i}
-                  className="group flex flex-col items-center gap-1.5 sm:gap-2 py-2.5 sm:py-4 px-2 sm:px-3
-                    bg-gradient-to-b from-primary/10 to-primary/5 border border-primary/20
-                    rounded-xl cursor-default transition-all duration-300
-                    hover:border-primary/40 hover:from-primary/15 hover:to-primary/10
-                    hover:shadow-[0_0_25px_hsl(0_72%_51%/0.15)] hover:scale-[1.03]"
-                >
-                  <div className="w-8 sm:w-10 h-8 sm:h-10 rounded-full bg-primary/15 flex items-center justify-center
-                    group-hover:bg-primary/25 group-hover:scale-110 transition-all duration-300">
-                    <badge.Icon className="w-4 sm:w-5 h-4 sm:h-5 text-highlight" />
+                  <div
+                    key={i}
+                    className="group flex flex-col items-center gap-1.5 sm:gap-2 py-2.5 sm:py-4 px-2 sm:px-3
+                      bg-gradient-to-b from-green/10 to-green/5 border border-green/20
+                      rounded-xl cursor-default transition-all duration-300
+                      hover:border-green/40 hover:from-green/15 hover:to-green/10
+                      hover:shadow-[0_0_25px_hsl(142_60%_45%/0.15)] hover:scale-[1.03]"
+                  >
+                    <div className="w-8 sm:w-10 h-8 sm:h-10 rounded-full bg-green/15 flex items-center justify-center
+                      group-hover:bg-green/25 group-hover:scale-110 transition-all duration-300">
+                      <badge.Icon className="w-4 sm:w-5 h-4 sm:h-5 text-green" />
+                    </div>
+                    <span className="text-[10px] sm:text-xs font-bold text-foreground text-center group-hover:text-green transition-colors duration-300">
+                      {badge.label}
+                    </span>
                   </div>
-                  <span className="text-[10px] sm:text-xs font-bold text-foreground text-center group-hover:text-highlight transition-colors duration-300">
-                    {badge.label}
-                  </span>
-                </div>
               ))}
             </div>
           </div>

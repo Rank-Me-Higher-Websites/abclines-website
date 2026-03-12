@@ -14,12 +14,12 @@ const WhyABCStrip = () => {
   return (
     <section
       ref={ref}
-      className="relative border-y border-primary/20 py-8 sm:py-12 overflow-hidden"
+      className="relative border-y border-green/20 py-8 sm:py-12 overflow-hidden"
       style={{ background: "hsl(0 0% 7%)" }}
     >
       {/* Decorative glow */}
-      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-64 h-64 rounded-full bg-primary/5 blur-3xl" />
-      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-primary/3 blur-3xl" />
+      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-64 h-64 rounded-full bg-green/5 blur-3xl" />
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-green/3 blur-3xl" />
 
       <div className="container mx-auto px-4 sm:px-6">
         <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-green mb-6 sm:mb-8" style={{ textShadow: '0 0 20px hsl(142 60% 45% / 0.5), 0 0 40px hsl(142 60% 45% / 0.2)' }}>
