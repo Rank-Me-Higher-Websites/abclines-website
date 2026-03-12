@@ -2,8 +2,8 @@ import { Check, DollarSign, MapPin, Truck } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import AnimatedLines from "./AnimatedLines";
 import OwnerOperatorForm from "./OwnerOperatorForm";
-import driverWalking from "@/assets/driver-walking.jpg";
-import truckCloseup from "@/assets/truck-closeup.jpg";
+import abcTruck from "@/assets/image_1773348321947.png";
+
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const benefits = [
@@ -93,12 +93,8 @@ const OwnerOperatorSection = () => {
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="group flex-1 rounded-2xl overflow-hidden cursor-pointer relative aspect-[3/4]">
-                <img src={truckCloseup} alt="ABC Lines truck" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
-              </div>
-              <div className="group flex-1 rounded-2xl overflow-hidden mt-4 sm:mt-8 cursor-pointer relative aspect-[3/4]">
-                <img src={driverWalking} alt="ABC Lines driver" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <div className="group w-full rounded-2xl overflow-hidden cursor-pointer relative aspect-[16/9]">
+                <img src={abcTruck} alt="ABC Lines Volvo truck #8333" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
               </div>
                <div className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-green/30 shadow-[0_4px_20px_-4px_hsl(142_60%_45%/0.2)] lg:shadow-[0_8px_40px_-8px_hsl(142_60%_45%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(142_60%_45%/0.35)] transition-shadow duration-300">
