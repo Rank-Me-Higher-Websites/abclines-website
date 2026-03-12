@@ -39,7 +39,7 @@ const shipperTestimonials = [
 ];
 
 const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string; initials: string } }) => (
-  <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8 card-hover">
+  <div className="bg-card-gradient border border-border rounded-xl sm:rounded-2xl p-4 sm:p-8 card-hover flex flex-col h-full">
     <div className="flex gap-1 mb-2 sm:mb-4">
       {[...Array(5)].map((_, j) => (
         <svg key={j} className="w-3 sm:w-4 h-3 sm:h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
@@ -47,8 +47,8 @@ const TestimonialCard = ({ t }: { t: { name: string; role: string; text: string;
         </svg>
       ))}
     </div>
-    <p className="text-foreground/90 leading-relaxed mb-3 sm:mb-6 text-xs sm:text-base">"{t.text}"</p>
-    <div className="flex items-center gap-2.5 sm:gap-3">
+    <p className="text-foreground/90 leading-relaxed mb-3 sm:mb-6 text-xs sm:text-base flex-1">"{t.text}"</p>
+    <div className="flex items-center gap-2.5 sm:gap-3 mt-auto">
       <div className="w-8 sm:w-10 h-8 sm:h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground text-[10px] sm:text-sm font-bold">
         {t.initials}
       </div>
