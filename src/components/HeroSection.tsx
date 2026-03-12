@@ -189,7 +189,7 @@ const HeroSection = () => {
               {[
                 { icon: TrendingUp, text: "$8K+/Week", href: "#driver-form" },
                 { icon: DollarSign, text: "80% Gross", href: "#driver-form" },
-                { icon: MapPin, text: "50 States", href: "#shippers" },
+                { icon: MapPin, text: "50 States", href: "#apply" },
               ].map((badge, i) => (
                 <a
                   key={i}
@@ -213,7 +213,7 @@ const HeroSection = () => {
                 </a>
               </Button>
               <Button variant="heroOutline" size="lg" className="px-5 sm:px-8 py-4 sm:py-6 text-sm sm:text-base sm:flex-1 sm:max-w-[260px] justify-center w-full" asChild>
-                <a href="#shipper-form">
+                <a href="#apply">
                   I Need Freight Moved
                   <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
                 </a>

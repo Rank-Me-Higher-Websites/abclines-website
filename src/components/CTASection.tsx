@@ -44,7 +44,7 @@ const CTASection = () => {
             </a>
           </Button>
           <Button variant="heroOutline" size="lg" className="px-6 sm:px-10 py-4 sm:py-7 text-sm sm:text-lg w-full sm:w-auto" asChild>
-            <a href="#shipper-form">
+            <a href="tel:16302965235">
               Request a Shipping Quote
               <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5 ml-1" />
             </a>

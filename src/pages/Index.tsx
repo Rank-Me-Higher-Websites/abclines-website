@@ -3,7 +3,6 @@ import HeroSection from "@/components/HeroSection";
 import abcLogo from "@/assets/abc-logo.png";
 import SocialProofBar from "@/components/SocialProofBar";
 import OwnerOperatorSection from "@/components/OwnerOperatorSection";
-import ShipperSection from "@/components/ShipperSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
@@ -20,9 +19,7 @@ const Index = () => {
       <OwnerOperatorSection />
       <SectionDivider variant="slant" fromColor="hsl(0 0% 10%)" toColor="hsl(0 0% 7%)" />
       <WhyABCStrip />
-      <SectionDivider variant="wave" fromColor="hsl(0 0% 7%)" toColor="hsl(0 0% 8%)" />
-      <ShipperSection />
-      <SectionDivider variant="curve" fromColor="hsl(0 0% 8%)" toColor="hsl(0 0% 10%)" />
+      <SectionDivider variant="wave" fromColor="hsl(0 0% 7%)" toColor="hsl(0 0% 10%)" />
       <TestimonialsSection />
       <SectionDivider variant="slant" fromColor="hsl(0 0% 10%)" toColor="hsl(0 0% 10%)" flip />
       <FAQSection />
