@@ -22,7 +22,7 @@ const WhyABCStrip = () => {
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-48 h-48 rounded-full bg-primary/3 blur-3xl" />
 
       <div className="container mx-auto px-4 sm:px-6">
-        <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-highlight mb-6 sm:mb-8 animate-[heading-glow_3s_ease-in-out_infinite]">
+        <h2 className="text-center text-lg sm:text-2xl lg:text-3xl font-black uppercase tracking-wider text-green mb-6 sm:mb-8" style={{ textShadow: '0 0 20px hsl(142 60% 45% / 0.5), 0 0 40px hsl(142 60% 45% / 0.2)' }}>
           Why Choose ABC Lines
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
@@ -30,15 +30,15 @@ const WhyABCStrip = () => {
             <div
               key={i}
               className={`group text-center cursor-default rounded-xl py-3 sm:py-4 px-2 transition-all duration-700
-                hover:bg-primary/5 hover:scale-105 hover:shadow-[0_0_25px_hsl(0_72%_51%/0.1)] ${
+                hover:bg-green/5 hover:scale-105 hover:shadow-[0_0_25px_hsl(142_60%_45%/0.15)] ${
                 isVisible
                   ? "opacity-100 translate-y-0"
                   : "opacity-0 translate-y-6"
               }`}
               style={{ transitionDelay: `${i * 120}ms` }}
             >
-              <item.icon className="w-5 sm:w-7 h-5 sm:h-7 text-primary mx-auto mb-2 sm:mb-3 group-hover:scale-125 transition-transform duration-300" />
-              <p className="text-lg sm:text-2xl font-black text-foreground group-hover:text-highlight transition-colors duration-300">{item.value}</p>
+              <item.icon className="w-5 sm:w-7 h-5 sm:h-7 text-green mx-auto mb-2 sm:mb-3 group-hover:scale-125 transition-transform duration-300" />
+              <p className="text-lg sm:text-2xl font-black text-foreground group-hover:text-green transition-colors duration-300">{item.value}</p>
               <p className="text-[9px] sm:text-xs text-muted-foreground mt-0.5">{item.label}</p>
             </div>
           ))}
