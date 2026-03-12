@@ -11,7 +11,7 @@ const CTASection = () => {
   const states = useAnimatedCounter(50, isVisible, 1000);
 
   return (
-    <section id="apply" className="relative py-10 sm:py-16 overflow-hidden">
+    <section id="apply" className="relative py-6 sm:py-10 overflow-hidden">
       <AnimatedLines variant="lines" />
       <div className="absolute inset-0 section-darker" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] rounded-full bg-primary/5 blur-3xl" />
@@ -23,20 +23,20 @@ const CTASection = () => {
           isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
         }`}
       >
-        <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-4 sm:mb-8 animate-[badge-pulse_3s_ease-in-out_infinite]">
+        <div className="inline-flex items-center gap-1.5 sm:gap-2 badge-urgency px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-3 sm:mb-5 animate-[badge-pulse_3s_ease-in-out_infinite]">
           <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-primary animate-pulse" />
           Limited Positions Available
         </div>
 
-        <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black mb-3 sm:mb-6 max-w-3xl mx-auto leading-tight">
+        <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black mb-2 sm:mb-4 max-w-3xl mx-auto leading-tight">
           Ready to <span className="text-highlight">Get Started?</span>
         </h2>
 
-        <p className="text-muted-foreground text-sm sm:text-lg max-w-2xl mx-auto mb-6 sm:mb-10">
+        <p className="text-muted-foreground text-sm sm:text-lg max-w-2xl mx-auto mb-4 sm:mb-6">
           Whether you're looking for better miles or reliable capacity — we're ready to talk.
         </p>
 
-        <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-2.5 sm:gap-4 mb-4 sm:mb-8">
+        <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-2.5 sm:gap-4 mb-3 sm:mb-6">
           <Button variant="hero" size="lg" className="px-6 sm:px-10 py-4 sm:py-7 text-sm sm:text-lg w-full sm:w-auto" asChild>
             <a href="#driver-form">
               Apply as Owner-Operator
@@ -51,7 +51,7 @@ const CTASection = () => {
           </Button>
         </div>
 
-        <div className="flex items-center justify-center gap-2 sm:gap-3 mb-6 sm:mb-12 text-xs sm:text-sm">
+        <div className="flex items-center justify-center gap-2 sm:gap-3 mb-4 sm:mb-8 text-xs sm:text-sm">
           <Phone className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-muted-foreground" />
           <a href="tel:16302965235" className="text-foreground font-semibold hover:text-highlight transition-colors">
             1-630-296-5235

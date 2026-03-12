@@ -5,7 +5,7 @@ import abcLogo from "@/assets/abc-logo.png";
 const Footer = () => {
   return (
     <footer className="border-t border-border section-darker">
-      <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-14">
+      <div className="container mx-auto px-4 sm:px-6 py-6 sm:py-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
           <div className="flex flex-col items-start">
             <img src={abcLogo} alt="ABC Lines logo" className="h-12 sm:h-16 w-auto mb-4" />

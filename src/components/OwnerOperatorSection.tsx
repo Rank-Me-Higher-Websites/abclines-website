@@ -62,12 +62,12 @@ const OwnerOperatorSection = () => {
   }, []);
 
   return (
-    <section ref={sectionRef} id="drivers" className="section-dark py-10 sm:py-16 relative glow-accent dot-pattern">
+    <section ref={sectionRef} id="drivers" className="section-dark py-6 sm:py-10 relative glow-accent dot-pattern">
       <AnimatedLines variant="grid" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
           ref={headingRef}
-          className={`text-center mb-8 sm:mb-16 transition-all duration-700 ${
+          className={`text-center mb-6 sm:mb-10 transition-all duration-700 ${
             headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
@@ -89,7 +89,7 @@ const OwnerOperatorSection = () => {
           <div ref={leftColRef}>
             <div
               ref={contentRef}
-              className={`relative flex gap-2.5 sm:gap-4 mb-12 sm:mb-14 pb-14 sm:pb-16 transition-all duration-700 ${
+              className={`relative flex gap-2.5 sm:gap-4 mb-8 sm:mb-10 pb-12 sm:pb-14 transition-all duration-700 ${
                 contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
@@ -126,7 +126,7 @@ const OwnerOperatorSection = () => {
 
             <ul
               ref={benefitsRef}
-              className="space-y-2 sm:space-y-3 mt-10 sm:mt-12 accent-line-left"
+              className="space-y-2 sm:space-y-3 mt-6 sm:mt-8 accent-line-left"
             >
               {benefits.map((benefit, i) => (
                 <li

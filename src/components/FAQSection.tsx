@@ -50,11 +50,11 @@ const FAQSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
 
   return (
-    <section className="section-dark py-10 sm:py-16 relative dot-pattern glow-accent">
+    <section className="section-dark py-6 sm:py-10 relative dot-pattern glow-accent">
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
           ref={headingRef}
-          className={`text-center mb-12 sm:mb-16 transition-all duration-700 ${
+          className={`text-center mb-8 sm:mb-10 transition-all duration-700 ${
             headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >

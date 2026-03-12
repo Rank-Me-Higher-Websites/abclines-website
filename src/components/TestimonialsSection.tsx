@@ -100,12 +100,12 @@ const TestimonialsSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section className="section-dark py-10 sm:py-16 relative">
+    <section className="section-dark py-6 sm:py-10 relative">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] rounded-full bg-primary/3 blur-3xl" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
           ref={ref}
-          className={`text-center mb-8 sm:mb-16 transition-all duration-700 ${
+          className={`text-center mb-6 sm:mb-10 transition-all duration-700 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
