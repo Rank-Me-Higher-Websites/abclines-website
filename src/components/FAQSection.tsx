@@ -1,6 +1,7 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { Truck, HelpCircle } from "lucide-react";
+import { Truck } from "lucide-react";
+import ContactForm from "./ContactForm";
 
 const driverFAQs = [
   { q: "What's the pay structure?", a: "80% of gross revenue. Expect 2,500–3,500 weekly miles with gross around $8K/week. Plus a $2,000 sign-up bonus, $2,500 unlimited referral bonus per driver, and clean inspection bonuses." },
@@ -10,44 +11,9 @@ const driverFAQs = [
   { q: "What's the onboarding process?", a: "Apply → Phone screen (same day) → Background check & MVR → Orientation → On the road. Most drivers are rolling within days." },
 ];
 
-
-const FAQColumn = ({ title, icon: Icon, faqs, prefix, delay }: { title: string; icon: typeof Truck; faqs: typeof driverFAQs; prefix: string; delay: number }) => {
-  const { ref, isVisible } = useScrollReveal();
-
-  return (
-    <div
-      ref={ref}
-      className={`transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
-      style={{ transitionDelay: `${delay}ms` }}
-    >
-      <div className="flex items-center gap-3 mb-5">
-        <div className="w-10 h-10 rounded-lg bg-green/10 border border-green/20 flex items-center justify-center">
-          <Icon className="w-5 h-5 text-green" />
-        </div>
-        <h3 className="text-base sm:text-lg font-bold text-foreground">{title}</h3>
-      </div>
-      <Accordion type="single" collapsible className="space-y-2.5">
-        {faqs.map((faq, i) => (
-          <AccordionItem
-            key={i}
-            value={`${prefix}-${i}`}
-            className="bg-card-gradient border border-border/60 rounded-xl px-4 sm:px-5 transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_15px_-5px_hsl(var(--primary)/0.15)] data-[state=open]:border-primary/40 data-[state=open]:shadow-[0_0_20px_-5px_hsl(var(--primary)/0.2)]"
-          >
-            <AccordionTrigger className="text-left text-xs sm:text-sm font-semibold hover:no-underline py-4 [&[data-state=open]]:text-primary transition-colors">
-              {faq.q}
-            </AccordionTrigger>
-            <AccordionContent className="text-muted-foreground text-xs sm:text-sm leading-relaxed">
-              {faq.a}
-            </AccordionContent>
-          </AccordionItem>
-        ))}
-      </Accordion>
-    </div>
-  );
-};
-
 const FAQSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
+  const { ref: faqRef, isVisible: faqVisible } = useScrollReveal();
 
   return (
     <section className="section-dark py-6 sm:py-10 relative dot-pattern glow-accent">
@@ -71,8 +37,38 @@ const FAQSection = () => {
           </p>
         </div>
 
-        <div className="max-w-2xl mx-auto">
-          <FAQColumn title="For Drivers" icon={Truck} faqs={driverFAQs} prefix="driver" delay={100} />
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 max-w-6xl mx-auto items-start">
+          <div
+            ref={faqRef}
+            className={`transition-all duration-700 ${faqVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+          >
+            <div className="flex items-center gap-3 mb-5">
+              <div className="w-10 h-10 rounded-lg bg-green/10 border border-green/20 flex items-center justify-center">
+                <Truck className="w-5 h-5 text-green" />
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-foreground">For Drivers</h3>
+            </div>
+            <Accordion type="single" collapsible className="space-y-2.5">
+              {driverFAQs.map((faq, i) => (
+                <AccordionItem
+                  key={i}
+                  value={`driver-${i}`}
+                  className="bg-card-gradient border border-border/60 rounded-xl px-4 sm:px-5 transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_15px_-5px_hsl(var(--primary)/0.15)] data-[state=open]:border-primary/40 data-[state=open]:shadow-[0_0_20px_-5px_hsl(var(--primary)/0.2)]"
+                >
+                  <AccordionTrigger className="text-left text-xs sm:text-sm font-semibold hover:no-underline py-4 [&[data-state=open]]:text-primary transition-colors">
+                    {faq.q}
+                  </AccordionTrigger>
+                  <AccordionContent className="text-muted-foreground text-xs sm:text-sm leading-relaxed">
+                    {faq.a}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+
+          <div className="lg:sticky lg:top-8">
+            <ContactForm />
+          </div>
         </div>
       </div>
     </section>
