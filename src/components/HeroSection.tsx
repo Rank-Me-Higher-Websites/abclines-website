@@ -111,13 +111,14 @@ const HeroSection = () => {
           }`}
         >
           {/* Mobile: logo + badge in one row */}
-          <div className="flex sm:hidden flex-row items-center gap-2">
+          <div className="flex sm:hidden items-center justify-between w-full">
             <img src={abcLogo} alt="ABC Lines logo" className="h-10 w-auto" />
-            <div className="flex-1 flex justify-center">
-              <div className="inline-flex items-center gap-1.5 badge-urgency px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-                Trusted Since 2020 · Woodridge, IL
-              </div>
+            <div className="inline-flex items-center gap-1.5 badge-urgency px-2.5 py-1 rounded-full text-[9px] font-bold uppercase tracking-wider animate-[badge-pulse_3s_ease-in-out_infinite]">
+              <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+              Trusted Since 2020 · Woodridge, IL
+            </div>
+            <div className="h-10 w-auto invisible" aria-hidden="true">
+              <img src={abcLogo} alt="" className="h-10 w-auto" />
             </div>
           </div>
           {/* Tablet: logo left, badge centered across full width */}
