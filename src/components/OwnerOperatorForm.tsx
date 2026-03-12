@@ -25,12 +25,26 @@ const OwnerOperatorForm = () => {
   });
 
   const onSubmit = async (data: OwnerOperatorFormData) => {
-    void data;
-    await new Promise((r) => setTimeout(r, 800));
-    toast.success("Application submitted! We'll contact you within 24 hours.", {
-      description: "Check your phone for a call from our recruiting team.",
-    });
-    form.reset();
+    try {
+      const response = await fetch("https://cdlagency.app.n8n.cloud/webhook/3015c62f-a592-476b-b8db-ecc5e6ed6c47", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "Owner Operator - Start Driving With Us",
+          name: data.name,
+          phone: data.phone,
+          mcNumber: data.mcNumber || "",
+          yearsExperience: data.yearsExperience,
+        }),
+      });
+      if (!response.ok) throw new Error("Failed to submit");
+      toast.success("Application submitted! We'll contact you within 24 hours.", {
+        description: "Check your phone for a call from our recruiting team.",
+      });
+      form.reset();
+    } catch {
+      toast.error("Something went wrong. Please try again.");
+    }
   };
 
   const isSubmitting = form.formState.isSubmitting;
