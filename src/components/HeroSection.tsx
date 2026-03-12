@@ -181,10 +181,10 @@ const HeroSection = () => {
                   key={i}
                   href={badge.href}
                   className="group flex items-center gap-1 sm:gap-2 bg-secondary/80 backdrop-blur-sm rounded-full px-2 sm:px-4 py-1 sm:py-2 text-[10px] sm:text-sm font-medium
-                    border border-border hover:border-primary/50 transition-all duration-300 whitespace-nowrap flex-shrink-0
-                    hover:bg-secondary hover:scale-105 hover:shadow-[0_0_20px_hsl(0_72%_51%/0.2)] cursor-pointer"
+                    border border-border hover:border-green/50 transition-all duration-300 whitespace-nowrap flex-shrink-0
+                    hover:bg-secondary hover:scale-105 hover:shadow-[0_0_20px_hsl(142_60%_45%/0.2)] cursor-pointer"
                 >
-                  <badge.icon className="w-3 sm:w-4 h-3 sm:h-4 text-highlight transition-transform duration-300 group-hover:scale-125" />
+                  <badge.icon className="w-3 sm:w-4 h-3 sm:h-4 text-green transition-transform duration-300 group-hover:scale-125" />
                   <span className="transition-colors duration-300 group-hover:text-foreground">{badge.text}</span>
                 </a>
               ))}
