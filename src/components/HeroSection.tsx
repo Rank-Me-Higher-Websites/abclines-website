@@ -1,5 +1,4 @@
 import { ArrowRight, Phone, TrendingUp, DollarSign, MapPin } from "lucide-react";
-import AnimatedLines from "./AnimatedLines";
 import { Input } from "@/components/ui/input";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -138,7 +137,6 @@ const HeroSection = () => {
       <div className="absolute inset-0">
         <img src={heroTrucks} alt="ABC Lines fleet of semi trucks" className="w-full h-full object-cover" />
         <div className="hero-overlay absolute inset-0" />
-        <AnimatedLines variant="lines" className="z-[1]" />
       </div>
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 pt-3 sm:pt-6 pb-4 sm:pb-14">
