@@ -12,7 +12,8 @@ const driverSchema = z.object({
   name: z.string().trim().min(2, "Name is required").max(100),
   phone: z.string().trim().min(10, "Valid phone number required").max(20)
     .regex(/^[\d\s\-\(\)\+]+$/, "Invalid phone format"),
-  mcNumber: z.string().trim().max(20).optional(),
+  truckModel: z.string().trim().max(50).optional(),
+  state: z.string().trim().max(50).optional(),
   yearsExperience: z.string().min(1, "Select experience level"),
 });
 
@@ -21,7 +22,7 @@ type DriverFormData = z.infer<typeof driverSchema>;
 const OwnerOperatorForm = () => {
   const form = useForm<DriverFormData>({
     resolver: zodResolver(driverSchema),
-    defaultValues: { name: "", phone: "", mcNumber: "", yearsExperience: "" },
+    defaultValues: { name: "", phone: "", truckModel: "", state: "", yearsExperience: "" },
   });
 
   const onSubmit = async (data: DriverFormData) => {
@@ -33,7 +34,8 @@ const OwnerOperatorForm = () => {
           source: "Owner Operator - Start Driving With Us",
           name: data.name,
           phone: data.phone,
-          mcNumber: data.mcNumber || "",
+          truckModel: data.truckModel || "",
+          state: data.state || "",
           yearsExperience: data.yearsExperience,
         }),
       });
@@ -72,13 +74,23 @@ const OwnerOperatorForm = () => {
             </FormItem>
           )} />
 
-          <FormField control={form.control} name="mcNumber" render={({ field }) => (
-            <FormItem>
-              <FormLabel className="text-xs sm:text-sm">MC# (if applicable)</FormLabel>
-              <FormControl><Input placeholder="MC-123456" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
-              <FormMessage />
-            </FormItem>
-          )} />
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
+            <FormField control={form.control} name="truckModel" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs sm:text-sm">Truck Model</FormLabel>
+                <FormControl><Input placeholder="e.g. Freightliner Cascadia" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+
+            <FormField control={form.control} name="state" render={({ field }) => (
+              <FormItem>
+                <FormLabel className="text-xs sm:text-sm">State</FormLabel>
+                <FormControl><Input placeholder="e.g. Illinois" {...field} className="bg-secondary border-border h-8 sm:h-10" /></FormControl>
+                <FormMessage />
+              </FormItem>
+            )} />
+          </div>
 
           <FormField control={form.control} name="yearsExperience" render={({ field }) => (
             <FormItem>
