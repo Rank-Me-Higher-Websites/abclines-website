@@ -184,9 +184,9 @@ const HeroSection = () => {
           </div>
 
         <div className="grid lg:grid-cols-2 gap-2 sm:gap-4 lg:gap-12 items-center">
-          {/* Left on desktop, Below on mobile - Copy */}
+          {/* Info first on all screens, left on desktop */}
           <div
-            className={`order-2 lg:order-1 text-center lg:text-left transition-all duration-700 delay-200 ${
+            className={`order-1 lg:order-1 text-center lg:text-left transition-all duration-700 delay-200 ${
               mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
             }`}
           >
@@ -302,9 +302,9 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Right on desktop, First on mobile - Form */}
+          {/* Form below info on mobile, right on desktop */}
           <div
-            className={`order-1 lg:order-2 transition-all duration-700 delay-100 ${
+            className={`order-2 lg:order-2 transition-all duration-700 delay-100 ${
               mounted ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
             }`}
           >
