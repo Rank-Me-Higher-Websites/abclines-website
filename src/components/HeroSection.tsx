@@ -133,14 +133,13 @@ const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative flex items-start min-h-[100svh] sm:min-h-0">
+    <section className="relative flex items-start">
       <div className="absolute inset-0">
         <img src={heroTrucks} alt="ABC Lines fleet of semi trucks" className="w-full h-full object-cover" />
         <div className="hero-overlay absolute inset-0" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-3 sm:px-6 pt-2 sm:pt-6 pb-2 sm:pb-14 flex flex-col justify-between min-h-[100svh] sm:min-h-0 sm:block">
-        <div>
+      <div className="relative z-10 container mx-auto px-3 sm:px-6 pt-2 sm:pt-6 pb-2 sm:pb-14">
           <div
             className={`mb-1.5 sm:mb-8 transition-all duration-700 ${
               mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
@@ -183,9 +182,8 @@ const HeroSection = () => {
               Now Hiring Drivers & Accepting Freight
             </div>
           </div>
-        </div>
 
-        <div className="grid lg:grid-cols-2 gap-2 sm:gap-4 lg:gap-12 items-center flex-1 sm:flex-none">
+        <div className="grid lg:grid-cols-2 gap-2 sm:gap-4 lg:gap-12 items-center">
           {/* Left on desktop, Below on mobile - Copy */}
           <div
             className={`order-2 lg:order-1 text-center lg:text-left transition-all duration-700 delay-200 ${
