@@ -1,4 +1,4 @@
-import { ArrowRight, Phone, TrendingUp, DollarSign, MapPin } from "lucide-react";
+import { ArrowRight, Phone, TrendingUp, DollarSign, MapPin, Truck, Check } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -199,30 +199,36 @@ const HeroSection = () => {
               <span className="text-highlight">Your Truck. Your Business. Our Loads.</span>
             </h1>
 
-            <p className="text-xs sm:text-lg text-muted-foreground max-w-xl mb-3 sm:mb-8 leading-relaxed mx-auto lg:mx-0">
+            <p className="text-xs sm:text-lg text-muted-foreground max-w-xl mb-3 sm:mb-5 leading-relaxed mx-auto lg:mx-0">
               ABC Lines partners with CDL-A owner-operators nationwide.
-              <span className="text-highlight font-semibold"> 80% of gross revenue</span>,
-              <span className="text-foreground font-semibold"> dry van no-touch freight</span>, and a dispatch team that picks up the phone.
+              Keep <span className="text-highlight font-semibold">80% of gross revenue</span> hauling
+              <span className="text-foreground font-semibold"> dry van, no-touch freight</span> across all 50 states.
+              24/7 dispatch, insurance included, and a team that picks up the phone.
             </p>
 
-            {/* Stat badges */}
-            <div className="flex flex-nowrap justify-center lg:justify-start gap-1.5 sm:gap-3 mb-3 sm:mb-8 overflow-x-auto scrollbar-hide">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-2 mb-3 sm:mb-6 max-w-xl mx-auto lg:mx-0">
               {[
-                { icon: TrendingUp, text: "$8K+/Week", href: "#driver-form" },
-                { icon: DollarSign, text: "80% Gross", href: "#driver-form" },
-                { icon: MapPin, text: "50 States", href: "#apply" },
-              ].map((badge, i) => (
-                <a
-                  key={i}
-                  href={badge.href}
-                  className="group flex items-center gap-1 sm:gap-2 bg-secondary/80 backdrop-blur-sm rounded-full px-2 sm:px-4 py-1 sm:py-2 text-[10px] sm:text-sm font-medium
-                    border border-border hover:border-green/50 transition-all duration-300 whitespace-nowrap flex-shrink-0
-                    hover:bg-secondary hover:scale-105 hover:shadow-[0_0_20px_hsl(142_60%_45%/0.2)] cursor-pointer"
-                >
-                  <badge.icon className="w-3 sm:w-4 h-3 sm:h-4 text-green transition-transform duration-300 group-hover:scale-125" />
-                  <span className="transition-colors duration-300 group-hover:text-foreground">{badge.text}</span>
-                </a>
+                { icon: DollarSign, label: "80% Gross", sub: "Revenue" },
+                { icon: TrendingUp, label: "$8K+/Week", sub: "Avg Gross" },
+                { icon: MapPin, label: "All 50 States", sub: "Coverage" },
+                { icon: Truck, label: "No-Touch", sub: "Dry Van" },
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-1.5 sm:gap-2 bg-secondary/60 backdrop-blur-sm rounded-lg px-2 sm:px-3 py-1.5 sm:py-2 border border-border/60">
+                  <item.icon className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green flex-shrink-0" />
+                  <div className="min-w-0">
+                    <p className="text-[10px] sm:text-xs font-bold text-foreground leading-tight">{item.label}</p>
+                    <p className="text-[8px] sm:text-[10px] text-muted-foreground leading-tight">{item.sub}</p>
+                  </div>
+                </div>
               ))}
+            </div>
+
+            <div className="flex flex-wrap justify-center lg:justify-start gap-x-3 sm:gap-x-4 gap-y-1 mb-3 sm:mb-6 text-[10px] sm:text-xs text-muted-foreground max-w-xl mx-auto lg:mx-0">
+              <span className="flex items-center gap-1"><Check className="w-3 h-3 text-green" /> $2,000 sign-up bonus</span>
+              <span className="flex items-center gap-1"><Check className="w-3 h-3 text-green" /> $2,500 referral bonus</span>
+              <span className="flex items-center gap-1"><Check className="w-3 h-3 text-green" /> Fuel cards & ELD</span>
+              <span className="flex items-center gap-1"><Check className="w-3 h-3 text-green" /> Insurance included</span>
+              <span className="flex items-center gap-1"><Check className="w-3 h-3 text-green" /> Clean inspection bonus</span>
             </div>
 
             {/* CTA buttons */}
