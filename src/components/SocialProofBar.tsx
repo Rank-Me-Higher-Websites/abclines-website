@@ -47,7 +47,7 @@ const SocialProofBar = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section ref={ref} className="border-y border-border bg-card-gradient py-3 sm:py-4">
+    <section ref={ref} className="border-y border-border bg-card-gradient py-1.5 sm:py-4">
       <div className="container mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:justify-center sm:gap-8 lg:gap-16">
           <AnimatedStat icon={Truck} label="Loads Delivered" end={10} suffix="K+" isVisible={isVisible} delay={0} />

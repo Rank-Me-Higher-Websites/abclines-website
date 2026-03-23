@@ -38,26 +38,26 @@ const OwnerOperatorSection = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-3 sm:gap-6 items-start max-w-6xl mx-auto">
-          <div className="relative rounded-lg sm:rounded-xl overflow-hidden aspect-[5/2] sm:aspect-[16/9]">
+          <div className="hidden sm:block relative rounded-xl overflow-hidden aspect-[16/9]">
             <img src={abcTruck} alt="ABC Lines Volvo truck #8333" className="absolute inset-0 w-full h-full object-cover" />
-            <div className="absolute bottom-0 inset-x-0 flex justify-center pb-1.5 sm:pb-3">
-              <div className="rounded-md sm:rounded-xl px-2 sm:px-6 py-1.5 sm:py-3 flex gap-2.5 sm:gap-6 bg-background/90 backdrop-blur-sm border border-green/30">
+            <div className="absolute bottom-0 inset-x-0 flex justify-center pb-3">
+              <div className="rounded-xl px-6 py-3 flex gap-6 bg-background/90 backdrop-blur-sm border border-green/30">
                 <div className="text-center">
-                  <DollarSign className="w-3 sm:w-4 h-3 sm:h-4 text-green mx-auto" />
-                  <p className="text-[10px] sm:text-base font-black text-green">80%</p>
-                  <p className="text-[6px] sm:text-[9px] text-muted-foreground">Gross</p>
+                  <DollarSign className="w-4 h-4 text-green mx-auto" />
+                  <p className="text-base font-black text-green">80%</p>
+                  <p className="text-[9px] text-muted-foreground">Gross</p>
                 </div>
                 <div className="w-px bg-border/50 self-stretch" />
                 <div className="text-center">
-                  <MapPin className="w-3 sm:w-4 h-3 sm:h-4 text-green mx-auto" />
-                  <p className="text-[10px] sm:text-base font-black text-green">50</p>
-                  <p className="text-[6px] sm:text-[9px] text-muted-foreground">States</p>
+                  <MapPin className="w-4 h-4 text-green mx-auto" />
+                  <p className="text-base font-black text-green">50</p>
+                  <p className="text-[9px] text-muted-foreground">States</p>
                 </div>
                 <div className="w-px bg-border/50 self-stretch" />
                 <div className="text-center">
-                  <Truck className="w-3 sm:w-4 h-3 sm:h-4 text-green mx-auto" />
-                  <p className="text-[10px] sm:text-base font-black text-green">$8K+</p>
-                  <p className="text-[6px] sm:text-[9px] text-muted-foreground">Weekly</p>
+                  <Truck className="w-4 h-4 text-green mx-auto" />
+                  <p className="text-base font-black text-green">$8K+</p>
+                  <p className="text-[9px] text-muted-foreground">Weekly</p>
                 </div>
               </div>
             </div>
