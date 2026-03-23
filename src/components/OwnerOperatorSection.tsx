@@ -1,5 +1,4 @@
 import { Check, DollarSign, MapPin, Truck } from "lucide-react";
-import AnimatedLines from "./AnimatedLines";
 import abcTruck from "@/assets/image_1773348321947.png";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
@@ -17,20 +16,18 @@ const benefits = [
 
 const OwnerOperatorSection = () => {
   const { ref: headingRef, isVisible: headingVisible } = useScrollReveal();
-  const { ref: contentRef, isVisible: contentVisible } = useScrollReveal();
-  const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLUListElement>();
+  const { ref: benefitsRef, isVisible: benefitsVisible } = useScrollReveal<HTMLDivElement>();
 
   return (
     <section id="drivers" className="section-dark py-6 sm:py-10 relative glow-accent dot-pattern">
-      <AnimatedLines variant="grid" />
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div
           ref={headingRef}
-          className={`text-center mb-6 sm:mb-10 transition-all duration-700 ${
+          className={`text-center mb-4 sm:mb-6 transition-all duration-700 ${
             headingVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+          <div className="flex items-center justify-center gap-2 sm:gap-3 mb-2 sm:mb-3">
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
             <span className="text-highlight text-[10px] sm:text-sm font-bold uppercase tracking-wider">For Owner-Operators & CDL-A Drivers</span>
             <div className="w-6 sm:w-8 h-0.5 bg-primary" />
@@ -38,69 +35,59 @@ const OwnerOperatorSection = () => {
           <h2 className="text-xl sm:text-3xl lg:text-4xl xl:text-5xl font-black leading-tight">
             No BS. Just Miles, Money, and <span className="text-highlight">Respect.</span>
           </h2>
-          <p className="text-muted-foreground text-sm sm:text-lg max-w-2xl mx-auto mt-2 sm:mt-4">
-            Stop chasing loads. Start running consistent miles with competitive pay, modern equipment, and a team that treats you like a professional.
-          </p>
         </div>
 
-        <div className="max-w-5xl mx-auto">
-          <div
-            ref={contentRef}
-            className={`relative mb-8 sm:mb-10 pb-12 sm:pb-14 transition-all duration-700 ${
-              contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-            }`}
-          >
-            <div className="group w-full rounded-2xl overflow-hidden cursor-pointer relative aspect-[16/9]">
-              <img src={abcTruck} alt="ABC Lines Volvo truck #8333" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-              <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300" />
-            </div>
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded-xl sm:rounded-2xl px-4 sm:px-8 py-3 sm:py-5 flex gap-4 sm:gap-8 bg-gradient-to-r from-background via-card to-background border border-green/30 shadow-[0_4px_20px_-4px_hsl(142_60%_45%/0.2)] lg:shadow-[0_8px_40px_-8px_hsl(142_60%_45%/0.25)] backdrop-blur-sm hover:shadow-[0_12px_50px_-8px_hsl(142_60%_45%/0.35)] transition-shadow duration-300">
-              <div className="text-center group cursor-default">
-                <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-green/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-green/20 transition-colors duration-300">
-                  <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green group-hover:scale-110 transition-transform duration-300" />
+        <div className="grid lg:grid-cols-2 gap-4 sm:gap-6 items-start max-w-6xl mx-auto">
+          <div className="relative rounded-xl overflow-hidden aspect-[2/1] sm:aspect-[16/9]">
+            <img src={abcTruck} alt="ABC Lines Volvo truck #8333" className="absolute inset-0 w-full h-full object-cover" />
+            <div className="absolute bottom-0 inset-x-0 flex justify-center pb-2 sm:pb-3">
+              <div className="rounded-lg sm:rounded-xl px-3 sm:px-6 py-2 sm:py-3 flex gap-3 sm:gap-6 bg-background/90 backdrop-blur-sm border border-green/30 shadow-[0_4px_20px_-4px_hsl(142_60%_45%/0.2)]">
+                <div className="text-center">
+                  <DollarSign className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green mx-auto mb-0.5" />
+                  <p className="text-xs sm:text-base font-black text-green">80%</p>
+                  <p className="text-[7px] sm:text-[9px] text-muted-foreground">Gross Revenue</p>
                 </div>
-                <p className="text-sm sm:text-xl font-black text-green">80%</p>
-                <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Gross Revenue</p>
-              </div>
-              <div className="w-px bg-border/50 self-stretch" />
-              <div className="text-center group cursor-default">
-                <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-green/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-green/20 transition-colors duration-300">
-                  <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center">
+                  <MapPin className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green mx-auto mb-0.5" />
+                  <p className="text-xs sm:text-base font-black text-green">50</p>
+                  <p className="text-[7px] sm:text-[9px] text-muted-foreground">States</p>
                 </div>
-                <p className="text-sm sm:text-xl font-black text-green">50</p>
-                <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">States</p>
-              </div>
-              <div className="w-px bg-border/50 self-stretch" />
-              <div className="text-center group cursor-default">
-                <div className="w-7 sm:w-9 h-7 sm:h-9 rounded-full bg-green/10 flex items-center justify-center mx-auto mb-1 sm:mb-1.5 group-hover:bg-green/20 transition-colors duration-300">
-                  <Truck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green group-hover:scale-110 transition-transform duration-300" />
+                <div className="w-px bg-border/50 self-stretch" />
+                <div className="text-center">
+                  <Truck className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-green mx-auto mb-0.5" />
+                  <p className="text-xs sm:text-base font-black text-green">$8K+</p>
+                  <p className="text-[7px] sm:text-[9px] text-muted-foreground">Weekly Gross</p>
                 </div>
-                <p className="text-sm sm:text-xl font-black text-green">$8K+</p>
-                <p className="text-[8px] sm:text-[10px] text-muted-foreground font-medium">Weekly Gross</p>
               </div>
             </div>
           </div>
 
-          <ul
+          <div
             ref={benefitsRef}
-            className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3 mt-6 sm:mt-8"
+            className={`transition-all duration-700 ${benefitsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
           >
-            {benefits.map((benefit, i) => (
-              <li
-                key={i}
-                className={`group flex items-center gap-2.5 sm:gap-3 transition-all duration-500 cursor-default
-                  hover:translate-x-2 hover:bg-primary/5 rounded-lg py-1.5 sm:py-2 px-2 sm:px-3 ${
-                  benefitsVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
-                }`}
-                style={{ transitionDelay: `${i * 80}ms` }}
-              >
-                <div className="w-5 sm:w-6 h-5 sm:h-6 rounded-full bg-green/20 flex items-center justify-center flex-shrink-0 group-hover:bg-green/30 group-hover:scale-110 transition-all duration-300">
-                  <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-green" />
+            <p className="text-muted-foreground text-xs sm:text-sm mb-3 sm:mb-4">
+              Stop chasing loads. Consistent miles, competitive pay, and a team that treats you like a professional.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2">
+              {benefits.map((benefit, i) => (
+                <div
+                  key={i}
+                  className={`group flex items-center gap-2 transition-all duration-500 cursor-default
+                    hover:bg-primary/5 rounded-lg py-1.5 px-2 ${
+                    benefitsVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
+                  }`}
+                  style={{ transitionDelay: `${i * 60}ms` }}
+                >
+                  <div className="w-4 sm:w-5 h-4 sm:h-5 rounded-full bg-green/20 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-2.5 sm:w-3 h-2.5 sm:h-3 text-green" />
+                  </div>
+                  <span className="text-foreground font-medium text-[11px] sm:text-sm">{benefit}</span>
                 </div>
-                <span className="text-foreground font-medium text-xs sm:text-base group-hover:text-highlight transition-colors duration-300">{benefit}</span>
-              </li>
-            ))}
-          </ul>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
