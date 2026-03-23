@@ -194,15 +194,15 @@ const HeroSection = () => {
             }`}
           >
             <h1 className="text-xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] mb-2 sm:mb-6">
-              Miles for Drivers.
+              Owner-Operators,
               <br />
-              <span className="text-highlight">Results You Can Count On.</span>
+              <span className="text-highlight">Your Truck. Your Business. Our Loads.</span>
             </h1>
 
             <p className="text-xs sm:text-lg text-muted-foreground max-w-xl mb-3 sm:mb-8 leading-relaxed mx-auto lg:mx-0">
-              ABC Lines delivers top-paying lanes for CDL-A drivers. 
-              <span className="text-highlight font-semibold"> Modern equipment</span>, 
-              <span className="text-foreground font-semibold"> 99.2% on-time rate</span>, and a team that picks up the phone.
+              ABC Lines partners with CDL-A owner-operators nationwide.
+              <span className="text-highlight font-semibold"> 80% of gross revenue</span>,
+              <span className="text-foreground font-semibold"> dry van no-touch freight</span>, and a dispatch team that picks up the phone.
             </p>
 
             {/* Stat badges */}
