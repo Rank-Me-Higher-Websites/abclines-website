@@ -304,7 +304,8 @@ const HeroSection = () => {
 
           {/* Form below info on mobile, right on desktop */}
           <div
-            className={`order-2 lg:order-2 transition-all duration-700 delay-100 ${
+            id="driver-form"
+            className={`order-2 lg:order-2 scroll-mt-24 transition-all duration-700 delay-100 ${
               mounted ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95"
             }`}
           >
