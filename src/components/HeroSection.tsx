@@ -31,7 +31,7 @@ const HeroForm = () => {
 
   const onSubmit = async (data: DriverFormData) => {
     try {
-      const response = await fetch("https://n8n.andriusdigital.com/webhook/3015c62f-a592-476b-b8db-ecc5e6ed6c47", {
+      const response = await fetch("https://automations.cdlagency-websites-79a286.workers.dev/webhook/3015c62f-a592-476b-b8db-ecc5e6ed6c47", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

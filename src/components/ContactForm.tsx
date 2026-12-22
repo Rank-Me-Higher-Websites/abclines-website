@@ -26,7 +26,7 @@ const ContactForm = () => {
 
   const onSubmit = async (data: ContactFormData) => {
     try {
-      const response = await fetch("https://n8n.andriusdigital.com/webhook/ddb45851-7e14-4f78-86dc-1d6f6a56bc40", {
+      const response = await fetch("https://automations.cdlagency-websites-79a286.workers.dev/webhook/ddb45851-7e14-4f78-86dc-1d6f6a56bc40", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
